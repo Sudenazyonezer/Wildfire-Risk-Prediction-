@@ -16,7 +16,14 @@ import geopandas as gpd
 import matplotlib.pyplot as plt
 
 # ---------------------------------------------------------------- SETTINGS
-SHP_PATH = "data/boundary/ne_10m_admin_1_states_provinces.shp"
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+SHP_PATH = ROOT / "data" / "boundary" / "ne_10m_admin_1_states_provinces.shp"
+OUTPUT_DIR = ROOT / "data" / "archive"
+OUTPUT_CSV = OUTPUT_DIR / "cells.csv"
+OUTPUT_PNG = OUTPUT_DIR / "cells_map.png"
 OUTPUT_DIR = "data/archive"
 OUTPUT_CSV = os.path.join(OUTPUT_DIR, "cells.csv")
 OUTPUT_PNG = os.path.join(OUTPUT_DIR, "cells_map.png")
@@ -107,15 +114,24 @@ def run_all_steps():
 
     output.to_csv(OUTPUT_CSV, index=False, encoding="utf-8")
 
+    
     # ------------------------------------------------ 5. CHECKS
-    print("\n--- CHECKS ---")
-    print("Number of land cells:", len(output), "(expected ~1200-1400)")
+    print("\n--- GRID GENERATION CHECKS ---")
+    print("Total candidate cells:", len(df))
+    print("Cells after spatial join:", len(merged))
+    print("Number of land cells:", len(output))
+    print("Unique cell IDs:", output["cell_id"].nunique())
     print("Is cell_id unique:", output["cell_id"].is_unique)
     print("Missing provinces:", output["province"].isna().sum())
+
     empty_provinces = set(tr["province"]) - set(output["province"])
     print("Provinces with no cells:", sorted(empty_provinces))
-    print("Cells per province (top 10):")
-    print(output["province"].value_counts().head(10))
+
+    print("\nCells per province:")
+    print(output["province"].value_counts().to_string())
+
+    print("\nFirst 10 generated cells:")
+    print(output.head(10).to_string(index=False))
 
     # Map
     plt.figure(figsize=(12, 5))
