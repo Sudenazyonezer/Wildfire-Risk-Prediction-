@@ -1,0 +1,14 @@
+operation,leakage_prevention_rule
+Temporal split,Use chronological target dates; never random split.
+Lag features,Group by cell and use observations through t-1.
+Rolling features,Use trailing windows ending no later than t-1.
+Boundary history,Allow earlier observations across split boundaries.
+Missing value imputation,Fit learned imputation parameters on training only.
+Scaling,Fit scaler on training only.
+PCA,Fit PCA on training only.
+SMOTE and oversampling,Apply only to training data or training folds.
+Undersampling,Apply only to training data or training folds.
+Feature selection,Use training data and appropriate validation.
+Hyperparameter tuning,Use validation or chronological training folds.
+Threshold selection,Select threshold using validation data.
+Final test,Do not use test results to tune the model.

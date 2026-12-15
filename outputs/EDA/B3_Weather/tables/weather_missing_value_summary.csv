@@ -1,0 +1,14 @@
+variable,missing_count,missing_percentage,non_missing_count
+temp_max,0,0.0,831025
+temp_mean,0,0.0,831025
+humidity_mean,0,0.0,831025
+dew_point_mean,0,0.0,831025
+precipitation_sum,0,0.0,831025
+wind_speed_max,0,0.0,831025
+wind_gusts_max,0,0.0,831025
+evapotranspiration_et0,0,0.0,831025
+soil_moisture_surface,0,0.0,831025
+soil_moisture_root_zone,0,0.0,831025
+vpd_max,0,0.0,831025
+soil_temperature,0,0.0,831025
+elevation,0,0.0,831025

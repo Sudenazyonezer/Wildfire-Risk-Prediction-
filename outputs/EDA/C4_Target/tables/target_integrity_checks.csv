@@ -1,0 +1,6 @@
+check,result
+Duplicate cell-date rows,0
+Invalid target values,0
+Cells with expected 2557 days,325
+Cells with unexpected day count,0
+Missing target values,0

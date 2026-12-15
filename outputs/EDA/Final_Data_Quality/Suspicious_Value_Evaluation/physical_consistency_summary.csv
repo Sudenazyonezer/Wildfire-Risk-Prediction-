@@ -1,0 +1,15 @@
+check,flagged_records
+Maximum temperature below mean temperature,0
+Humidity below 0,0
+Humidity above 100,0
+Negative precipitation,0
+Negative wind speed,0
+Negative wind gust,0
+Wind gust below wind speed,0
+Negative evapotranspiration,0
+Negative surface soil moisture,0
+Surface soil moisture above 1,0
+Negative root-zone soil moisture,1
+Root-zone soil moisture above 1,0
+Negative VPD,0
+Dew point above mean temperature,0

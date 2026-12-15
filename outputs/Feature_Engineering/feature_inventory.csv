@@ -1,0 +1,901 @@
+horizon_days,feature_name,feature_type,source_column,statistic,window_days,lag_days,earliest_source_offset_days,latest_source_offset_days,dtype,description
+1,temp_max_lag_1,lag,temp_max,,,1.0,1.0,1.0,float32,temp_max observed at t-1
+1,temp_mean_lag_1,lag,temp_mean,,,1.0,1.0,1.0,float32,temp_mean observed at t-1
+1,humidity_mean_lag_1,lag,humidity_mean,,,1.0,1.0,1.0,float32,humidity_mean observed at t-1
+1,dew_point_mean_lag_1,lag,dew_point_mean,,,1.0,1.0,1.0,float32,dew_point_mean observed at t-1
+1,precipitation_sum_lag_1,lag,precipitation_sum,,,1.0,1.0,1.0,float32,precipitation_sum observed at t-1
+1,wind_speed_max_lag_1,lag,wind_speed_max,,,1.0,1.0,1.0,float32,wind_speed_max observed at t-1
+1,wind_gusts_max_lag_1,lag,wind_gusts_max,,,1.0,1.0,1.0,float32,wind_gusts_max observed at t-1
+1,evapotranspiration_et0_lag_1,lag,evapotranspiration_et0,,,1.0,1.0,1.0,float32,evapotranspiration_et0 observed at t-1
+1,soil_moisture_surface_lag_1,lag,soil_moisture_surface,,,1.0,1.0,1.0,float32,soil_moisture_surface observed at t-1
+1,soil_moisture_root_zone_lag_1,lag,soil_moisture_root_zone,,,1.0,1.0,1.0,float32,soil_moisture_root_zone observed at t-1
+1,soil_temperature_lag_1,lag,soil_temperature,,,1.0,1.0,1.0,float32,soil_temperature observed at t-1
+1,vpd_max_lag_1,lag,vpd_max,,,1.0,1.0,1.0,float32,vpd_max observed at t-1
+1,temp_max_roll_mean_3,rolling,temp_max,mean,3.0,1.0,3.0,1.0,float32,3-day mean of temp_max from t-3 to t-1
+1,temp_max_roll_min_3,rolling,temp_max,min,3.0,1.0,3.0,1.0,float32,3-day min of temp_max from t-3 to t-1
+1,temp_max_roll_max_3,rolling,temp_max,max,3.0,1.0,3.0,1.0,float32,3-day max of temp_max from t-3 to t-1
+1,temp_max_roll_std_3,rolling,temp_max,std,3.0,1.0,3.0,1.0,float32,3-day std of temp_max from t-3 to t-1
+1,temp_max_roll_mean_7,rolling,temp_max,mean,7.0,1.0,7.0,1.0,float32,7-day mean of temp_max from t-7 to t-1
+1,temp_max_roll_min_7,rolling,temp_max,min,7.0,1.0,7.0,1.0,float32,7-day min of temp_max from t-7 to t-1
+1,temp_max_roll_max_7,rolling,temp_max,max,7.0,1.0,7.0,1.0,float32,7-day max of temp_max from t-7 to t-1
+1,temp_max_roll_std_7,rolling,temp_max,std,7.0,1.0,7.0,1.0,float32,7-day std of temp_max from t-7 to t-1
+1,temp_max_roll_mean_14,rolling,temp_max,mean,14.0,1.0,14.0,1.0,float32,14-day mean of temp_max from t-14 to t-1
+1,temp_max_roll_min_14,rolling,temp_max,min,14.0,1.0,14.0,1.0,float32,14-day min of temp_max from t-14 to t-1
+1,temp_max_roll_max_14,rolling,temp_max,max,14.0,1.0,14.0,1.0,float32,14-day max of temp_max from t-14 to t-1
+1,temp_max_roll_std_14,rolling,temp_max,std,14.0,1.0,14.0,1.0,float32,14-day std of temp_max from t-14 to t-1
+1,temp_max_roll_mean_30,rolling,temp_max,mean,30.0,1.0,30.0,1.0,float32,30-day mean of temp_max from t-30 to t-1
+1,temp_max_roll_min_30,rolling,temp_max,min,30.0,1.0,30.0,1.0,float32,30-day min of temp_max from t-30 to t-1
+1,temp_max_roll_max_30,rolling,temp_max,max,30.0,1.0,30.0,1.0,float32,30-day max of temp_max from t-30 to t-1
+1,temp_max_roll_std_30,rolling,temp_max,std,30.0,1.0,30.0,1.0,float32,30-day std of temp_max from t-30 to t-1
+1,temp_mean_roll_mean_3,rolling,temp_mean,mean,3.0,1.0,3.0,1.0,float32,3-day mean of temp_mean from t-3 to t-1
+1,temp_mean_roll_min_3,rolling,temp_mean,min,3.0,1.0,3.0,1.0,float32,3-day min of temp_mean from t-3 to t-1
+1,temp_mean_roll_max_3,rolling,temp_mean,max,3.0,1.0,3.0,1.0,float32,3-day max of temp_mean from t-3 to t-1
+1,temp_mean_roll_std_3,rolling,temp_mean,std,3.0,1.0,3.0,1.0,float32,3-day std of temp_mean from t-3 to t-1
+1,temp_mean_roll_mean_7,rolling,temp_mean,mean,7.0,1.0,7.0,1.0,float32,7-day mean of temp_mean from t-7 to t-1
+1,temp_mean_roll_min_7,rolling,temp_mean,min,7.0,1.0,7.0,1.0,float32,7-day min of temp_mean from t-7 to t-1
+1,temp_mean_roll_max_7,rolling,temp_mean,max,7.0,1.0,7.0,1.0,float32,7-day max of temp_mean from t-7 to t-1
+1,temp_mean_roll_std_7,rolling,temp_mean,std,7.0,1.0,7.0,1.0,float32,7-day std of temp_mean from t-7 to t-1
+1,temp_mean_roll_mean_14,rolling,temp_mean,mean,14.0,1.0,14.0,1.0,float32,14-day mean of temp_mean from t-14 to t-1
+1,temp_mean_roll_min_14,rolling,temp_mean,min,14.0,1.0,14.0,1.0,float32,14-day min of temp_mean from t-14 to t-1
+1,temp_mean_roll_max_14,rolling,temp_mean,max,14.0,1.0,14.0,1.0,float32,14-day max of temp_mean from t-14 to t-1
+1,temp_mean_roll_std_14,rolling,temp_mean,std,14.0,1.0,14.0,1.0,float32,14-day std of temp_mean from t-14 to t-1
+1,temp_mean_roll_mean_30,rolling,temp_mean,mean,30.0,1.0,30.0,1.0,float32,30-day mean of temp_mean from t-30 to t-1
+1,temp_mean_roll_min_30,rolling,temp_mean,min,30.0,1.0,30.0,1.0,float32,30-day min of temp_mean from t-30 to t-1
+1,temp_mean_roll_max_30,rolling,temp_mean,max,30.0,1.0,30.0,1.0,float32,30-day max of temp_mean from t-30 to t-1
+1,temp_mean_roll_std_30,rolling,temp_mean,std,30.0,1.0,30.0,1.0,float32,30-day std of temp_mean from t-30 to t-1
+1,humidity_mean_roll_mean_3,rolling,humidity_mean,mean,3.0,1.0,3.0,1.0,float32,3-day mean of humidity_mean from t-3 to t-1
+1,humidity_mean_roll_min_3,rolling,humidity_mean,min,3.0,1.0,3.0,1.0,float32,3-day min of humidity_mean from t-3 to t-1
+1,humidity_mean_roll_max_3,rolling,humidity_mean,max,3.0,1.0,3.0,1.0,float32,3-day max of humidity_mean from t-3 to t-1
+1,humidity_mean_roll_std_3,rolling,humidity_mean,std,3.0,1.0,3.0,1.0,float32,3-day std of humidity_mean from t-3 to t-1
+1,humidity_mean_roll_mean_7,rolling,humidity_mean,mean,7.0,1.0,7.0,1.0,float32,7-day mean of humidity_mean from t-7 to t-1
+1,humidity_mean_roll_min_7,rolling,humidity_mean,min,7.0,1.0,7.0,1.0,float32,7-day min of humidity_mean from t-7 to t-1
+1,humidity_mean_roll_max_7,rolling,humidity_mean,max,7.0,1.0,7.0,1.0,float32,7-day max of humidity_mean from t-7 to t-1
+1,humidity_mean_roll_std_7,rolling,humidity_mean,std,7.0,1.0,7.0,1.0,float32,7-day std of humidity_mean from t-7 to t-1
+1,humidity_mean_roll_mean_14,rolling,humidity_mean,mean,14.0,1.0,14.0,1.0,float32,14-day mean of humidity_mean from t-14 to t-1
+1,humidity_mean_roll_min_14,rolling,humidity_mean,min,14.0,1.0,14.0,1.0,float32,14-day min of humidity_mean from t-14 to t-1
+1,humidity_mean_roll_max_14,rolling,humidity_mean,max,14.0,1.0,14.0,1.0,float32,14-day max of humidity_mean from t-14 to t-1
+1,humidity_mean_roll_std_14,rolling,humidity_mean,std,14.0,1.0,14.0,1.0,float32,14-day std of humidity_mean from t-14 to t-1
+1,humidity_mean_roll_mean_30,rolling,humidity_mean,mean,30.0,1.0,30.0,1.0,float32,30-day mean of humidity_mean from t-30 to t-1
+1,humidity_mean_roll_min_30,rolling,humidity_mean,min,30.0,1.0,30.0,1.0,float32,30-day min of humidity_mean from t-30 to t-1
+1,humidity_mean_roll_max_30,rolling,humidity_mean,max,30.0,1.0,30.0,1.0,float32,30-day max of humidity_mean from t-30 to t-1
+1,humidity_mean_roll_std_30,rolling,humidity_mean,std,30.0,1.0,30.0,1.0,float32,30-day std of humidity_mean from t-30 to t-1
+1,dew_point_mean_roll_mean_3,rolling,dew_point_mean,mean,3.0,1.0,3.0,1.0,float32,3-day mean of dew_point_mean from t-3 to t-1
+1,dew_point_mean_roll_mean_7,rolling,dew_point_mean,mean,7.0,1.0,7.0,1.0,float32,7-day mean of dew_point_mean from t-7 to t-1
+1,dew_point_mean_roll_mean_14,rolling,dew_point_mean,mean,14.0,1.0,14.0,1.0,float32,14-day mean of dew_point_mean from t-14 to t-1
+1,dew_point_mean_roll_mean_30,rolling,dew_point_mean,mean,30.0,1.0,30.0,1.0,float32,30-day mean of dew_point_mean from t-30 to t-1
+1,precipitation_sum_roll_min_3,rolling,precipitation_sum,min,3.0,1.0,3.0,1.0,float32,3-day min of precipitation_sum from t-3 to t-1
+1,precipitation_sum_roll_max_3,rolling,precipitation_sum,max,3.0,1.0,3.0,1.0,float32,3-day max of precipitation_sum from t-3 to t-1
+1,precipitation_sum_roll_sum_3,rolling,precipitation_sum,sum,3.0,1.0,3.0,1.0,float32,3-day sum of precipitation_sum from t-3 to t-1
+1,precipitation_sum_roll_min_7,rolling,precipitation_sum,min,7.0,1.0,7.0,1.0,float32,7-day min of precipitation_sum from t-7 to t-1
+1,precipitation_sum_roll_max_7,rolling,precipitation_sum,max,7.0,1.0,7.0,1.0,float32,7-day max of precipitation_sum from t-7 to t-1
+1,precipitation_sum_roll_sum_7,rolling,precipitation_sum,sum,7.0,1.0,7.0,1.0,float32,7-day sum of precipitation_sum from t-7 to t-1
+1,precipitation_sum_roll_min_14,rolling,precipitation_sum,min,14.0,1.0,14.0,1.0,float32,14-day min of precipitation_sum from t-14 to t-1
+1,precipitation_sum_roll_max_14,rolling,precipitation_sum,max,14.0,1.0,14.0,1.0,float32,14-day max of precipitation_sum from t-14 to t-1
+1,precipitation_sum_roll_sum_14,rolling,precipitation_sum,sum,14.0,1.0,14.0,1.0,float32,14-day sum of precipitation_sum from t-14 to t-1
+1,precipitation_sum_roll_min_30,rolling,precipitation_sum,min,30.0,1.0,30.0,1.0,float32,30-day min of precipitation_sum from t-30 to t-1
+1,precipitation_sum_roll_max_30,rolling,precipitation_sum,max,30.0,1.0,30.0,1.0,float32,30-day max of precipitation_sum from t-30 to t-1
+1,precipitation_sum_roll_sum_30,rolling,precipitation_sum,sum,30.0,1.0,30.0,1.0,float32,30-day sum of precipitation_sum from t-30 to t-1
+1,wind_speed_max_roll_mean_3,rolling,wind_speed_max,mean,3.0,1.0,3.0,1.0,float32,3-day mean of wind_speed_max from t-3 to t-1
+1,wind_speed_max_roll_min_3,rolling,wind_speed_max,min,3.0,1.0,3.0,1.0,float32,3-day min of wind_speed_max from t-3 to t-1
+1,wind_speed_max_roll_max_3,rolling,wind_speed_max,max,3.0,1.0,3.0,1.0,float32,3-day max of wind_speed_max from t-3 to t-1
+1,wind_speed_max_roll_std_3,rolling,wind_speed_max,std,3.0,1.0,3.0,1.0,float32,3-day std of wind_speed_max from t-3 to t-1
+1,wind_speed_max_roll_mean_7,rolling,wind_speed_max,mean,7.0,1.0,7.0,1.0,float32,7-day mean of wind_speed_max from t-7 to t-1
+1,wind_speed_max_roll_min_7,rolling,wind_speed_max,min,7.0,1.0,7.0,1.0,float32,7-day min of wind_speed_max from t-7 to t-1
+1,wind_speed_max_roll_max_7,rolling,wind_speed_max,max,7.0,1.0,7.0,1.0,float32,7-day max of wind_speed_max from t-7 to t-1
+1,wind_speed_max_roll_std_7,rolling,wind_speed_max,std,7.0,1.0,7.0,1.0,float32,7-day std of wind_speed_max from t-7 to t-1
+1,wind_speed_max_roll_mean_14,rolling,wind_speed_max,mean,14.0,1.0,14.0,1.0,float32,14-day mean of wind_speed_max from t-14 to t-1
+1,wind_speed_max_roll_min_14,rolling,wind_speed_max,min,14.0,1.0,14.0,1.0,float32,14-day min of wind_speed_max from t-14 to t-1
+1,wind_speed_max_roll_max_14,rolling,wind_speed_max,max,14.0,1.0,14.0,1.0,float32,14-day max of wind_speed_max from t-14 to t-1
+1,wind_speed_max_roll_std_14,rolling,wind_speed_max,std,14.0,1.0,14.0,1.0,float32,14-day std of wind_speed_max from t-14 to t-1
+1,wind_speed_max_roll_mean_30,rolling,wind_speed_max,mean,30.0,1.0,30.0,1.0,float32,30-day mean of wind_speed_max from t-30 to t-1
+1,wind_speed_max_roll_min_30,rolling,wind_speed_max,min,30.0,1.0,30.0,1.0,float32,30-day min of wind_speed_max from t-30 to t-1
+1,wind_speed_max_roll_max_30,rolling,wind_speed_max,max,30.0,1.0,30.0,1.0,float32,30-day max of wind_speed_max from t-30 to t-1
+1,wind_speed_max_roll_std_30,rolling,wind_speed_max,std,30.0,1.0,30.0,1.0,float32,30-day std of wind_speed_max from t-30 to t-1
+1,wind_gusts_max_roll_mean_3,rolling,wind_gusts_max,mean,3.0,1.0,3.0,1.0,float32,3-day mean of wind_gusts_max from t-3 to t-1
+1,wind_gusts_max_roll_min_3,rolling,wind_gusts_max,min,3.0,1.0,3.0,1.0,float32,3-day min of wind_gusts_max from t-3 to t-1
+1,wind_gusts_max_roll_max_3,rolling,wind_gusts_max,max,3.0,1.0,3.0,1.0,float32,3-day max of wind_gusts_max from t-3 to t-1
+1,wind_gusts_max_roll_mean_7,rolling,wind_gusts_max,mean,7.0,1.0,7.0,1.0,float32,7-day mean of wind_gusts_max from t-7 to t-1
+1,wind_gusts_max_roll_min_7,rolling,wind_gusts_max,min,7.0,1.0,7.0,1.0,float32,7-day min of wind_gusts_max from t-7 to t-1
+1,wind_gusts_max_roll_max_7,rolling,wind_gusts_max,max,7.0,1.0,7.0,1.0,float32,7-day max of wind_gusts_max from t-7 to t-1
+1,wind_gusts_max_roll_mean_14,rolling,wind_gusts_max,mean,14.0,1.0,14.0,1.0,float32,14-day mean of wind_gusts_max from t-14 to t-1
+1,wind_gusts_max_roll_min_14,rolling,wind_gusts_max,min,14.0,1.0,14.0,1.0,float32,14-day min of wind_gusts_max from t-14 to t-1
+1,wind_gusts_max_roll_max_14,rolling,wind_gusts_max,max,14.0,1.0,14.0,1.0,float32,14-day max of wind_gusts_max from t-14 to t-1
+1,wind_gusts_max_roll_mean_30,rolling,wind_gusts_max,mean,30.0,1.0,30.0,1.0,float32,30-day mean of wind_gusts_max from t-30 to t-1
+1,wind_gusts_max_roll_min_30,rolling,wind_gusts_max,min,30.0,1.0,30.0,1.0,float32,30-day min of wind_gusts_max from t-30 to t-1
+1,wind_gusts_max_roll_max_30,rolling,wind_gusts_max,max,30.0,1.0,30.0,1.0,float32,30-day max of wind_gusts_max from t-30 to t-1
+1,evapotranspiration_et0_roll_mean_3,rolling,evapotranspiration_et0,mean,3.0,1.0,3.0,1.0,float32,3-day mean of evapotranspiration_et0 from t-3 to t-1
+1,evapotranspiration_et0_roll_sum_3,rolling,evapotranspiration_et0,sum,3.0,1.0,3.0,1.0,float32,3-day sum of evapotranspiration_et0 from t-3 to t-1
+1,evapotranspiration_et0_roll_mean_7,rolling,evapotranspiration_et0,mean,7.0,1.0,7.0,1.0,float32,7-day mean of evapotranspiration_et0 from t-7 to t-1
+1,evapotranspiration_et0_roll_sum_7,rolling,evapotranspiration_et0,sum,7.0,1.0,7.0,1.0,float32,7-day sum of evapotranspiration_et0 from t-7 to t-1
+1,evapotranspiration_et0_roll_mean_14,rolling,evapotranspiration_et0,mean,14.0,1.0,14.0,1.0,float32,14-day mean of evapotranspiration_et0 from t-14 to t-1
+1,evapotranspiration_et0_roll_sum_14,rolling,evapotranspiration_et0,sum,14.0,1.0,14.0,1.0,float32,14-day sum of evapotranspiration_et0 from t-14 to t-1
+1,evapotranspiration_et0_roll_mean_30,rolling,evapotranspiration_et0,mean,30.0,1.0,30.0,1.0,float32,30-day mean of evapotranspiration_et0 from t-30 to t-1
+1,evapotranspiration_et0_roll_sum_30,rolling,evapotranspiration_et0,sum,30.0,1.0,30.0,1.0,float32,30-day sum of evapotranspiration_et0 from t-30 to t-1
+1,soil_moisture_surface_roll_mean_3,rolling,soil_moisture_surface,mean,3.0,1.0,3.0,1.0,float32,3-day mean of soil_moisture_surface from t-3 to t-1
+1,soil_moisture_surface_roll_min_3,rolling,soil_moisture_surface,min,3.0,1.0,3.0,1.0,float32,3-day min of soil_moisture_surface from t-3 to t-1
+1,soil_moisture_surface_roll_max_3,rolling,soil_moisture_surface,max,3.0,1.0,3.0,1.0,float32,3-day max of soil_moisture_surface from t-3 to t-1
+1,soil_moisture_surface_roll_std_3,rolling,soil_moisture_surface,std,3.0,1.0,3.0,1.0,float32,3-day std of soil_moisture_surface from t-3 to t-1
+1,soil_moisture_surface_roll_mean_7,rolling,soil_moisture_surface,mean,7.0,1.0,7.0,1.0,float32,7-day mean of soil_moisture_surface from t-7 to t-1
+1,soil_moisture_surface_roll_min_7,rolling,soil_moisture_surface,min,7.0,1.0,7.0,1.0,float32,7-day min of soil_moisture_surface from t-7 to t-1
+1,soil_moisture_surface_roll_max_7,rolling,soil_moisture_surface,max,7.0,1.0,7.0,1.0,float32,7-day max of soil_moisture_surface from t-7 to t-1
+1,soil_moisture_surface_roll_std_7,rolling,soil_moisture_surface,std,7.0,1.0,7.0,1.0,float32,7-day std of soil_moisture_surface from t-7 to t-1
+1,soil_moisture_surface_roll_mean_14,rolling,soil_moisture_surface,mean,14.0,1.0,14.0,1.0,float32,14-day mean of soil_moisture_surface from t-14 to t-1
+1,soil_moisture_surface_roll_min_14,rolling,soil_moisture_surface,min,14.0,1.0,14.0,1.0,float32,14-day min of soil_moisture_surface from t-14 to t-1
+1,soil_moisture_surface_roll_max_14,rolling,soil_moisture_surface,max,14.0,1.0,14.0,1.0,float32,14-day max of soil_moisture_surface from t-14 to t-1
+1,soil_moisture_surface_roll_std_14,rolling,soil_moisture_surface,std,14.0,1.0,14.0,1.0,float32,14-day std of soil_moisture_surface from t-14 to t-1
+1,soil_moisture_surface_roll_mean_30,rolling,soil_moisture_surface,mean,30.0,1.0,30.0,1.0,float32,30-day mean of soil_moisture_surface from t-30 to t-1
+1,soil_moisture_surface_roll_min_30,rolling,soil_moisture_surface,min,30.0,1.0,30.0,1.0,float32,30-day min of soil_moisture_surface from t-30 to t-1
+1,soil_moisture_surface_roll_max_30,rolling,soil_moisture_surface,max,30.0,1.0,30.0,1.0,float32,30-day max of soil_moisture_surface from t-30 to t-1
+1,soil_moisture_surface_roll_std_30,rolling,soil_moisture_surface,std,30.0,1.0,30.0,1.0,float32,30-day std of soil_moisture_surface from t-30 to t-1
+1,soil_moisture_root_zone_roll_mean_3,rolling,soil_moisture_root_zone,mean,3.0,1.0,3.0,1.0,float32,3-day mean of soil_moisture_root_zone from t-3 to t-1
+1,soil_moisture_root_zone_roll_min_3,rolling,soil_moisture_root_zone,min,3.0,1.0,3.0,1.0,float32,3-day min of soil_moisture_root_zone from t-3 to t-1
+1,soil_moisture_root_zone_roll_max_3,rolling,soil_moisture_root_zone,max,3.0,1.0,3.0,1.0,float32,3-day max of soil_moisture_root_zone from t-3 to t-1
+1,soil_moisture_root_zone_roll_std_3,rolling,soil_moisture_root_zone,std,3.0,1.0,3.0,1.0,float32,3-day std of soil_moisture_root_zone from t-3 to t-1
+1,soil_moisture_root_zone_roll_mean_7,rolling,soil_moisture_root_zone,mean,7.0,1.0,7.0,1.0,float32,7-day mean of soil_moisture_root_zone from t-7 to t-1
+1,soil_moisture_root_zone_roll_min_7,rolling,soil_moisture_root_zone,min,7.0,1.0,7.0,1.0,float32,7-day min of soil_moisture_root_zone from t-7 to t-1
+1,soil_moisture_root_zone_roll_max_7,rolling,soil_moisture_root_zone,max,7.0,1.0,7.0,1.0,float32,7-day max of soil_moisture_root_zone from t-7 to t-1
+1,soil_moisture_root_zone_roll_std_7,rolling,soil_moisture_root_zone,std,7.0,1.0,7.0,1.0,float32,7-day std of soil_moisture_root_zone from t-7 to t-1
+1,soil_moisture_root_zone_roll_mean_14,rolling,soil_moisture_root_zone,mean,14.0,1.0,14.0,1.0,float32,14-day mean of soil_moisture_root_zone from t-14 to t-1
+1,soil_moisture_root_zone_roll_min_14,rolling,soil_moisture_root_zone,min,14.0,1.0,14.0,1.0,float32,14-day min of soil_moisture_root_zone from t-14 to t-1
+1,soil_moisture_root_zone_roll_max_14,rolling,soil_moisture_root_zone,max,14.0,1.0,14.0,1.0,float32,14-day max of soil_moisture_root_zone from t-14 to t-1
+1,soil_moisture_root_zone_roll_std_14,rolling,soil_moisture_root_zone,std,14.0,1.0,14.0,1.0,float32,14-day std of soil_moisture_root_zone from t-14 to t-1
+1,soil_moisture_root_zone_roll_mean_30,rolling,soil_moisture_root_zone,mean,30.0,1.0,30.0,1.0,float32,30-day mean of soil_moisture_root_zone from t-30 to t-1
+1,soil_moisture_root_zone_roll_min_30,rolling,soil_moisture_root_zone,min,30.0,1.0,30.0,1.0,float32,30-day min of soil_moisture_root_zone from t-30 to t-1
+1,soil_moisture_root_zone_roll_max_30,rolling,soil_moisture_root_zone,max,30.0,1.0,30.0,1.0,float32,30-day max of soil_moisture_root_zone from t-30 to t-1
+1,soil_moisture_root_zone_roll_std_30,rolling,soil_moisture_root_zone,std,30.0,1.0,30.0,1.0,float32,30-day std of soil_moisture_root_zone from t-30 to t-1
+1,soil_temperature_roll_mean_3,rolling,soil_temperature,mean,3.0,1.0,3.0,1.0,float32,3-day mean of soil_temperature from t-3 to t-1
+1,soil_temperature_roll_min_3,rolling,soil_temperature,min,3.0,1.0,3.0,1.0,float32,3-day min of soil_temperature from t-3 to t-1
+1,soil_temperature_roll_max_3,rolling,soil_temperature,max,3.0,1.0,3.0,1.0,float32,3-day max of soil_temperature from t-3 to t-1
+1,soil_temperature_roll_mean_7,rolling,soil_temperature,mean,7.0,1.0,7.0,1.0,float32,7-day mean of soil_temperature from t-7 to t-1
+1,soil_temperature_roll_min_7,rolling,soil_temperature,min,7.0,1.0,7.0,1.0,float32,7-day min of soil_temperature from t-7 to t-1
+1,soil_temperature_roll_max_7,rolling,soil_temperature,max,7.0,1.0,7.0,1.0,float32,7-day max of soil_temperature from t-7 to t-1
+1,soil_temperature_roll_mean_14,rolling,soil_temperature,mean,14.0,1.0,14.0,1.0,float32,14-day mean of soil_temperature from t-14 to t-1
+1,soil_temperature_roll_min_14,rolling,soil_temperature,min,14.0,1.0,14.0,1.0,float32,14-day min of soil_temperature from t-14 to t-1
+1,soil_temperature_roll_max_14,rolling,soil_temperature,max,14.0,1.0,14.0,1.0,float32,14-day max of soil_temperature from t-14 to t-1
+1,soil_temperature_roll_mean_30,rolling,soil_temperature,mean,30.0,1.0,30.0,1.0,float32,30-day mean of soil_temperature from t-30 to t-1
+1,soil_temperature_roll_min_30,rolling,soil_temperature,min,30.0,1.0,30.0,1.0,float32,30-day min of soil_temperature from t-30 to t-1
+1,soil_temperature_roll_max_30,rolling,soil_temperature,max,30.0,1.0,30.0,1.0,float32,30-day max of soil_temperature from t-30 to t-1
+1,vpd_max_roll_mean_3,rolling,vpd_max,mean,3.0,1.0,3.0,1.0,float32,3-day mean of vpd_max from t-3 to t-1
+1,vpd_max_roll_min_3,rolling,vpd_max,min,3.0,1.0,3.0,1.0,float32,3-day min of vpd_max from t-3 to t-1
+1,vpd_max_roll_max_3,rolling,vpd_max,max,3.0,1.0,3.0,1.0,float32,3-day max of vpd_max from t-3 to t-1
+1,vpd_max_roll_std_3,rolling,vpd_max,std,3.0,1.0,3.0,1.0,float32,3-day std of vpd_max from t-3 to t-1
+1,vpd_max_roll_mean_7,rolling,vpd_max,mean,7.0,1.0,7.0,1.0,float32,7-day mean of vpd_max from t-7 to t-1
+1,vpd_max_roll_min_7,rolling,vpd_max,min,7.0,1.0,7.0,1.0,float32,7-day min of vpd_max from t-7 to t-1
+1,vpd_max_roll_max_7,rolling,vpd_max,max,7.0,1.0,7.0,1.0,float32,7-day max of vpd_max from t-7 to t-1
+1,vpd_max_roll_std_7,rolling,vpd_max,std,7.0,1.0,7.0,1.0,float32,7-day std of vpd_max from t-7 to t-1
+1,vpd_max_roll_mean_14,rolling,vpd_max,mean,14.0,1.0,14.0,1.0,float32,14-day mean of vpd_max from t-14 to t-1
+1,vpd_max_roll_min_14,rolling,vpd_max,min,14.0,1.0,14.0,1.0,float32,14-day min of vpd_max from t-14 to t-1
+1,vpd_max_roll_max_14,rolling,vpd_max,max,14.0,1.0,14.0,1.0,float32,14-day max of vpd_max from t-14 to t-1
+1,vpd_max_roll_std_14,rolling,vpd_max,std,14.0,1.0,14.0,1.0,float32,14-day std of vpd_max from t-14 to t-1
+1,vpd_max_roll_mean_30,rolling,vpd_max,mean,30.0,1.0,30.0,1.0,float32,30-day mean of vpd_max from t-30 to t-1
+1,vpd_max_roll_min_30,rolling,vpd_max,min,30.0,1.0,30.0,1.0,float32,30-day min of vpd_max from t-30 to t-1
+1,vpd_max_roll_max_30,rolling,vpd_max,max,30.0,1.0,30.0,1.0,float32,30-day max of vpd_max from t-30 to t-1
+1,vpd_max_roll_std_30,rolling,vpd_max,std,30.0,1.0,30.0,1.0,float32,30-day std of vpd_max from t-30 to t-1
+1,month,calendar,date,,,,,,int8,Target date month (1-12)
+1,day_of_year,calendar,date,,,,,,int16,Target date day of year (1-366)
+1,season,calendar,date,,,,,,int8,"Winter=0, Spring=1, Summer=2, Autumn=3"
+1,month_sin,calendar,date,,,,,,float32,Cyclical month sine encoding
+1,month_cos,calendar,date,,,,,,float32,Cyclical month cosine encoding
+1,day_of_year_sin,calendar,date,,,,,,float32,Cyclical day of year sine encoding
+1,day_of_year_cos,calendar,date,,,,,,float32,Cyclical day of year cosine encoding
+1,elevation,static,elevation,,,,,,float32,Time-invariant grid elevation obtained during soil data collection
+3,temp_max_lag_3,lag,temp_max,,,3.0,3.0,3.0,float32,temp_max observed at t-3
+3,temp_mean_lag_3,lag,temp_mean,,,3.0,3.0,3.0,float32,temp_mean observed at t-3
+3,humidity_mean_lag_3,lag,humidity_mean,,,3.0,3.0,3.0,float32,humidity_mean observed at t-3
+3,dew_point_mean_lag_3,lag,dew_point_mean,,,3.0,3.0,3.0,float32,dew_point_mean observed at t-3
+3,precipitation_sum_lag_3,lag,precipitation_sum,,,3.0,3.0,3.0,float32,precipitation_sum observed at t-3
+3,wind_speed_max_lag_3,lag,wind_speed_max,,,3.0,3.0,3.0,float32,wind_speed_max observed at t-3
+3,wind_gusts_max_lag_3,lag,wind_gusts_max,,,3.0,3.0,3.0,float32,wind_gusts_max observed at t-3
+3,evapotranspiration_et0_lag_3,lag,evapotranspiration_et0,,,3.0,3.0,3.0,float32,evapotranspiration_et0 observed at t-3
+3,soil_moisture_surface_lag_3,lag,soil_moisture_surface,,,3.0,3.0,3.0,float32,soil_moisture_surface observed at t-3
+3,soil_moisture_root_zone_lag_3,lag,soil_moisture_root_zone,,,3.0,3.0,3.0,float32,soil_moisture_root_zone observed at t-3
+3,soil_temperature_lag_3,lag,soil_temperature,,,3.0,3.0,3.0,float32,soil_temperature observed at t-3
+3,vpd_max_lag_3,lag,vpd_max,,,3.0,3.0,3.0,float32,vpd_max observed at t-3
+3,temp_max_roll_mean_3,rolling,temp_max,mean,3.0,3.0,5.0,3.0,float32,3-day mean of temp_max from t-5 to t-3
+3,temp_max_roll_min_3,rolling,temp_max,min,3.0,3.0,5.0,3.0,float32,3-day min of temp_max from t-5 to t-3
+3,temp_max_roll_max_3,rolling,temp_max,max,3.0,3.0,5.0,3.0,float32,3-day max of temp_max from t-5 to t-3
+3,temp_max_roll_std_3,rolling,temp_max,std,3.0,3.0,5.0,3.0,float32,3-day std of temp_max from t-5 to t-3
+3,temp_max_roll_mean_7,rolling,temp_max,mean,7.0,3.0,9.0,3.0,float32,7-day mean of temp_max from t-9 to t-3
+3,temp_max_roll_min_7,rolling,temp_max,min,7.0,3.0,9.0,3.0,float32,7-day min of temp_max from t-9 to t-3
+3,temp_max_roll_max_7,rolling,temp_max,max,7.0,3.0,9.0,3.0,float32,7-day max of temp_max from t-9 to t-3
+3,temp_max_roll_std_7,rolling,temp_max,std,7.0,3.0,9.0,3.0,float32,7-day std of temp_max from t-9 to t-3
+3,temp_max_roll_mean_14,rolling,temp_max,mean,14.0,3.0,16.0,3.0,float32,14-day mean of temp_max from t-16 to t-3
+3,temp_max_roll_min_14,rolling,temp_max,min,14.0,3.0,16.0,3.0,float32,14-day min of temp_max from t-16 to t-3
+3,temp_max_roll_max_14,rolling,temp_max,max,14.0,3.0,16.0,3.0,float32,14-day max of temp_max from t-16 to t-3
+3,temp_max_roll_std_14,rolling,temp_max,std,14.0,3.0,16.0,3.0,float32,14-day std of temp_max from t-16 to t-3
+3,temp_max_roll_mean_30,rolling,temp_max,mean,30.0,3.0,32.0,3.0,float32,30-day mean of temp_max from t-32 to t-3
+3,temp_max_roll_min_30,rolling,temp_max,min,30.0,3.0,32.0,3.0,float32,30-day min of temp_max from t-32 to t-3
+3,temp_max_roll_max_30,rolling,temp_max,max,30.0,3.0,32.0,3.0,float32,30-day max of temp_max from t-32 to t-3
+3,temp_max_roll_std_30,rolling,temp_max,std,30.0,3.0,32.0,3.0,float32,30-day std of temp_max from t-32 to t-3
+3,temp_mean_roll_mean_3,rolling,temp_mean,mean,3.0,3.0,5.0,3.0,float32,3-day mean of temp_mean from t-5 to t-3
+3,temp_mean_roll_min_3,rolling,temp_mean,min,3.0,3.0,5.0,3.0,float32,3-day min of temp_mean from t-5 to t-3
+3,temp_mean_roll_max_3,rolling,temp_mean,max,3.0,3.0,5.0,3.0,float32,3-day max of temp_mean from t-5 to t-3
+3,temp_mean_roll_std_3,rolling,temp_mean,std,3.0,3.0,5.0,3.0,float32,3-day std of temp_mean from t-5 to t-3
+3,temp_mean_roll_mean_7,rolling,temp_mean,mean,7.0,3.0,9.0,3.0,float32,7-day mean of temp_mean from t-9 to t-3
+3,temp_mean_roll_min_7,rolling,temp_mean,min,7.0,3.0,9.0,3.0,float32,7-day min of temp_mean from t-9 to t-3
+3,temp_mean_roll_max_7,rolling,temp_mean,max,7.0,3.0,9.0,3.0,float32,7-day max of temp_mean from t-9 to t-3
+3,temp_mean_roll_std_7,rolling,temp_mean,std,7.0,3.0,9.0,3.0,float32,7-day std of temp_mean from t-9 to t-3
+3,temp_mean_roll_mean_14,rolling,temp_mean,mean,14.0,3.0,16.0,3.0,float32,14-day mean of temp_mean from t-16 to t-3
+3,temp_mean_roll_min_14,rolling,temp_mean,min,14.0,3.0,16.0,3.0,float32,14-day min of temp_mean from t-16 to t-3
+3,temp_mean_roll_max_14,rolling,temp_mean,max,14.0,3.0,16.0,3.0,float32,14-day max of temp_mean from t-16 to t-3
+3,temp_mean_roll_std_14,rolling,temp_mean,std,14.0,3.0,16.0,3.0,float32,14-day std of temp_mean from t-16 to t-3
+3,temp_mean_roll_mean_30,rolling,temp_mean,mean,30.0,3.0,32.0,3.0,float32,30-day mean of temp_mean from t-32 to t-3
+3,temp_mean_roll_min_30,rolling,temp_mean,min,30.0,3.0,32.0,3.0,float32,30-day min of temp_mean from t-32 to t-3
+3,temp_mean_roll_max_30,rolling,temp_mean,max,30.0,3.0,32.0,3.0,float32,30-day max of temp_mean from t-32 to t-3
+3,temp_mean_roll_std_30,rolling,temp_mean,std,30.0,3.0,32.0,3.0,float32,30-day std of temp_mean from t-32 to t-3
+3,humidity_mean_roll_mean_3,rolling,humidity_mean,mean,3.0,3.0,5.0,3.0,float32,3-day mean of humidity_mean from t-5 to t-3
+3,humidity_mean_roll_min_3,rolling,humidity_mean,min,3.0,3.0,5.0,3.0,float32,3-day min of humidity_mean from t-5 to t-3
+3,humidity_mean_roll_max_3,rolling,humidity_mean,max,3.0,3.0,5.0,3.0,float32,3-day max of humidity_mean from t-5 to t-3
+3,humidity_mean_roll_std_3,rolling,humidity_mean,std,3.0,3.0,5.0,3.0,float32,3-day std of humidity_mean from t-5 to t-3
+3,humidity_mean_roll_mean_7,rolling,humidity_mean,mean,7.0,3.0,9.0,3.0,float32,7-day mean of humidity_mean from t-9 to t-3
+3,humidity_mean_roll_min_7,rolling,humidity_mean,min,7.0,3.0,9.0,3.0,float32,7-day min of humidity_mean from t-9 to t-3
+3,humidity_mean_roll_max_7,rolling,humidity_mean,max,7.0,3.0,9.0,3.0,float32,7-day max of humidity_mean from t-9 to t-3
+3,humidity_mean_roll_std_7,rolling,humidity_mean,std,7.0,3.0,9.0,3.0,float32,7-day std of humidity_mean from t-9 to t-3
+3,humidity_mean_roll_mean_14,rolling,humidity_mean,mean,14.0,3.0,16.0,3.0,float32,14-day mean of humidity_mean from t-16 to t-3
+3,humidity_mean_roll_min_14,rolling,humidity_mean,min,14.0,3.0,16.0,3.0,float32,14-day min of humidity_mean from t-16 to t-3
+3,humidity_mean_roll_max_14,rolling,humidity_mean,max,14.0,3.0,16.0,3.0,float32,14-day max of humidity_mean from t-16 to t-3
+3,humidity_mean_roll_std_14,rolling,humidity_mean,std,14.0,3.0,16.0,3.0,float32,14-day std of humidity_mean from t-16 to t-3
+3,humidity_mean_roll_mean_30,rolling,humidity_mean,mean,30.0,3.0,32.0,3.0,float32,30-day mean of humidity_mean from t-32 to t-3
+3,humidity_mean_roll_min_30,rolling,humidity_mean,min,30.0,3.0,32.0,3.0,float32,30-day min of humidity_mean from t-32 to t-3
+3,humidity_mean_roll_max_30,rolling,humidity_mean,max,30.0,3.0,32.0,3.0,float32,30-day max of humidity_mean from t-32 to t-3
+3,humidity_mean_roll_std_30,rolling,humidity_mean,std,30.0,3.0,32.0,3.0,float32,30-day std of humidity_mean from t-32 to t-3
+3,dew_point_mean_roll_mean_3,rolling,dew_point_mean,mean,3.0,3.0,5.0,3.0,float32,3-day mean of dew_point_mean from t-5 to t-3
+3,dew_point_mean_roll_mean_7,rolling,dew_point_mean,mean,7.0,3.0,9.0,3.0,float32,7-day mean of dew_point_mean from t-9 to t-3
+3,dew_point_mean_roll_mean_14,rolling,dew_point_mean,mean,14.0,3.0,16.0,3.0,float32,14-day mean of dew_point_mean from t-16 to t-3
+3,dew_point_mean_roll_mean_30,rolling,dew_point_mean,mean,30.0,3.0,32.0,3.0,float32,30-day mean of dew_point_mean from t-32 to t-3
+3,precipitation_sum_roll_min_3,rolling,precipitation_sum,min,3.0,3.0,5.0,3.0,float32,3-day min of precipitation_sum from t-5 to t-3
+3,precipitation_sum_roll_max_3,rolling,precipitation_sum,max,3.0,3.0,5.0,3.0,float32,3-day max of precipitation_sum from t-5 to t-3
+3,precipitation_sum_roll_sum_3,rolling,precipitation_sum,sum,3.0,3.0,5.0,3.0,float32,3-day sum of precipitation_sum from t-5 to t-3
+3,precipitation_sum_roll_min_7,rolling,precipitation_sum,min,7.0,3.0,9.0,3.0,float32,7-day min of precipitation_sum from t-9 to t-3
+3,precipitation_sum_roll_max_7,rolling,precipitation_sum,max,7.0,3.0,9.0,3.0,float32,7-day max of precipitation_sum from t-9 to t-3
+3,precipitation_sum_roll_sum_7,rolling,precipitation_sum,sum,7.0,3.0,9.0,3.0,float32,7-day sum of precipitation_sum from t-9 to t-3
+3,precipitation_sum_roll_min_14,rolling,precipitation_sum,min,14.0,3.0,16.0,3.0,float32,14-day min of precipitation_sum from t-16 to t-3
+3,precipitation_sum_roll_max_14,rolling,precipitation_sum,max,14.0,3.0,16.0,3.0,float32,14-day max of precipitation_sum from t-16 to t-3
+3,precipitation_sum_roll_sum_14,rolling,precipitation_sum,sum,14.0,3.0,16.0,3.0,float32,14-day sum of precipitation_sum from t-16 to t-3
+3,precipitation_sum_roll_min_30,rolling,precipitation_sum,min,30.0,3.0,32.0,3.0,float32,30-day min of precipitation_sum from t-32 to t-3
+3,precipitation_sum_roll_max_30,rolling,precipitation_sum,max,30.0,3.0,32.0,3.0,float32,30-day max of precipitation_sum from t-32 to t-3
+3,precipitation_sum_roll_sum_30,rolling,precipitation_sum,sum,30.0,3.0,32.0,3.0,float32,30-day sum of precipitation_sum from t-32 to t-3
+3,wind_speed_max_roll_mean_3,rolling,wind_speed_max,mean,3.0,3.0,5.0,3.0,float32,3-day mean of wind_speed_max from t-5 to t-3
+3,wind_speed_max_roll_min_3,rolling,wind_speed_max,min,3.0,3.0,5.0,3.0,float32,3-day min of wind_speed_max from t-5 to t-3
+3,wind_speed_max_roll_max_3,rolling,wind_speed_max,max,3.0,3.0,5.0,3.0,float32,3-day max of wind_speed_max from t-5 to t-3
+3,wind_speed_max_roll_std_3,rolling,wind_speed_max,std,3.0,3.0,5.0,3.0,float32,3-day std of wind_speed_max from t-5 to t-3
+3,wind_speed_max_roll_mean_7,rolling,wind_speed_max,mean,7.0,3.0,9.0,3.0,float32,7-day mean of wind_speed_max from t-9 to t-3
+3,wind_speed_max_roll_min_7,rolling,wind_speed_max,min,7.0,3.0,9.0,3.0,float32,7-day min of wind_speed_max from t-9 to t-3
+3,wind_speed_max_roll_max_7,rolling,wind_speed_max,max,7.0,3.0,9.0,3.0,float32,7-day max of wind_speed_max from t-9 to t-3
+3,wind_speed_max_roll_std_7,rolling,wind_speed_max,std,7.0,3.0,9.0,3.0,float32,7-day std of wind_speed_max from t-9 to t-3
+3,wind_speed_max_roll_mean_14,rolling,wind_speed_max,mean,14.0,3.0,16.0,3.0,float32,14-day mean of wind_speed_max from t-16 to t-3
+3,wind_speed_max_roll_min_14,rolling,wind_speed_max,min,14.0,3.0,16.0,3.0,float32,14-day min of wind_speed_max from t-16 to t-3
+3,wind_speed_max_roll_max_14,rolling,wind_speed_max,max,14.0,3.0,16.0,3.0,float32,14-day max of wind_speed_max from t-16 to t-3
+3,wind_speed_max_roll_std_14,rolling,wind_speed_max,std,14.0,3.0,16.0,3.0,float32,14-day std of wind_speed_max from t-16 to t-3
+3,wind_speed_max_roll_mean_30,rolling,wind_speed_max,mean,30.0,3.0,32.0,3.0,float32,30-day mean of wind_speed_max from t-32 to t-3
+3,wind_speed_max_roll_min_30,rolling,wind_speed_max,min,30.0,3.0,32.0,3.0,float32,30-day min of wind_speed_max from t-32 to t-3
+3,wind_speed_max_roll_max_30,rolling,wind_speed_max,max,30.0,3.0,32.0,3.0,float32,30-day max of wind_speed_max from t-32 to t-3
+3,wind_speed_max_roll_std_30,rolling,wind_speed_max,std,30.0,3.0,32.0,3.0,float32,30-day std of wind_speed_max from t-32 to t-3
+3,wind_gusts_max_roll_mean_3,rolling,wind_gusts_max,mean,3.0,3.0,5.0,3.0,float32,3-day mean of wind_gusts_max from t-5 to t-3
+3,wind_gusts_max_roll_min_3,rolling,wind_gusts_max,min,3.0,3.0,5.0,3.0,float32,3-day min of wind_gusts_max from t-5 to t-3
+3,wind_gusts_max_roll_max_3,rolling,wind_gusts_max,max,3.0,3.0,5.0,3.0,float32,3-day max of wind_gusts_max from t-5 to t-3
+3,wind_gusts_max_roll_mean_7,rolling,wind_gusts_max,mean,7.0,3.0,9.0,3.0,float32,7-day mean of wind_gusts_max from t-9 to t-3
+3,wind_gusts_max_roll_min_7,rolling,wind_gusts_max,min,7.0,3.0,9.0,3.0,float32,7-day min of wind_gusts_max from t-9 to t-3
+3,wind_gusts_max_roll_max_7,rolling,wind_gusts_max,max,7.0,3.0,9.0,3.0,float32,7-day max of wind_gusts_max from t-9 to t-3
+3,wind_gusts_max_roll_mean_14,rolling,wind_gusts_max,mean,14.0,3.0,16.0,3.0,float32,14-day mean of wind_gusts_max from t-16 to t-3
+3,wind_gusts_max_roll_min_14,rolling,wind_gusts_max,min,14.0,3.0,16.0,3.0,float32,14-day min of wind_gusts_max from t-16 to t-3
+3,wind_gusts_max_roll_max_14,rolling,wind_gusts_max,max,14.0,3.0,16.0,3.0,float32,14-day max of wind_gusts_max from t-16 to t-3
+3,wind_gusts_max_roll_mean_30,rolling,wind_gusts_max,mean,30.0,3.0,32.0,3.0,float32,30-day mean of wind_gusts_max from t-32 to t-3
+3,wind_gusts_max_roll_min_30,rolling,wind_gusts_max,min,30.0,3.0,32.0,3.0,float32,30-day min of wind_gusts_max from t-32 to t-3
+3,wind_gusts_max_roll_max_30,rolling,wind_gusts_max,max,30.0,3.0,32.0,3.0,float32,30-day max of wind_gusts_max from t-32 to t-3
+3,evapotranspiration_et0_roll_mean_3,rolling,evapotranspiration_et0,mean,3.0,3.0,5.0,3.0,float32,3-day mean of evapotranspiration_et0 from t-5 to t-3
+3,evapotranspiration_et0_roll_sum_3,rolling,evapotranspiration_et0,sum,3.0,3.0,5.0,3.0,float32,3-day sum of evapotranspiration_et0 from t-5 to t-3
+3,evapotranspiration_et0_roll_mean_7,rolling,evapotranspiration_et0,mean,7.0,3.0,9.0,3.0,float32,7-day mean of evapotranspiration_et0 from t-9 to t-3
+3,evapotranspiration_et0_roll_sum_7,rolling,evapotranspiration_et0,sum,7.0,3.0,9.0,3.0,float32,7-day sum of evapotranspiration_et0 from t-9 to t-3
+3,evapotranspiration_et0_roll_mean_14,rolling,evapotranspiration_et0,mean,14.0,3.0,16.0,3.0,float32,14-day mean of evapotranspiration_et0 from t-16 to t-3
+3,evapotranspiration_et0_roll_sum_14,rolling,evapotranspiration_et0,sum,14.0,3.0,16.0,3.0,float32,14-day sum of evapotranspiration_et0 from t-16 to t-3
+3,evapotranspiration_et0_roll_mean_30,rolling,evapotranspiration_et0,mean,30.0,3.0,32.0,3.0,float32,30-day mean of evapotranspiration_et0 from t-32 to t-3
+3,evapotranspiration_et0_roll_sum_30,rolling,evapotranspiration_et0,sum,30.0,3.0,32.0,3.0,float32,30-day sum of evapotranspiration_et0 from t-32 to t-3
+3,soil_moisture_surface_roll_mean_3,rolling,soil_moisture_surface,mean,3.0,3.0,5.0,3.0,float32,3-day mean of soil_moisture_surface from t-5 to t-3
+3,soil_moisture_surface_roll_min_3,rolling,soil_moisture_surface,min,3.0,3.0,5.0,3.0,float32,3-day min of soil_moisture_surface from t-5 to t-3
+3,soil_moisture_surface_roll_max_3,rolling,soil_moisture_surface,max,3.0,3.0,5.0,3.0,float32,3-day max of soil_moisture_surface from t-5 to t-3
+3,soil_moisture_surface_roll_std_3,rolling,soil_moisture_surface,std,3.0,3.0,5.0,3.0,float32,3-day std of soil_moisture_surface from t-5 to t-3
+3,soil_moisture_surface_roll_mean_7,rolling,soil_moisture_surface,mean,7.0,3.0,9.0,3.0,float32,7-day mean of soil_moisture_surface from t-9 to t-3
+3,soil_moisture_surface_roll_min_7,rolling,soil_moisture_surface,min,7.0,3.0,9.0,3.0,float32,7-day min of soil_moisture_surface from t-9 to t-3
+3,soil_moisture_surface_roll_max_7,rolling,soil_moisture_surface,max,7.0,3.0,9.0,3.0,float32,7-day max of soil_moisture_surface from t-9 to t-3
+3,soil_moisture_surface_roll_std_7,rolling,soil_moisture_surface,std,7.0,3.0,9.0,3.0,float32,7-day std of soil_moisture_surface from t-9 to t-3
+3,soil_moisture_surface_roll_mean_14,rolling,soil_moisture_surface,mean,14.0,3.0,16.0,3.0,float32,14-day mean of soil_moisture_surface from t-16 to t-3
+3,soil_moisture_surface_roll_min_14,rolling,soil_moisture_surface,min,14.0,3.0,16.0,3.0,float32,14-day min of soil_moisture_surface from t-16 to t-3
+3,soil_moisture_surface_roll_max_14,rolling,soil_moisture_surface,max,14.0,3.0,16.0,3.0,float32,14-day max of soil_moisture_surface from t-16 to t-3
+3,soil_moisture_surface_roll_std_14,rolling,soil_moisture_surface,std,14.0,3.0,16.0,3.0,float32,14-day std of soil_moisture_surface from t-16 to t-3
+3,soil_moisture_surface_roll_mean_30,rolling,soil_moisture_surface,mean,30.0,3.0,32.0,3.0,float32,30-day mean of soil_moisture_surface from t-32 to t-3
+3,soil_moisture_surface_roll_min_30,rolling,soil_moisture_surface,min,30.0,3.0,32.0,3.0,float32,30-day min of soil_moisture_surface from t-32 to t-3
+3,soil_moisture_surface_roll_max_30,rolling,soil_moisture_surface,max,30.0,3.0,32.0,3.0,float32,30-day max of soil_moisture_surface from t-32 to t-3
+3,soil_moisture_surface_roll_std_30,rolling,soil_moisture_surface,std,30.0,3.0,32.0,3.0,float32,30-day std of soil_moisture_surface from t-32 to t-3
+3,soil_moisture_root_zone_roll_mean_3,rolling,soil_moisture_root_zone,mean,3.0,3.0,5.0,3.0,float32,3-day mean of soil_moisture_root_zone from t-5 to t-3
+3,soil_moisture_root_zone_roll_min_3,rolling,soil_moisture_root_zone,min,3.0,3.0,5.0,3.0,float32,3-day min of soil_moisture_root_zone from t-5 to t-3
+3,soil_moisture_root_zone_roll_max_3,rolling,soil_moisture_root_zone,max,3.0,3.0,5.0,3.0,float32,3-day max of soil_moisture_root_zone from t-5 to t-3
+3,soil_moisture_root_zone_roll_std_3,rolling,soil_moisture_root_zone,std,3.0,3.0,5.0,3.0,float32,3-day std of soil_moisture_root_zone from t-5 to t-3
+3,soil_moisture_root_zone_roll_mean_7,rolling,soil_moisture_root_zone,mean,7.0,3.0,9.0,3.0,float32,7-day mean of soil_moisture_root_zone from t-9 to t-3
+3,soil_moisture_root_zone_roll_min_7,rolling,soil_moisture_root_zone,min,7.0,3.0,9.0,3.0,float32,7-day min of soil_moisture_root_zone from t-9 to t-3
+3,soil_moisture_root_zone_roll_max_7,rolling,soil_moisture_root_zone,max,7.0,3.0,9.0,3.0,float32,7-day max of soil_moisture_root_zone from t-9 to t-3
+3,soil_moisture_root_zone_roll_std_7,rolling,soil_moisture_root_zone,std,7.0,3.0,9.0,3.0,float32,7-day std of soil_moisture_root_zone from t-9 to t-3
+3,soil_moisture_root_zone_roll_mean_14,rolling,soil_moisture_root_zone,mean,14.0,3.0,16.0,3.0,float32,14-day mean of soil_moisture_root_zone from t-16 to t-3
+3,soil_moisture_root_zone_roll_min_14,rolling,soil_moisture_root_zone,min,14.0,3.0,16.0,3.0,float32,14-day min of soil_moisture_root_zone from t-16 to t-3
+3,soil_moisture_root_zone_roll_max_14,rolling,soil_moisture_root_zone,max,14.0,3.0,16.0,3.0,float32,14-day max of soil_moisture_root_zone from t-16 to t-3
+3,soil_moisture_root_zone_roll_std_14,rolling,soil_moisture_root_zone,std,14.0,3.0,16.0,3.0,float32,14-day std of soil_moisture_root_zone from t-16 to t-3
+3,soil_moisture_root_zone_roll_mean_30,rolling,soil_moisture_root_zone,mean,30.0,3.0,32.0,3.0,float32,30-day mean of soil_moisture_root_zone from t-32 to t-3
+3,soil_moisture_root_zone_roll_min_30,rolling,soil_moisture_root_zone,min,30.0,3.0,32.0,3.0,float32,30-day min of soil_moisture_root_zone from t-32 to t-3
+3,soil_moisture_root_zone_roll_max_30,rolling,soil_moisture_root_zone,max,30.0,3.0,32.0,3.0,float32,30-day max of soil_moisture_root_zone from t-32 to t-3
+3,soil_moisture_root_zone_roll_std_30,rolling,soil_moisture_root_zone,std,30.0,3.0,32.0,3.0,float32,30-day std of soil_moisture_root_zone from t-32 to t-3
+3,soil_temperature_roll_mean_3,rolling,soil_temperature,mean,3.0,3.0,5.0,3.0,float32,3-day mean of soil_temperature from t-5 to t-3
+3,soil_temperature_roll_min_3,rolling,soil_temperature,min,3.0,3.0,5.0,3.0,float32,3-day min of soil_temperature from t-5 to t-3
+3,soil_temperature_roll_max_3,rolling,soil_temperature,max,3.0,3.0,5.0,3.0,float32,3-day max of soil_temperature from t-5 to t-3
+3,soil_temperature_roll_mean_7,rolling,soil_temperature,mean,7.0,3.0,9.0,3.0,float32,7-day mean of soil_temperature from t-9 to t-3
+3,soil_temperature_roll_min_7,rolling,soil_temperature,min,7.0,3.0,9.0,3.0,float32,7-day min of soil_temperature from t-9 to t-3
+3,soil_temperature_roll_max_7,rolling,soil_temperature,max,7.0,3.0,9.0,3.0,float32,7-day max of soil_temperature from t-9 to t-3
+3,soil_temperature_roll_mean_14,rolling,soil_temperature,mean,14.0,3.0,16.0,3.0,float32,14-day mean of soil_temperature from t-16 to t-3
+3,soil_temperature_roll_min_14,rolling,soil_temperature,min,14.0,3.0,16.0,3.0,float32,14-day min of soil_temperature from t-16 to t-3
+3,soil_temperature_roll_max_14,rolling,soil_temperature,max,14.0,3.0,16.0,3.0,float32,14-day max of soil_temperature from t-16 to t-3
+3,soil_temperature_roll_mean_30,rolling,soil_temperature,mean,30.0,3.0,32.0,3.0,float32,30-day mean of soil_temperature from t-32 to t-3
+3,soil_temperature_roll_min_30,rolling,soil_temperature,min,30.0,3.0,32.0,3.0,float32,30-day min of soil_temperature from t-32 to t-3
+3,soil_temperature_roll_max_30,rolling,soil_temperature,max,30.0,3.0,32.0,3.0,float32,30-day max of soil_temperature from t-32 to t-3
+3,vpd_max_roll_mean_3,rolling,vpd_max,mean,3.0,3.0,5.0,3.0,float32,3-day mean of vpd_max from t-5 to t-3
+3,vpd_max_roll_min_3,rolling,vpd_max,min,3.0,3.0,5.0,3.0,float32,3-day min of vpd_max from t-5 to t-3
+3,vpd_max_roll_max_3,rolling,vpd_max,max,3.0,3.0,5.0,3.0,float32,3-day max of vpd_max from t-5 to t-3
+3,vpd_max_roll_std_3,rolling,vpd_max,std,3.0,3.0,5.0,3.0,float32,3-day std of vpd_max from t-5 to t-3
+3,vpd_max_roll_mean_7,rolling,vpd_max,mean,7.0,3.0,9.0,3.0,float32,7-day mean of vpd_max from t-9 to t-3
+3,vpd_max_roll_min_7,rolling,vpd_max,min,7.0,3.0,9.0,3.0,float32,7-day min of vpd_max from t-9 to t-3
+3,vpd_max_roll_max_7,rolling,vpd_max,max,7.0,3.0,9.0,3.0,float32,7-day max of vpd_max from t-9 to t-3
+3,vpd_max_roll_std_7,rolling,vpd_max,std,7.0,3.0,9.0,3.0,float32,7-day std of vpd_max from t-9 to t-3
+3,vpd_max_roll_mean_14,rolling,vpd_max,mean,14.0,3.0,16.0,3.0,float32,14-day mean of vpd_max from t-16 to t-3
+3,vpd_max_roll_min_14,rolling,vpd_max,min,14.0,3.0,16.0,3.0,float32,14-day min of vpd_max from t-16 to t-3
+3,vpd_max_roll_max_14,rolling,vpd_max,max,14.0,3.0,16.0,3.0,float32,14-day max of vpd_max from t-16 to t-3
+3,vpd_max_roll_std_14,rolling,vpd_max,std,14.0,3.0,16.0,3.0,float32,14-day std of vpd_max from t-16 to t-3
+3,vpd_max_roll_mean_30,rolling,vpd_max,mean,30.0,3.0,32.0,3.0,float32,30-day mean of vpd_max from t-32 to t-3
+3,vpd_max_roll_min_30,rolling,vpd_max,min,30.0,3.0,32.0,3.0,float32,30-day min of vpd_max from t-32 to t-3
+3,vpd_max_roll_max_30,rolling,vpd_max,max,30.0,3.0,32.0,3.0,float32,30-day max of vpd_max from t-32 to t-3
+3,vpd_max_roll_std_30,rolling,vpd_max,std,30.0,3.0,32.0,3.0,float32,30-day std of vpd_max from t-32 to t-3
+3,month,calendar,date,,,,,,int8,Target date month (1-12)
+3,day_of_year,calendar,date,,,,,,int16,Target date day of year (1-366)
+3,season,calendar,date,,,,,,int8,"Winter=0, Spring=1, Summer=2, Autumn=3"
+3,month_sin,calendar,date,,,,,,float32,Cyclical month sine encoding
+3,month_cos,calendar,date,,,,,,float32,Cyclical month cosine encoding
+3,day_of_year_sin,calendar,date,,,,,,float32,Cyclical day of year sine encoding
+3,day_of_year_cos,calendar,date,,,,,,float32,Cyclical day of year cosine encoding
+3,elevation,static,elevation,,,,,,float32,Time-invariant grid elevation obtained during soil data collection
+7,temp_max_lag_7,lag,temp_max,,,7.0,7.0,7.0,float32,temp_max observed at t-7
+7,temp_mean_lag_7,lag,temp_mean,,,7.0,7.0,7.0,float32,temp_mean observed at t-7
+7,humidity_mean_lag_7,lag,humidity_mean,,,7.0,7.0,7.0,float32,humidity_mean observed at t-7
+7,dew_point_mean_lag_7,lag,dew_point_mean,,,7.0,7.0,7.0,float32,dew_point_mean observed at t-7
+7,precipitation_sum_lag_7,lag,precipitation_sum,,,7.0,7.0,7.0,float32,precipitation_sum observed at t-7
+7,wind_speed_max_lag_7,lag,wind_speed_max,,,7.0,7.0,7.0,float32,wind_speed_max observed at t-7
+7,wind_gusts_max_lag_7,lag,wind_gusts_max,,,7.0,7.0,7.0,float32,wind_gusts_max observed at t-7
+7,evapotranspiration_et0_lag_7,lag,evapotranspiration_et0,,,7.0,7.0,7.0,float32,evapotranspiration_et0 observed at t-7
+7,soil_moisture_surface_lag_7,lag,soil_moisture_surface,,,7.0,7.0,7.0,float32,soil_moisture_surface observed at t-7
+7,soil_moisture_root_zone_lag_7,lag,soil_moisture_root_zone,,,7.0,7.0,7.0,float32,soil_moisture_root_zone observed at t-7
+7,soil_temperature_lag_7,lag,soil_temperature,,,7.0,7.0,7.0,float32,soil_temperature observed at t-7
+7,vpd_max_lag_7,lag,vpd_max,,,7.0,7.0,7.0,float32,vpd_max observed at t-7
+7,temp_max_roll_mean_3,rolling,temp_max,mean,3.0,7.0,9.0,7.0,float32,3-day mean of temp_max from t-9 to t-7
+7,temp_max_roll_min_3,rolling,temp_max,min,3.0,7.0,9.0,7.0,float32,3-day min of temp_max from t-9 to t-7
+7,temp_max_roll_max_3,rolling,temp_max,max,3.0,7.0,9.0,7.0,float32,3-day max of temp_max from t-9 to t-7
+7,temp_max_roll_std_3,rolling,temp_max,std,3.0,7.0,9.0,7.0,float32,3-day std of temp_max from t-9 to t-7
+7,temp_max_roll_mean_7,rolling,temp_max,mean,7.0,7.0,13.0,7.0,float32,7-day mean of temp_max from t-13 to t-7
+7,temp_max_roll_min_7,rolling,temp_max,min,7.0,7.0,13.0,7.0,float32,7-day min of temp_max from t-13 to t-7
+7,temp_max_roll_max_7,rolling,temp_max,max,7.0,7.0,13.0,7.0,float32,7-day max of temp_max from t-13 to t-7
+7,temp_max_roll_std_7,rolling,temp_max,std,7.0,7.0,13.0,7.0,float32,7-day std of temp_max from t-13 to t-7
+7,temp_max_roll_mean_14,rolling,temp_max,mean,14.0,7.0,20.0,7.0,float32,14-day mean of temp_max from t-20 to t-7
+7,temp_max_roll_min_14,rolling,temp_max,min,14.0,7.0,20.0,7.0,float32,14-day min of temp_max from t-20 to t-7
+7,temp_max_roll_max_14,rolling,temp_max,max,14.0,7.0,20.0,7.0,float32,14-day max of temp_max from t-20 to t-7
+7,temp_max_roll_std_14,rolling,temp_max,std,14.0,7.0,20.0,7.0,float32,14-day std of temp_max from t-20 to t-7
+7,temp_max_roll_mean_30,rolling,temp_max,mean,30.0,7.0,36.0,7.0,float32,30-day mean of temp_max from t-36 to t-7
+7,temp_max_roll_min_30,rolling,temp_max,min,30.0,7.0,36.0,7.0,float32,30-day min of temp_max from t-36 to t-7
+7,temp_max_roll_max_30,rolling,temp_max,max,30.0,7.0,36.0,7.0,float32,30-day max of temp_max from t-36 to t-7
+7,temp_max_roll_std_30,rolling,temp_max,std,30.0,7.0,36.0,7.0,float32,30-day std of temp_max from t-36 to t-7
+7,temp_mean_roll_mean_3,rolling,temp_mean,mean,3.0,7.0,9.0,7.0,float32,3-day mean of temp_mean from t-9 to t-7
+7,temp_mean_roll_min_3,rolling,temp_mean,min,3.0,7.0,9.0,7.0,float32,3-day min of temp_mean from t-9 to t-7
+7,temp_mean_roll_max_3,rolling,temp_mean,max,3.0,7.0,9.0,7.0,float32,3-day max of temp_mean from t-9 to t-7
+7,temp_mean_roll_std_3,rolling,temp_mean,std,3.0,7.0,9.0,7.0,float32,3-day std of temp_mean from t-9 to t-7
+7,temp_mean_roll_mean_7,rolling,temp_mean,mean,7.0,7.0,13.0,7.0,float32,7-day mean of temp_mean from t-13 to t-7
+7,temp_mean_roll_min_7,rolling,temp_mean,min,7.0,7.0,13.0,7.0,float32,7-day min of temp_mean from t-13 to t-7
+7,temp_mean_roll_max_7,rolling,temp_mean,max,7.0,7.0,13.0,7.0,float32,7-day max of temp_mean from t-13 to t-7
+7,temp_mean_roll_std_7,rolling,temp_mean,std,7.0,7.0,13.0,7.0,float32,7-day std of temp_mean from t-13 to t-7
+7,temp_mean_roll_mean_14,rolling,temp_mean,mean,14.0,7.0,20.0,7.0,float32,14-day mean of temp_mean from t-20 to t-7
+7,temp_mean_roll_min_14,rolling,temp_mean,min,14.0,7.0,20.0,7.0,float32,14-day min of temp_mean from t-20 to t-7
+7,temp_mean_roll_max_14,rolling,temp_mean,max,14.0,7.0,20.0,7.0,float32,14-day max of temp_mean from t-20 to t-7
+7,temp_mean_roll_std_14,rolling,temp_mean,std,14.0,7.0,20.0,7.0,float32,14-day std of temp_mean from t-20 to t-7
+7,temp_mean_roll_mean_30,rolling,temp_mean,mean,30.0,7.0,36.0,7.0,float32,30-day mean of temp_mean from t-36 to t-7
+7,temp_mean_roll_min_30,rolling,temp_mean,min,30.0,7.0,36.0,7.0,float32,30-day min of temp_mean from t-36 to t-7
+7,temp_mean_roll_max_30,rolling,temp_mean,max,30.0,7.0,36.0,7.0,float32,30-day max of temp_mean from t-36 to t-7
+7,temp_mean_roll_std_30,rolling,temp_mean,std,30.0,7.0,36.0,7.0,float32,30-day std of temp_mean from t-36 to t-7
+7,humidity_mean_roll_mean_3,rolling,humidity_mean,mean,3.0,7.0,9.0,7.0,float32,3-day mean of humidity_mean from t-9 to t-7
+7,humidity_mean_roll_min_3,rolling,humidity_mean,min,3.0,7.0,9.0,7.0,float32,3-day min of humidity_mean from t-9 to t-7
+7,humidity_mean_roll_max_3,rolling,humidity_mean,max,3.0,7.0,9.0,7.0,float32,3-day max of humidity_mean from t-9 to t-7
+7,humidity_mean_roll_std_3,rolling,humidity_mean,std,3.0,7.0,9.0,7.0,float32,3-day std of humidity_mean from t-9 to t-7
+7,humidity_mean_roll_mean_7,rolling,humidity_mean,mean,7.0,7.0,13.0,7.0,float32,7-day mean of humidity_mean from t-13 to t-7
+7,humidity_mean_roll_min_7,rolling,humidity_mean,min,7.0,7.0,13.0,7.0,float32,7-day min of humidity_mean from t-13 to t-7
+7,humidity_mean_roll_max_7,rolling,humidity_mean,max,7.0,7.0,13.0,7.0,float32,7-day max of humidity_mean from t-13 to t-7
+7,humidity_mean_roll_std_7,rolling,humidity_mean,std,7.0,7.0,13.0,7.0,float32,7-day std of humidity_mean from t-13 to t-7
+7,humidity_mean_roll_mean_14,rolling,humidity_mean,mean,14.0,7.0,20.0,7.0,float32,14-day mean of humidity_mean from t-20 to t-7
+7,humidity_mean_roll_min_14,rolling,humidity_mean,min,14.0,7.0,20.0,7.0,float32,14-day min of humidity_mean from t-20 to t-7
+7,humidity_mean_roll_max_14,rolling,humidity_mean,max,14.0,7.0,20.0,7.0,float32,14-day max of humidity_mean from t-20 to t-7
+7,humidity_mean_roll_std_14,rolling,humidity_mean,std,14.0,7.0,20.0,7.0,float32,14-day std of humidity_mean from t-20 to t-7
+7,humidity_mean_roll_mean_30,rolling,humidity_mean,mean,30.0,7.0,36.0,7.0,float32,30-day mean of humidity_mean from t-36 to t-7
+7,humidity_mean_roll_min_30,rolling,humidity_mean,min,30.0,7.0,36.0,7.0,float32,30-day min of humidity_mean from t-36 to t-7
+7,humidity_mean_roll_max_30,rolling,humidity_mean,max,30.0,7.0,36.0,7.0,float32,30-day max of humidity_mean from t-36 to t-7
+7,humidity_mean_roll_std_30,rolling,humidity_mean,std,30.0,7.0,36.0,7.0,float32,30-day std of humidity_mean from t-36 to t-7
+7,dew_point_mean_roll_mean_3,rolling,dew_point_mean,mean,3.0,7.0,9.0,7.0,float32,3-day mean of dew_point_mean from t-9 to t-7
+7,dew_point_mean_roll_mean_7,rolling,dew_point_mean,mean,7.0,7.0,13.0,7.0,float32,7-day mean of dew_point_mean from t-13 to t-7
+7,dew_point_mean_roll_mean_14,rolling,dew_point_mean,mean,14.0,7.0,20.0,7.0,float32,14-day mean of dew_point_mean from t-20 to t-7
+7,dew_point_mean_roll_mean_30,rolling,dew_point_mean,mean,30.0,7.0,36.0,7.0,float32,30-day mean of dew_point_mean from t-36 to t-7
+7,precipitation_sum_roll_min_3,rolling,precipitation_sum,min,3.0,7.0,9.0,7.0,float32,3-day min of precipitation_sum from t-9 to t-7
+7,precipitation_sum_roll_max_3,rolling,precipitation_sum,max,3.0,7.0,9.0,7.0,float32,3-day max of precipitation_sum from t-9 to t-7
+7,precipitation_sum_roll_sum_3,rolling,precipitation_sum,sum,3.0,7.0,9.0,7.0,float32,3-day sum of precipitation_sum from t-9 to t-7
+7,precipitation_sum_roll_min_7,rolling,precipitation_sum,min,7.0,7.0,13.0,7.0,float32,7-day min of precipitation_sum from t-13 to t-7
+7,precipitation_sum_roll_max_7,rolling,precipitation_sum,max,7.0,7.0,13.0,7.0,float32,7-day max of precipitation_sum from t-13 to t-7
+7,precipitation_sum_roll_sum_7,rolling,precipitation_sum,sum,7.0,7.0,13.0,7.0,float32,7-day sum of precipitation_sum from t-13 to t-7
+7,precipitation_sum_roll_min_14,rolling,precipitation_sum,min,14.0,7.0,20.0,7.0,float32,14-day min of precipitation_sum from t-20 to t-7
+7,precipitation_sum_roll_max_14,rolling,precipitation_sum,max,14.0,7.0,20.0,7.0,float32,14-day max of precipitation_sum from t-20 to t-7
+7,precipitation_sum_roll_sum_14,rolling,precipitation_sum,sum,14.0,7.0,20.0,7.0,float32,14-day sum of precipitation_sum from t-20 to t-7
+7,precipitation_sum_roll_min_30,rolling,precipitation_sum,min,30.0,7.0,36.0,7.0,float32,30-day min of precipitation_sum from t-36 to t-7
+7,precipitation_sum_roll_max_30,rolling,precipitation_sum,max,30.0,7.0,36.0,7.0,float32,30-day max of precipitation_sum from t-36 to t-7
+7,precipitation_sum_roll_sum_30,rolling,precipitation_sum,sum,30.0,7.0,36.0,7.0,float32,30-day sum of precipitation_sum from t-36 to t-7
+7,wind_speed_max_roll_mean_3,rolling,wind_speed_max,mean,3.0,7.0,9.0,7.0,float32,3-day mean of wind_speed_max from t-9 to t-7
+7,wind_speed_max_roll_min_3,rolling,wind_speed_max,min,3.0,7.0,9.0,7.0,float32,3-day min of wind_speed_max from t-9 to t-7
+7,wind_speed_max_roll_max_3,rolling,wind_speed_max,max,3.0,7.0,9.0,7.0,float32,3-day max of wind_speed_max from t-9 to t-7
+7,wind_speed_max_roll_std_3,rolling,wind_speed_max,std,3.0,7.0,9.0,7.0,float32,3-day std of wind_speed_max from t-9 to t-7
+7,wind_speed_max_roll_mean_7,rolling,wind_speed_max,mean,7.0,7.0,13.0,7.0,float32,7-day mean of wind_speed_max from t-13 to t-7
+7,wind_speed_max_roll_min_7,rolling,wind_speed_max,min,7.0,7.0,13.0,7.0,float32,7-day min of wind_speed_max from t-13 to t-7
+7,wind_speed_max_roll_max_7,rolling,wind_speed_max,max,7.0,7.0,13.0,7.0,float32,7-day max of wind_speed_max from t-13 to t-7
+7,wind_speed_max_roll_std_7,rolling,wind_speed_max,std,7.0,7.0,13.0,7.0,float32,7-day std of wind_speed_max from t-13 to t-7
+7,wind_speed_max_roll_mean_14,rolling,wind_speed_max,mean,14.0,7.0,20.0,7.0,float32,14-day mean of wind_speed_max from t-20 to t-7
+7,wind_speed_max_roll_min_14,rolling,wind_speed_max,min,14.0,7.0,20.0,7.0,float32,14-day min of wind_speed_max from t-20 to t-7
+7,wind_speed_max_roll_max_14,rolling,wind_speed_max,max,14.0,7.0,20.0,7.0,float32,14-day max of wind_speed_max from t-20 to t-7
+7,wind_speed_max_roll_std_14,rolling,wind_speed_max,std,14.0,7.0,20.0,7.0,float32,14-day std of wind_speed_max from t-20 to t-7
+7,wind_speed_max_roll_mean_30,rolling,wind_speed_max,mean,30.0,7.0,36.0,7.0,float32,30-day mean of wind_speed_max from t-36 to t-7
+7,wind_speed_max_roll_min_30,rolling,wind_speed_max,min,30.0,7.0,36.0,7.0,float32,30-day min of wind_speed_max from t-36 to t-7
+7,wind_speed_max_roll_max_30,rolling,wind_speed_max,max,30.0,7.0,36.0,7.0,float32,30-day max of wind_speed_max from t-36 to t-7
+7,wind_speed_max_roll_std_30,rolling,wind_speed_max,std,30.0,7.0,36.0,7.0,float32,30-day std of wind_speed_max from t-36 to t-7
+7,wind_gusts_max_roll_mean_3,rolling,wind_gusts_max,mean,3.0,7.0,9.0,7.0,float32,3-day mean of wind_gusts_max from t-9 to t-7
+7,wind_gusts_max_roll_min_3,rolling,wind_gusts_max,min,3.0,7.0,9.0,7.0,float32,3-day min of wind_gusts_max from t-9 to t-7
+7,wind_gusts_max_roll_max_3,rolling,wind_gusts_max,max,3.0,7.0,9.0,7.0,float32,3-day max of wind_gusts_max from t-9 to t-7
+7,wind_gusts_max_roll_mean_7,rolling,wind_gusts_max,mean,7.0,7.0,13.0,7.0,float32,7-day mean of wind_gusts_max from t-13 to t-7
+7,wind_gusts_max_roll_min_7,rolling,wind_gusts_max,min,7.0,7.0,13.0,7.0,float32,7-day min of wind_gusts_max from t-13 to t-7
+7,wind_gusts_max_roll_max_7,rolling,wind_gusts_max,max,7.0,7.0,13.0,7.0,float32,7-day max of wind_gusts_max from t-13 to t-7
+7,wind_gusts_max_roll_mean_14,rolling,wind_gusts_max,mean,14.0,7.0,20.0,7.0,float32,14-day mean of wind_gusts_max from t-20 to t-7
+7,wind_gusts_max_roll_min_14,rolling,wind_gusts_max,min,14.0,7.0,20.0,7.0,float32,14-day min of wind_gusts_max from t-20 to t-7
+7,wind_gusts_max_roll_max_14,rolling,wind_gusts_max,max,14.0,7.0,20.0,7.0,float32,14-day max of wind_gusts_max from t-20 to t-7
+7,wind_gusts_max_roll_mean_30,rolling,wind_gusts_max,mean,30.0,7.0,36.0,7.0,float32,30-day mean of wind_gusts_max from t-36 to t-7
+7,wind_gusts_max_roll_min_30,rolling,wind_gusts_max,min,30.0,7.0,36.0,7.0,float32,30-day min of wind_gusts_max from t-36 to t-7
+7,wind_gusts_max_roll_max_30,rolling,wind_gusts_max,max,30.0,7.0,36.0,7.0,float32,30-day max of wind_gusts_max from t-36 to t-7
+7,evapotranspiration_et0_roll_mean_3,rolling,evapotranspiration_et0,mean,3.0,7.0,9.0,7.0,float32,3-day mean of evapotranspiration_et0 from t-9 to t-7
+7,evapotranspiration_et0_roll_sum_3,rolling,evapotranspiration_et0,sum,3.0,7.0,9.0,7.0,float32,3-day sum of evapotranspiration_et0 from t-9 to t-7
+7,evapotranspiration_et0_roll_mean_7,rolling,evapotranspiration_et0,mean,7.0,7.0,13.0,7.0,float32,7-day mean of evapotranspiration_et0 from t-13 to t-7
+7,evapotranspiration_et0_roll_sum_7,rolling,evapotranspiration_et0,sum,7.0,7.0,13.0,7.0,float32,7-day sum of evapotranspiration_et0 from t-13 to t-7
+7,evapotranspiration_et0_roll_mean_14,rolling,evapotranspiration_et0,mean,14.0,7.0,20.0,7.0,float32,14-day mean of evapotranspiration_et0 from t-20 to t-7
+7,evapotranspiration_et0_roll_sum_14,rolling,evapotranspiration_et0,sum,14.0,7.0,20.0,7.0,float32,14-day sum of evapotranspiration_et0 from t-20 to t-7
+7,evapotranspiration_et0_roll_mean_30,rolling,evapotranspiration_et0,mean,30.0,7.0,36.0,7.0,float32,30-day mean of evapotranspiration_et0 from t-36 to t-7
+7,evapotranspiration_et0_roll_sum_30,rolling,evapotranspiration_et0,sum,30.0,7.0,36.0,7.0,float32,30-day sum of evapotranspiration_et0 from t-36 to t-7
+7,soil_moisture_surface_roll_mean_3,rolling,soil_moisture_surface,mean,3.0,7.0,9.0,7.0,float32,3-day mean of soil_moisture_surface from t-9 to t-7
+7,soil_moisture_surface_roll_min_3,rolling,soil_moisture_surface,min,3.0,7.0,9.0,7.0,float32,3-day min of soil_moisture_surface from t-9 to t-7
+7,soil_moisture_surface_roll_max_3,rolling,soil_moisture_surface,max,3.0,7.0,9.0,7.0,float32,3-day max of soil_moisture_surface from t-9 to t-7
+7,soil_moisture_surface_roll_std_3,rolling,soil_moisture_surface,std,3.0,7.0,9.0,7.0,float32,3-day std of soil_moisture_surface from t-9 to t-7
+7,soil_moisture_surface_roll_mean_7,rolling,soil_moisture_surface,mean,7.0,7.0,13.0,7.0,float32,7-day mean of soil_moisture_surface from t-13 to t-7
+7,soil_moisture_surface_roll_min_7,rolling,soil_moisture_surface,min,7.0,7.0,13.0,7.0,float32,7-day min of soil_moisture_surface from t-13 to t-7
+7,soil_moisture_surface_roll_max_7,rolling,soil_moisture_surface,max,7.0,7.0,13.0,7.0,float32,7-day max of soil_moisture_surface from t-13 to t-7
+7,soil_moisture_surface_roll_std_7,rolling,soil_moisture_surface,std,7.0,7.0,13.0,7.0,float32,7-day std of soil_moisture_surface from t-13 to t-7
+7,soil_moisture_surface_roll_mean_14,rolling,soil_moisture_surface,mean,14.0,7.0,20.0,7.0,float32,14-day mean of soil_moisture_surface from t-20 to t-7
+7,soil_moisture_surface_roll_min_14,rolling,soil_moisture_surface,min,14.0,7.0,20.0,7.0,float32,14-day min of soil_moisture_surface from t-20 to t-7
+7,soil_moisture_surface_roll_max_14,rolling,soil_moisture_surface,max,14.0,7.0,20.0,7.0,float32,14-day max of soil_moisture_surface from t-20 to t-7
+7,soil_moisture_surface_roll_std_14,rolling,soil_moisture_surface,std,14.0,7.0,20.0,7.0,float32,14-day std of soil_moisture_surface from t-20 to t-7
+7,soil_moisture_surface_roll_mean_30,rolling,soil_moisture_surface,mean,30.0,7.0,36.0,7.0,float32,30-day mean of soil_moisture_surface from t-36 to t-7
+7,soil_moisture_surface_roll_min_30,rolling,soil_moisture_surface,min,30.0,7.0,36.0,7.0,float32,30-day min of soil_moisture_surface from t-36 to t-7
+7,soil_moisture_surface_roll_max_30,rolling,soil_moisture_surface,max,30.0,7.0,36.0,7.0,float32,30-day max of soil_moisture_surface from t-36 to t-7
+7,soil_moisture_surface_roll_std_30,rolling,soil_moisture_surface,std,30.0,7.0,36.0,7.0,float32,30-day std of soil_moisture_surface from t-36 to t-7
+7,soil_moisture_root_zone_roll_mean_3,rolling,soil_moisture_root_zone,mean,3.0,7.0,9.0,7.0,float32,3-day mean of soil_moisture_root_zone from t-9 to t-7
+7,soil_moisture_root_zone_roll_min_3,rolling,soil_moisture_root_zone,min,3.0,7.0,9.0,7.0,float32,3-day min of soil_moisture_root_zone from t-9 to t-7
+7,soil_moisture_root_zone_roll_max_3,rolling,soil_moisture_root_zone,max,3.0,7.0,9.0,7.0,float32,3-day max of soil_moisture_root_zone from t-9 to t-7
+7,soil_moisture_root_zone_roll_std_3,rolling,soil_moisture_root_zone,std,3.0,7.0,9.0,7.0,float32,3-day std of soil_moisture_root_zone from t-9 to t-7
+7,soil_moisture_root_zone_roll_mean_7,rolling,soil_moisture_root_zone,mean,7.0,7.0,13.0,7.0,float32,7-day mean of soil_moisture_root_zone from t-13 to t-7
+7,soil_moisture_root_zone_roll_min_7,rolling,soil_moisture_root_zone,min,7.0,7.0,13.0,7.0,float32,7-day min of soil_moisture_root_zone from t-13 to t-7
+7,soil_moisture_root_zone_roll_max_7,rolling,soil_moisture_root_zone,max,7.0,7.0,13.0,7.0,float32,7-day max of soil_moisture_root_zone from t-13 to t-7
+7,soil_moisture_root_zone_roll_std_7,rolling,soil_moisture_root_zone,std,7.0,7.0,13.0,7.0,float32,7-day std of soil_moisture_root_zone from t-13 to t-7
+7,soil_moisture_root_zone_roll_mean_14,rolling,soil_moisture_root_zone,mean,14.0,7.0,20.0,7.0,float32,14-day mean of soil_moisture_root_zone from t-20 to t-7
+7,soil_moisture_root_zone_roll_min_14,rolling,soil_moisture_root_zone,min,14.0,7.0,20.0,7.0,float32,14-day min of soil_moisture_root_zone from t-20 to t-7
+7,soil_moisture_root_zone_roll_max_14,rolling,soil_moisture_root_zone,max,14.0,7.0,20.0,7.0,float32,14-day max of soil_moisture_root_zone from t-20 to t-7
+7,soil_moisture_root_zone_roll_std_14,rolling,soil_moisture_root_zone,std,14.0,7.0,20.0,7.0,float32,14-day std of soil_moisture_root_zone from t-20 to t-7
+7,soil_moisture_root_zone_roll_mean_30,rolling,soil_moisture_root_zone,mean,30.0,7.0,36.0,7.0,float32,30-day mean of soil_moisture_root_zone from t-36 to t-7
+7,soil_moisture_root_zone_roll_min_30,rolling,soil_moisture_root_zone,min,30.0,7.0,36.0,7.0,float32,30-day min of soil_moisture_root_zone from t-36 to t-7
+7,soil_moisture_root_zone_roll_max_30,rolling,soil_moisture_root_zone,max,30.0,7.0,36.0,7.0,float32,30-day max of soil_moisture_root_zone from t-36 to t-7
+7,soil_moisture_root_zone_roll_std_30,rolling,soil_moisture_root_zone,std,30.0,7.0,36.0,7.0,float32,30-day std of soil_moisture_root_zone from t-36 to t-7
+7,soil_temperature_roll_mean_3,rolling,soil_temperature,mean,3.0,7.0,9.0,7.0,float32,3-day mean of soil_temperature from t-9 to t-7
+7,soil_temperature_roll_min_3,rolling,soil_temperature,min,3.0,7.0,9.0,7.0,float32,3-day min of soil_temperature from t-9 to t-7
+7,soil_temperature_roll_max_3,rolling,soil_temperature,max,3.0,7.0,9.0,7.0,float32,3-day max of soil_temperature from t-9 to t-7
+7,soil_temperature_roll_mean_7,rolling,soil_temperature,mean,7.0,7.0,13.0,7.0,float32,7-day mean of soil_temperature from t-13 to t-7
+7,soil_temperature_roll_min_7,rolling,soil_temperature,min,7.0,7.0,13.0,7.0,float32,7-day min of soil_temperature from t-13 to t-7
+7,soil_temperature_roll_max_7,rolling,soil_temperature,max,7.0,7.0,13.0,7.0,float32,7-day max of soil_temperature from t-13 to t-7
+7,soil_temperature_roll_mean_14,rolling,soil_temperature,mean,14.0,7.0,20.0,7.0,float32,14-day mean of soil_temperature from t-20 to t-7
+7,soil_temperature_roll_min_14,rolling,soil_temperature,min,14.0,7.0,20.0,7.0,float32,14-day min of soil_temperature from t-20 to t-7
+7,soil_temperature_roll_max_14,rolling,soil_temperature,max,14.0,7.0,20.0,7.0,float32,14-day max of soil_temperature from t-20 to t-7
+7,soil_temperature_roll_mean_30,rolling,soil_temperature,mean,30.0,7.0,36.0,7.0,float32,30-day mean of soil_temperature from t-36 to t-7
+7,soil_temperature_roll_min_30,rolling,soil_temperature,min,30.0,7.0,36.0,7.0,float32,30-day min of soil_temperature from t-36 to t-7
+7,soil_temperature_roll_max_30,rolling,soil_temperature,max,30.0,7.0,36.0,7.0,float32,30-day max of soil_temperature from t-36 to t-7
+7,vpd_max_roll_mean_3,rolling,vpd_max,mean,3.0,7.0,9.0,7.0,float32,3-day mean of vpd_max from t-9 to t-7
+7,vpd_max_roll_min_3,rolling,vpd_max,min,3.0,7.0,9.0,7.0,float32,3-day min of vpd_max from t-9 to t-7
+7,vpd_max_roll_max_3,rolling,vpd_max,max,3.0,7.0,9.0,7.0,float32,3-day max of vpd_max from t-9 to t-7
+7,vpd_max_roll_std_3,rolling,vpd_max,std,3.0,7.0,9.0,7.0,float32,3-day std of vpd_max from t-9 to t-7
+7,vpd_max_roll_mean_7,rolling,vpd_max,mean,7.0,7.0,13.0,7.0,float32,7-day mean of vpd_max from t-13 to t-7
+7,vpd_max_roll_min_7,rolling,vpd_max,min,7.0,7.0,13.0,7.0,float32,7-day min of vpd_max from t-13 to t-7
+7,vpd_max_roll_max_7,rolling,vpd_max,max,7.0,7.0,13.0,7.0,float32,7-day max of vpd_max from t-13 to t-7
+7,vpd_max_roll_std_7,rolling,vpd_max,std,7.0,7.0,13.0,7.0,float32,7-day std of vpd_max from t-13 to t-7
+7,vpd_max_roll_mean_14,rolling,vpd_max,mean,14.0,7.0,20.0,7.0,float32,14-day mean of vpd_max from t-20 to t-7
+7,vpd_max_roll_min_14,rolling,vpd_max,min,14.0,7.0,20.0,7.0,float32,14-day min of vpd_max from t-20 to t-7
+7,vpd_max_roll_max_14,rolling,vpd_max,max,14.0,7.0,20.0,7.0,float32,14-day max of vpd_max from t-20 to t-7
+7,vpd_max_roll_std_14,rolling,vpd_max,std,14.0,7.0,20.0,7.0,float32,14-day std of vpd_max from t-20 to t-7
+7,vpd_max_roll_mean_30,rolling,vpd_max,mean,30.0,7.0,36.0,7.0,float32,30-day mean of vpd_max from t-36 to t-7
+7,vpd_max_roll_min_30,rolling,vpd_max,min,30.0,7.0,36.0,7.0,float32,30-day min of vpd_max from t-36 to t-7
+7,vpd_max_roll_max_30,rolling,vpd_max,max,30.0,7.0,36.0,7.0,float32,30-day max of vpd_max from t-36 to t-7
+7,vpd_max_roll_std_30,rolling,vpd_max,std,30.0,7.0,36.0,7.0,float32,30-day std of vpd_max from t-36 to t-7
+7,month,calendar,date,,,,,,int8,Target date month (1-12)
+7,day_of_year,calendar,date,,,,,,int16,Target date day of year (1-366)
+7,season,calendar,date,,,,,,int8,"Winter=0, Spring=1, Summer=2, Autumn=3"
+7,month_sin,calendar,date,,,,,,float32,Cyclical month sine encoding
+7,month_cos,calendar,date,,,,,,float32,Cyclical month cosine encoding
+7,day_of_year_sin,calendar,date,,,,,,float32,Cyclical day of year sine encoding
+7,day_of_year_cos,calendar,date,,,,,,float32,Cyclical day of year cosine encoding
+7,elevation,static,elevation,,,,,,float32,Time-invariant grid elevation obtained during soil data collection
+14,temp_max_lag_14,lag,temp_max,,,14.0,14.0,14.0,float32,temp_max observed at t-14
+14,temp_mean_lag_14,lag,temp_mean,,,14.0,14.0,14.0,float32,temp_mean observed at t-14
+14,humidity_mean_lag_14,lag,humidity_mean,,,14.0,14.0,14.0,float32,humidity_mean observed at t-14
+14,dew_point_mean_lag_14,lag,dew_point_mean,,,14.0,14.0,14.0,float32,dew_point_mean observed at t-14
+14,precipitation_sum_lag_14,lag,precipitation_sum,,,14.0,14.0,14.0,float32,precipitation_sum observed at t-14
+14,wind_speed_max_lag_14,lag,wind_speed_max,,,14.0,14.0,14.0,float32,wind_speed_max observed at t-14
+14,wind_gusts_max_lag_14,lag,wind_gusts_max,,,14.0,14.0,14.0,float32,wind_gusts_max observed at t-14
+14,evapotranspiration_et0_lag_14,lag,evapotranspiration_et0,,,14.0,14.0,14.0,float32,evapotranspiration_et0 observed at t-14
+14,soil_moisture_surface_lag_14,lag,soil_moisture_surface,,,14.0,14.0,14.0,float32,soil_moisture_surface observed at t-14
+14,soil_moisture_root_zone_lag_14,lag,soil_moisture_root_zone,,,14.0,14.0,14.0,float32,soil_moisture_root_zone observed at t-14
+14,soil_temperature_lag_14,lag,soil_temperature,,,14.0,14.0,14.0,float32,soil_temperature observed at t-14
+14,vpd_max_lag_14,lag,vpd_max,,,14.0,14.0,14.0,float32,vpd_max observed at t-14
+14,temp_max_roll_mean_3,rolling,temp_max,mean,3.0,14.0,16.0,14.0,float32,3-day mean of temp_max from t-16 to t-14
+14,temp_max_roll_min_3,rolling,temp_max,min,3.0,14.0,16.0,14.0,float32,3-day min of temp_max from t-16 to t-14
+14,temp_max_roll_max_3,rolling,temp_max,max,3.0,14.0,16.0,14.0,float32,3-day max of temp_max from t-16 to t-14
+14,temp_max_roll_std_3,rolling,temp_max,std,3.0,14.0,16.0,14.0,float32,3-day std of temp_max from t-16 to t-14
+14,temp_max_roll_mean_7,rolling,temp_max,mean,7.0,14.0,20.0,14.0,float32,7-day mean of temp_max from t-20 to t-14
+14,temp_max_roll_min_7,rolling,temp_max,min,7.0,14.0,20.0,14.0,float32,7-day min of temp_max from t-20 to t-14
+14,temp_max_roll_max_7,rolling,temp_max,max,7.0,14.0,20.0,14.0,float32,7-day max of temp_max from t-20 to t-14
+14,temp_max_roll_std_7,rolling,temp_max,std,7.0,14.0,20.0,14.0,float32,7-day std of temp_max from t-20 to t-14
+14,temp_max_roll_mean_14,rolling,temp_max,mean,14.0,14.0,27.0,14.0,float32,14-day mean of temp_max from t-27 to t-14
+14,temp_max_roll_min_14,rolling,temp_max,min,14.0,14.0,27.0,14.0,float32,14-day min of temp_max from t-27 to t-14
+14,temp_max_roll_max_14,rolling,temp_max,max,14.0,14.0,27.0,14.0,float32,14-day max of temp_max from t-27 to t-14
+14,temp_max_roll_std_14,rolling,temp_max,std,14.0,14.0,27.0,14.0,float32,14-day std of temp_max from t-27 to t-14
+14,temp_max_roll_mean_30,rolling,temp_max,mean,30.0,14.0,43.0,14.0,float32,30-day mean of temp_max from t-43 to t-14
+14,temp_max_roll_min_30,rolling,temp_max,min,30.0,14.0,43.0,14.0,float32,30-day min of temp_max from t-43 to t-14
+14,temp_max_roll_max_30,rolling,temp_max,max,30.0,14.0,43.0,14.0,float32,30-day max of temp_max from t-43 to t-14
+14,temp_max_roll_std_30,rolling,temp_max,std,30.0,14.0,43.0,14.0,float32,30-day std of temp_max from t-43 to t-14
+14,temp_mean_roll_mean_3,rolling,temp_mean,mean,3.0,14.0,16.0,14.0,float32,3-day mean of temp_mean from t-16 to t-14
+14,temp_mean_roll_min_3,rolling,temp_mean,min,3.0,14.0,16.0,14.0,float32,3-day min of temp_mean from t-16 to t-14
+14,temp_mean_roll_max_3,rolling,temp_mean,max,3.0,14.0,16.0,14.0,float32,3-day max of temp_mean from t-16 to t-14
+14,temp_mean_roll_std_3,rolling,temp_mean,std,3.0,14.0,16.0,14.0,float32,3-day std of temp_mean from t-16 to t-14
+14,temp_mean_roll_mean_7,rolling,temp_mean,mean,7.0,14.0,20.0,14.0,float32,7-day mean of temp_mean from t-20 to t-14
+14,temp_mean_roll_min_7,rolling,temp_mean,min,7.0,14.0,20.0,14.0,float32,7-day min of temp_mean from t-20 to t-14
+14,temp_mean_roll_max_7,rolling,temp_mean,max,7.0,14.0,20.0,14.0,float32,7-day max of temp_mean from t-20 to t-14
+14,temp_mean_roll_std_7,rolling,temp_mean,std,7.0,14.0,20.0,14.0,float32,7-day std of temp_mean from t-20 to t-14
+14,temp_mean_roll_mean_14,rolling,temp_mean,mean,14.0,14.0,27.0,14.0,float32,14-day mean of temp_mean from t-27 to t-14
+14,temp_mean_roll_min_14,rolling,temp_mean,min,14.0,14.0,27.0,14.0,float32,14-day min of temp_mean from t-27 to t-14
+14,temp_mean_roll_max_14,rolling,temp_mean,max,14.0,14.0,27.0,14.0,float32,14-day max of temp_mean from t-27 to t-14
+14,temp_mean_roll_std_14,rolling,temp_mean,std,14.0,14.0,27.0,14.0,float32,14-day std of temp_mean from t-27 to t-14
+14,temp_mean_roll_mean_30,rolling,temp_mean,mean,30.0,14.0,43.0,14.0,float32,30-day mean of temp_mean from t-43 to t-14
+14,temp_mean_roll_min_30,rolling,temp_mean,min,30.0,14.0,43.0,14.0,float32,30-day min of temp_mean from t-43 to t-14
+14,temp_mean_roll_max_30,rolling,temp_mean,max,30.0,14.0,43.0,14.0,float32,30-day max of temp_mean from t-43 to t-14
+14,temp_mean_roll_std_30,rolling,temp_mean,std,30.0,14.0,43.0,14.0,float32,30-day std of temp_mean from t-43 to t-14
+14,humidity_mean_roll_mean_3,rolling,humidity_mean,mean,3.0,14.0,16.0,14.0,float32,3-day mean of humidity_mean from t-16 to t-14
+14,humidity_mean_roll_min_3,rolling,humidity_mean,min,3.0,14.0,16.0,14.0,float32,3-day min of humidity_mean from t-16 to t-14
+14,humidity_mean_roll_max_3,rolling,humidity_mean,max,3.0,14.0,16.0,14.0,float32,3-day max of humidity_mean from t-16 to t-14
+14,humidity_mean_roll_std_3,rolling,humidity_mean,std,3.0,14.0,16.0,14.0,float32,3-day std of humidity_mean from t-16 to t-14
+14,humidity_mean_roll_mean_7,rolling,humidity_mean,mean,7.0,14.0,20.0,14.0,float32,7-day mean of humidity_mean from t-20 to t-14
+14,humidity_mean_roll_min_7,rolling,humidity_mean,min,7.0,14.0,20.0,14.0,float32,7-day min of humidity_mean from t-20 to t-14
+14,humidity_mean_roll_max_7,rolling,humidity_mean,max,7.0,14.0,20.0,14.0,float32,7-day max of humidity_mean from t-20 to t-14
+14,humidity_mean_roll_std_7,rolling,humidity_mean,std,7.0,14.0,20.0,14.0,float32,7-day std of humidity_mean from t-20 to t-14
+14,humidity_mean_roll_mean_14,rolling,humidity_mean,mean,14.0,14.0,27.0,14.0,float32,14-day mean of humidity_mean from t-27 to t-14
+14,humidity_mean_roll_min_14,rolling,humidity_mean,min,14.0,14.0,27.0,14.0,float32,14-day min of humidity_mean from t-27 to t-14
+14,humidity_mean_roll_max_14,rolling,humidity_mean,max,14.0,14.0,27.0,14.0,float32,14-day max of humidity_mean from t-27 to t-14
+14,humidity_mean_roll_std_14,rolling,humidity_mean,std,14.0,14.0,27.0,14.0,float32,14-day std of humidity_mean from t-27 to t-14
+14,humidity_mean_roll_mean_30,rolling,humidity_mean,mean,30.0,14.0,43.0,14.0,float32,30-day mean of humidity_mean from t-43 to t-14
+14,humidity_mean_roll_min_30,rolling,humidity_mean,min,30.0,14.0,43.0,14.0,float32,30-day min of humidity_mean from t-43 to t-14
+14,humidity_mean_roll_max_30,rolling,humidity_mean,max,30.0,14.0,43.0,14.0,float32,30-day max of humidity_mean from t-43 to t-14
+14,humidity_mean_roll_std_30,rolling,humidity_mean,std,30.0,14.0,43.0,14.0,float32,30-day std of humidity_mean from t-43 to t-14
+14,dew_point_mean_roll_mean_3,rolling,dew_point_mean,mean,3.0,14.0,16.0,14.0,float32,3-day mean of dew_point_mean from t-16 to t-14
+14,dew_point_mean_roll_mean_7,rolling,dew_point_mean,mean,7.0,14.0,20.0,14.0,float32,7-day mean of dew_point_mean from t-20 to t-14
+14,dew_point_mean_roll_mean_14,rolling,dew_point_mean,mean,14.0,14.0,27.0,14.0,float32,14-day mean of dew_point_mean from t-27 to t-14
+14,dew_point_mean_roll_mean_30,rolling,dew_point_mean,mean,30.0,14.0,43.0,14.0,float32,30-day mean of dew_point_mean from t-43 to t-14
+14,precipitation_sum_roll_min_3,rolling,precipitation_sum,min,3.0,14.0,16.0,14.0,float32,3-day min of precipitation_sum from t-16 to t-14
+14,precipitation_sum_roll_max_3,rolling,precipitation_sum,max,3.0,14.0,16.0,14.0,float32,3-day max of precipitation_sum from t-16 to t-14
+14,precipitation_sum_roll_sum_3,rolling,precipitation_sum,sum,3.0,14.0,16.0,14.0,float32,3-day sum of precipitation_sum from t-16 to t-14
+14,precipitation_sum_roll_min_7,rolling,precipitation_sum,min,7.0,14.0,20.0,14.0,float32,7-day min of precipitation_sum from t-20 to t-14
+14,precipitation_sum_roll_max_7,rolling,precipitation_sum,max,7.0,14.0,20.0,14.0,float32,7-day max of precipitation_sum from t-20 to t-14
+14,precipitation_sum_roll_sum_7,rolling,precipitation_sum,sum,7.0,14.0,20.0,14.0,float32,7-day sum of precipitation_sum from t-20 to t-14
+14,precipitation_sum_roll_min_14,rolling,precipitation_sum,min,14.0,14.0,27.0,14.0,float32,14-day min of precipitation_sum from t-27 to t-14
+14,precipitation_sum_roll_max_14,rolling,precipitation_sum,max,14.0,14.0,27.0,14.0,float32,14-day max of precipitation_sum from t-27 to t-14
+14,precipitation_sum_roll_sum_14,rolling,precipitation_sum,sum,14.0,14.0,27.0,14.0,float32,14-day sum of precipitation_sum from t-27 to t-14
+14,precipitation_sum_roll_min_30,rolling,precipitation_sum,min,30.0,14.0,43.0,14.0,float32,30-day min of precipitation_sum from t-43 to t-14
+14,precipitation_sum_roll_max_30,rolling,precipitation_sum,max,30.0,14.0,43.0,14.0,float32,30-day max of precipitation_sum from t-43 to t-14
+14,precipitation_sum_roll_sum_30,rolling,precipitation_sum,sum,30.0,14.0,43.0,14.0,float32,30-day sum of precipitation_sum from t-43 to t-14
+14,wind_speed_max_roll_mean_3,rolling,wind_speed_max,mean,3.0,14.0,16.0,14.0,float32,3-day mean of wind_speed_max from t-16 to t-14
+14,wind_speed_max_roll_min_3,rolling,wind_speed_max,min,3.0,14.0,16.0,14.0,float32,3-day min of wind_speed_max from t-16 to t-14
+14,wind_speed_max_roll_max_3,rolling,wind_speed_max,max,3.0,14.0,16.0,14.0,float32,3-day max of wind_speed_max from t-16 to t-14
+14,wind_speed_max_roll_std_3,rolling,wind_speed_max,std,3.0,14.0,16.0,14.0,float32,3-day std of wind_speed_max from t-16 to t-14
+14,wind_speed_max_roll_mean_7,rolling,wind_speed_max,mean,7.0,14.0,20.0,14.0,float32,7-day mean of wind_speed_max from t-20 to t-14
+14,wind_speed_max_roll_min_7,rolling,wind_speed_max,min,7.0,14.0,20.0,14.0,float32,7-day min of wind_speed_max from t-20 to t-14
+14,wind_speed_max_roll_max_7,rolling,wind_speed_max,max,7.0,14.0,20.0,14.0,float32,7-day max of wind_speed_max from t-20 to t-14
+14,wind_speed_max_roll_std_7,rolling,wind_speed_max,std,7.0,14.0,20.0,14.0,float32,7-day std of wind_speed_max from t-20 to t-14
+14,wind_speed_max_roll_mean_14,rolling,wind_speed_max,mean,14.0,14.0,27.0,14.0,float32,14-day mean of wind_speed_max from t-27 to t-14
+14,wind_speed_max_roll_min_14,rolling,wind_speed_max,min,14.0,14.0,27.0,14.0,float32,14-day min of wind_speed_max from t-27 to t-14
+14,wind_speed_max_roll_max_14,rolling,wind_speed_max,max,14.0,14.0,27.0,14.0,float32,14-day max of wind_speed_max from t-27 to t-14
+14,wind_speed_max_roll_std_14,rolling,wind_speed_max,std,14.0,14.0,27.0,14.0,float32,14-day std of wind_speed_max from t-27 to t-14
+14,wind_speed_max_roll_mean_30,rolling,wind_speed_max,mean,30.0,14.0,43.0,14.0,float32,30-day mean of wind_speed_max from t-43 to t-14
+14,wind_speed_max_roll_min_30,rolling,wind_speed_max,min,30.0,14.0,43.0,14.0,float32,30-day min of wind_speed_max from t-43 to t-14
+14,wind_speed_max_roll_max_30,rolling,wind_speed_max,max,30.0,14.0,43.0,14.0,float32,30-day max of wind_speed_max from t-43 to t-14
+14,wind_speed_max_roll_std_30,rolling,wind_speed_max,std,30.0,14.0,43.0,14.0,float32,30-day std of wind_speed_max from t-43 to t-14
+14,wind_gusts_max_roll_mean_3,rolling,wind_gusts_max,mean,3.0,14.0,16.0,14.0,float32,3-day mean of wind_gusts_max from t-16 to t-14
+14,wind_gusts_max_roll_min_3,rolling,wind_gusts_max,min,3.0,14.0,16.0,14.0,float32,3-day min of wind_gusts_max from t-16 to t-14
+14,wind_gusts_max_roll_max_3,rolling,wind_gusts_max,max,3.0,14.0,16.0,14.0,float32,3-day max of wind_gusts_max from t-16 to t-14
+14,wind_gusts_max_roll_mean_7,rolling,wind_gusts_max,mean,7.0,14.0,20.0,14.0,float32,7-day mean of wind_gusts_max from t-20 to t-14
+14,wind_gusts_max_roll_min_7,rolling,wind_gusts_max,min,7.0,14.0,20.0,14.0,float32,7-day min of wind_gusts_max from t-20 to t-14
+14,wind_gusts_max_roll_max_7,rolling,wind_gusts_max,max,7.0,14.0,20.0,14.0,float32,7-day max of wind_gusts_max from t-20 to t-14
+14,wind_gusts_max_roll_mean_14,rolling,wind_gusts_max,mean,14.0,14.0,27.0,14.0,float32,14-day mean of wind_gusts_max from t-27 to t-14
+14,wind_gusts_max_roll_min_14,rolling,wind_gusts_max,min,14.0,14.0,27.0,14.0,float32,14-day min of wind_gusts_max from t-27 to t-14
+14,wind_gusts_max_roll_max_14,rolling,wind_gusts_max,max,14.0,14.0,27.0,14.0,float32,14-day max of wind_gusts_max from t-27 to t-14
+14,wind_gusts_max_roll_mean_30,rolling,wind_gusts_max,mean,30.0,14.0,43.0,14.0,float32,30-day mean of wind_gusts_max from t-43 to t-14
+14,wind_gusts_max_roll_min_30,rolling,wind_gusts_max,min,30.0,14.0,43.0,14.0,float32,30-day min of wind_gusts_max from t-43 to t-14
+14,wind_gusts_max_roll_max_30,rolling,wind_gusts_max,max,30.0,14.0,43.0,14.0,float32,30-day max of wind_gusts_max from t-43 to t-14
+14,evapotranspiration_et0_roll_mean_3,rolling,evapotranspiration_et0,mean,3.0,14.0,16.0,14.0,float32,3-day mean of evapotranspiration_et0 from t-16 to t-14
+14,evapotranspiration_et0_roll_sum_3,rolling,evapotranspiration_et0,sum,3.0,14.0,16.0,14.0,float32,3-day sum of evapotranspiration_et0 from t-16 to t-14
+14,evapotranspiration_et0_roll_mean_7,rolling,evapotranspiration_et0,mean,7.0,14.0,20.0,14.0,float32,7-day mean of evapotranspiration_et0 from t-20 to t-14
+14,evapotranspiration_et0_roll_sum_7,rolling,evapotranspiration_et0,sum,7.0,14.0,20.0,14.0,float32,7-day sum of evapotranspiration_et0 from t-20 to t-14
+14,evapotranspiration_et0_roll_mean_14,rolling,evapotranspiration_et0,mean,14.0,14.0,27.0,14.0,float32,14-day mean of evapotranspiration_et0 from t-27 to t-14
+14,evapotranspiration_et0_roll_sum_14,rolling,evapotranspiration_et0,sum,14.0,14.0,27.0,14.0,float32,14-day sum of evapotranspiration_et0 from t-27 to t-14
+14,evapotranspiration_et0_roll_mean_30,rolling,evapotranspiration_et0,mean,30.0,14.0,43.0,14.0,float32,30-day mean of evapotranspiration_et0 from t-43 to t-14
+14,evapotranspiration_et0_roll_sum_30,rolling,evapotranspiration_et0,sum,30.0,14.0,43.0,14.0,float32,30-day sum of evapotranspiration_et0 from t-43 to t-14
+14,soil_moisture_surface_roll_mean_3,rolling,soil_moisture_surface,mean,3.0,14.0,16.0,14.0,float32,3-day mean of soil_moisture_surface from t-16 to t-14
+14,soil_moisture_surface_roll_min_3,rolling,soil_moisture_surface,min,3.0,14.0,16.0,14.0,float32,3-day min of soil_moisture_surface from t-16 to t-14
+14,soil_moisture_surface_roll_max_3,rolling,soil_moisture_surface,max,3.0,14.0,16.0,14.0,float32,3-day max of soil_moisture_surface from t-16 to t-14
+14,soil_moisture_surface_roll_std_3,rolling,soil_moisture_surface,std,3.0,14.0,16.0,14.0,float32,3-day std of soil_moisture_surface from t-16 to t-14
+14,soil_moisture_surface_roll_mean_7,rolling,soil_moisture_surface,mean,7.0,14.0,20.0,14.0,float32,7-day mean of soil_moisture_surface from t-20 to t-14
+14,soil_moisture_surface_roll_min_7,rolling,soil_moisture_surface,min,7.0,14.0,20.0,14.0,float32,7-day min of soil_moisture_surface from t-20 to t-14
+14,soil_moisture_surface_roll_max_7,rolling,soil_moisture_surface,max,7.0,14.0,20.0,14.0,float32,7-day max of soil_moisture_surface from t-20 to t-14
+14,soil_moisture_surface_roll_std_7,rolling,soil_moisture_surface,std,7.0,14.0,20.0,14.0,float32,7-day std of soil_moisture_surface from t-20 to t-14
+14,soil_moisture_surface_roll_mean_14,rolling,soil_moisture_surface,mean,14.0,14.0,27.0,14.0,float32,14-day mean of soil_moisture_surface from t-27 to t-14
+14,soil_moisture_surface_roll_min_14,rolling,soil_moisture_surface,min,14.0,14.0,27.0,14.0,float32,14-day min of soil_moisture_surface from t-27 to t-14
+14,soil_moisture_surface_roll_max_14,rolling,soil_moisture_surface,max,14.0,14.0,27.0,14.0,float32,14-day max of soil_moisture_surface from t-27 to t-14
+14,soil_moisture_surface_roll_std_14,rolling,soil_moisture_surface,std,14.0,14.0,27.0,14.0,float32,14-day std of soil_moisture_surface from t-27 to t-14
+14,soil_moisture_surface_roll_mean_30,rolling,soil_moisture_surface,mean,30.0,14.0,43.0,14.0,float32,30-day mean of soil_moisture_surface from t-43 to t-14
+14,soil_moisture_surface_roll_min_30,rolling,soil_moisture_surface,min,30.0,14.0,43.0,14.0,float32,30-day min of soil_moisture_surface from t-43 to t-14
+14,soil_moisture_surface_roll_max_30,rolling,soil_moisture_surface,max,30.0,14.0,43.0,14.0,float32,30-day max of soil_moisture_surface from t-43 to t-14
+14,soil_moisture_surface_roll_std_30,rolling,soil_moisture_surface,std,30.0,14.0,43.0,14.0,float32,30-day std of soil_moisture_surface from t-43 to t-14
+14,soil_moisture_root_zone_roll_mean_3,rolling,soil_moisture_root_zone,mean,3.0,14.0,16.0,14.0,float32,3-day mean of soil_moisture_root_zone from t-16 to t-14
+14,soil_moisture_root_zone_roll_min_3,rolling,soil_moisture_root_zone,min,3.0,14.0,16.0,14.0,float32,3-day min of soil_moisture_root_zone from t-16 to t-14
+14,soil_moisture_root_zone_roll_max_3,rolling,soil_moisture_root_zone,max,3.0,14.0,16.0,14.0,float32,3-day max of soil_moisture_root_zone from t-16 to t-14
+14,soil_moisture_root_zone_roll_std_3,rolling,soil_moisture_root_zone,std,3.0,14.0,16.0,14.0,float32,3-day std of soil_moisture_root_zone from t-16 to t-14
+14,soil_moisture_root_zone_roll_mean_7,rolling,soil_moisture_root_zone,mean,7.0,14.0,20.0,14.0,float32,7-day mean of soil_moisture_root_zone from t-20 to t-14
+14,soil_moisture_root_zone_roll_min_7,rolling,soil_moisture_root_zone,min,7.0,14.0,20.0,14.0,float32,7-day min of soil_moisture_root_zone from t-20 to t-14
+14,soil_moisture_root_zone_roll_max_7,rolling,soil_moisture_root_zone,max,7.0,14.0,20.0,14.0,float32,7-day max of soil_moisture_root_zone from t-20 to t-14
+14,soil_moisture_root_zone_roll_std_7,rolling,soil_moisture_root_zone,std,7.0,14.0,20.0,14.0,float32,7-day std of soil_moisture_root_zone from t-20 to t-14
+14,soil_moisture_root_zone_roll_mean_14,rolling,soil_moisture_root_zone,mean,14.0,14.0,27.0,14.0,float32,14-day mean of soil_moisture_root_zone from t-27 to t-14
+14,soil_moisture_root_zone_roll_min_14,rolling,soil_moisture_root_zone,min,14.0,14.0,27.0,14.0,float32,14-day min of soil_moisture_root_zone from t-27 to t-14
+14,soil_moisture_root_zone_roll_max_14,rolling,soil_moisture_root_zone,max,14.0,14.0,27.0,14.0,float32,14-day max of soil_moisture_root_zone from t-27 to t-14
+14,soil_moisture_root_zone_roll_std_14,rolling,soil_moisture_root_zone,std,14.0,14.0,27.0,14.0,float32,14-day std of soil_moisture_root_zone from t-27 to t-14
+14,soil_moisture_root_zone_roll_mean_30,rolling,soil_moisture_root_zone,mean,30.0,14.0,43.0,14.0,float32,30-day mean of soil_moisture_root_zone from t-43 to t-14
+14,soil_moisture_root_zone_roll_min_30,rolling,soil_moisture_root_zone,min,30.0,14.0,43.0,14.0,float32,30-day min of soil_moisture_root_zone from t-43 to t-14
+14,soil_moisture_root_zone_roll_max_30,rolling,soil_moisture_root_zone,max,30.0,14.0,43.0,14.0,float32,30-day max of soil_moisture_root_zone from t-43 to t-14
+14,soil_moisture_root_zone_roll_std_30,rolling,soil_moisture_root_zone,std,30.0,14.0,43.0,14.0,float32,30-day std of soil_moisture_root_zone from t-43 to t-14
+14,soil_temperature_roll_mean_3,rolling,soil_temperature,mean,3.0,14.0,16.0,14.0,float32,3-day mean of soil_temperature from t-16 to t-14
+14,soil_temperature_roll_min_3,rolling,soil_temperature,min,3.0,14.0,16.0,14.0,float32,3-day min of soil_temperature from t-16 to t-14
+14,soil_temperature_roll_max_3,rolling,soil_temperature,max,3.0,14.0,16.0,14.0,float32,3-day max of soil_temperature from t-16 to t-14
+14,soil_temperature_roll_mean_7,rolling,soil_temperature,mean,7.0,14.0,20.0,14.0,float32,7-day mean of soil_temperature from t-20 to t-14
+14,soil_temperature_roll_min_7,rolling,soil_temperature,min,7.0,14.0,20.0,14.0,float32,7-day min of soil_temperature from t-20 to t-14
+14,soil_temperature_roll_max_7,rolling,soil_temperature,max,7.0,14.0,20.0,14.0,float32,7-day max of soil_temperature from t-20 to t-14
+14,soil_temperature_roll_mean_14,rolling,soil_temperature,mean,14.0,14.0,27.0,14.0,float32,14-day mean of soil_temperature from t-27 to t-14
+14,soil_temperature_roll_min_14,rolling,soil_temperature,min,14.0,14.0,27.0,14.0,float32,14-day min of soil_temperature from t-27 to t-14
+14,soil_temperature_roll_max_14,rolling,soil_temperature,max,14.0,14.0,27.0,14.0,float32,14-day max of soil_temperature from t-27 to t-14
+14,soil_temperature_roll_mean_30,rolling,soil_temperature,mean,30.0,14.0,43.0,14.0,float32,30-day mean of soil_temperature from t-43 to t-14
+14,soil_temperature_roll_min_30,rolling,soil_temperature,min,30.0,14.0,43.0,14.0,float32,30-day min of soil_temperature from t-43 to t-14
+14,soil_temperature_roll_max_30,rolling,soil_temperature,max,30.0,14.0,43.0,14.0,float32,30-day max of soil_temperature from t-43 to t-14
+14,vpd_max_roll_mean_3,rolling,vpd_max,mean,3.0,14.0,16.0,14.0,float32,3-day mean of vpd_max from t-16 to t-14
+14,vpd_max_roll_min_3,rolling,vpd_max,min,3.0,14.0,16.0,14.0,float32,3-day min of vpd_max from t-16 to t-14
+14,vpd_max_roll_max_3,rolling,vpd_max,max,3.0,14.0,16.0,14.0,float32,3-day max of vpd_max from t-16 to t-14
+14,vpd_max_roll_std_3,rolling,vpd_max,std,3.0,14.0,16.0,14.0,float32,3-day std of vpd_max from t-16 to t-14
+14,vpd_max_roll_mean_7,rolling,vpd_max,mean,7.0,14.0,20.0,14.0,float32,7-day mean of vpd_max from t-20 to t-14
+14,vpd_max_roll_min_7,rolling,vpd_max,min,7.0,14.0,20.0,14.0,float32,7-day min of vpd_max from t-20 to t-14
+14,vpd_max_roll_max_7,rolling,vpd_max,max,7.0,14.0,20.0,14.0,float32,7-day max of vpd_max from t-20 to t-14
+14,vpd_max_roll_std_7,rolling,vpd_max,std,7.0,14.0,20.0,14.0,float32,7-day std of vpd_max from t-20 to t-14
+14,vpd_max_roll_mean_14,rolling,vpd_max,mean,14.0,14.0,27.0,14.0,float32,14-day mean of vpd_max from t-27 to t-14
+14,vpd_max_roll_min_14,rolling,vpd_max,min,14.0,14.0,27.0,14.0,float32,14-day min of vpd_max from t-27 to t-14
+14,vpd_max_roll_max_14,rolling,vpd_max,max,14.0,14.0,27.0,14.0,float32,14-day max of vpd_max from t-27 to t-14
+14,vpd_max_roll_std_14,rolling,vpd_max,std,14.0,14.0,27.0,14.0,float32,14-day std of vpd_max from t-27 to t-14
+14,vpd_max_roll_mean_30,rolling,vpd_max,mean,30.0,14.0,43.0,14.0,float32,30-day mean of vpd_max from t-43 to t-14
+14,vpd_max_roll_min_30,rolling,vpd_max,min,30.0,14.0,43.0,14.0,float32,30-day min of vpd_max from t-43 to t-14
+14,vpd_max_roll_max_30,rolling,vpd_max,max,30.0,14.0,43.0,14.0,float32,30-day max of vpd_max from t-43 to t-14
+14,vpd_max_roll_std_30,rolling,vpd_max,std,30.0,14.0,43.0,14.0,float32,30-day std of vpd_max from t-43 to t-14
+14,month,calendar,date,,,,,,int8,Target date month (1-12)
+14,day_of_year,calendar,date,,,,,,int16,Target date day of year (1-366)
+14,season,calendar,date,,,,,,int8,"Winter=0, Spring=1, Summer=2, Autumn=3"
+14,month_sin,calendar,date,,,,,,float32,Cyclical month sine encoding
+14,month_cos,calendar,date,,,,,,float32,Cyclical month cosine encoding
+14,day_of_year_sin,calendar,date,,,,,,float32,Cyclical day of year sine encoding
+14,day_of_year_cos,calendar,date,,,,,,float32,Cyclical day of year cosine encoding
+14,elevation,static,elevation,,,,,,float32,Time-invariant grid elevation obtained during soil data collection
+30,temp_max_lag_30,lag,temp_max,,,30.0,30.0,30.0,float32,temp_max observed at t-30
+30,temp_mean_lag_30,lag,temp_mean,,,30.0,30.0,30.0,float32,temp_mean observed at t-30
+30,humidity_mean_lag_30,lag,humidity_mean,,,30.0,30.0,30.0,float32,humidity_mean observed at t-30
+30,dew_point_mean_lag_30,lag,dew_point_mean,,,30.0,30.0,30.0,float32,dew_point_mean observed at t-30
+30,precipitation_sum_lag_30,lag,precipitation_sum,,,30.0,30.0,30.0,float32,precipitation_sum observed at t-30
+30,wind_speed_max_lag_30,lag,wind_speed_max,,,30.0,30.0,30.0,float32,wind_speed_max observed at t-30
+30,wind_gusts_max_lag_30,lag,wind_gusts_max,,,30.0,30.0,30.0,float32,wind_gusts_max observed at t-30
+30,evapotranspiration_et0_lag_30,lag,evapotranspiration_et0,,,30.0,30.0,30.0,float32,evapotranspiration_et0 observed at t-30
+30,soil_moisture_surface_lag_30,lag,soil_moisture_surface,,,30.0,30.0,30.0,float32,soil_moisture_surface observed at t-30
+30,soil_moisture_root_zone_lag_30,lag,soil_moisture_root_zone,,,30.0,30.0,30.0,float32,soil_moisture_root_zone observed at t-30
+30,soil_temperature_lag_30,lag,soil_temperature,,,30.0,30.0,30.0,float32,soil_temperature observed at t-30
+30,vpd_max_lag_30,lag,vpd_max,,,30.0,30.0,30.0,float32,vpd_max observed at t-30
+30,temp_max_roll_mean_3,rolling,temp_max,mean,3.0,30.0,32.0,30.0,float32,3-day mean of temp_max from t-32 to t-30
+30,temp_max_roll_min_3,rolling,temp_max,min,3.0,30.0,32.0,30.0,float32,3-day min of temp_max from t-32 to t-30
+30,temp_max_roll_max_3,rolling,temp_max,max,3.0,30.0,32.0,30.0,float32,3-day max of temp_max from t-32 to t-30
+30,temp_max_roll_std_3,rolling,temp_max,std,3.0,30.0,32.0,30.0,float32,3-day std of temp_max from t-32 to t-30
+30,temp_max_roll_mean_7,rolling,temp_max,mean,7.0,30.0,36.0,30.0,float32,7-day mean of temp_max from t-36 to t-30
+30,temp_max_roll_min_7,rolling,temp_max,min,7.0,30.0,36.0,30.0,float32,7-day min of temp_max from t-36 to t-30
+30,temp_max_roll_max_7,rolling,temp_max,max,7.0,30.0,36.0,30.0,float32,7-day max of temp_max from t-36 to t-30
+30,temp_max_roll_std_7,rolling,temp_max,std,7.0,30.0,36.0,30.0,float32,7-day std of temp_max from t-36 to t-30
+30,temp_max_roll_mean_14,rolling,temp_max,mean,14.0,30.0,43.0,30.0,float32,14-day mean of temp_max from t-43 to t-30
+30,temp_max_roll_min_14,rolling,temp_max,min,14.0,30.0,43.0,30.0,float32,14-day min of temp_max from t-43 to t-30
+30,temp_max_roll_max_14,rolling,temp_max,max,14.0,30.0,43.0,30.0,float32,14-day max of temp_max from t-43 to t-30
+30,temp_max_roll_std_14,rolling,temp_max,std,14.0,30.0,43.0,30.0,float32,14-day std of temp_max from t-43 to t-30
+30,temp_max_roll_mean_30,rolling,temp_max,mean,30.0,30.0,59.0,30.0,float32,30-day mean of temp_max from t-59 to t-30
+30,temp_max_roll_min_30,rolling,temp_max,min,30.0,30.0,59.0,30.0,float32,30-day min of temp_max from t-59 to t-30
+30,temp_max_roll_max_30,rolling,temp_max,max,30.0,30.0,59.0,30.0,float32,30-day max of temp_max from t-59 to t-30
+30,temp_max_roll_std_30,rolling,temp_max,std,30.0,30.0,59.0,30.0,float32,30-day std of temp_max from t-59 to t-30
+30,temp_mean_roll_mean_3,rolling,temp_mean,mean,3.0,30.0,32.0,30.0,float32,3-day mean of temp_mean from t-32 to t-30
+30,temp_mean_roll_min_3,rolling,temp_mean,min,3.0,30.0,32.0,30.0,float32,3-day min of temp_mean from t-32 to t-30
+30,temp_mean_roll_max_3,rolling,temp_mean,max,3.0,30.0,32.0,30.0,float32,3-day max of temp_mean from t-32 to t-30
+30,temp_mean_roll_std_3,rolling,temp_mean,std,3.0,30.0,32.0,30.0,float32,3-day std of temp_mean from t-32 to t-30
+30,temp_mean_roll_mean_7,rolling,temp_mean,mean,7.0,30.0,36.0,30.0,float32,7-day mean of temp_mean from t-36 to t-30
+30,temp_mean_roll_min_7,rolling,temp_mean,min,7.0,30.0,36.0,30.0,float32,7-day min of temp_mean from t-36 to t-30
+30,temp_mean_roll_max_7,rolling,temp_mean,max,7.0,30.0,36.0,30.0,float32,7-day max of temp_mean from t-36 to t-30
+30,temp_mean_roll_std_7,rolling,temp_mean,std,7.0,30.0,36.0,30.0,float32,7-day std of temp_mean from t-36 to t-30
+30,temp_mean_roll_mean_14,rolling,temp_mean,mean,14.0,30.0,43.0,30.0,float32,14-day mean of temp_mean from t-43 to t-30
+30,temp_mean_roll_min_14,rolling,temp_mean,min,14.0,30.0,43.0,30.0,float32,14-day min of temp_mean from t-43 to t-30
+30,temp_mean_roll_max_14,rolling,temp_mean,max,14.0,30.0,43.0,30.0,float32,14-day max of temp_mean from t-43 to t-30
+30,temp_mean_roll_std_14,rolling,temp_mean,std,14.0,30.0,43.0,30.0,float32,14-day std of temp_mean from t-43 to t-30
+30,temp_mean_roll_mean_30,rolling,temp_mean,mean,30.0,30.0,59.0,30.0,float32,30-day mean of temp_mean from t-59 to t-30
+30,temp_mean_roll_min_30,rolling,temp_mean,min,30.0,30.0,59.0,30.0,float32,30-day min of temp_mean from t-59 to t-30
+30,temp_mean_roll_max_30,rolling,temp_mean,max,30.0,30.0,59.0,30.0,float32,30-day max of temp_mean from t-59 to t-30
+30,temp_mean_roll_std_30,rolling,temp_mean,std,30.0,30.0,59.0,30.0,float32,30-day std of temp_mean from t-59 to t-30
+30,humidity_mean_roll_mean_3,rolling,humidity_mean,mean,3.0,30.0,32.0,30.0,float32,3-day mean of humidity_mean from t-32 to t-30
+30,humidity_mean_roll_min_3,rolling,humidity_mean,min,3.0,30.0,32.0,30.0,float32,3-day min of humidity_mean from t-32 to t-30
+30,humidity_mean_roll_max_3,rolling,humidity_mean,max,3.0,30.0,32.0,30.0,float32,3-day max of humidity_mean from t-32 to t-30
+30,humidity_mean_roll_std_3,rolling,humidity_mean,std,3.0,30.0,32.0,30.0,float32,3-day std of humidity_mean from t-32 to t-30
+30,humidity_mean_roll_mean_7,rolling,humidity_mean,mean,7.0,30.0,36.0,30.0,float32,7-day mean of humidity_mean from t-36 to t-30
+30,humidity_mean_roll_min_7,rolling,humidity_mean,min,7.0,30.0,36.0,30.0,float32,7-day min of humidity_mean from t-36 to t-30
+30,humidity_mean_roll_max_7,rolling,humidity_mean,max,7.0,30.0,36.0,30.0,float32,7-day max of humidity_mean from t-36 to t-30
+30,humidity_mean_roll_std_7,rolling,humidity_mean,std,7.0,30.0,36.0,30.0,float32,7-day std of humidity_mean from t-36 to t-30
+30,humidity_mean_roll_mean_14,rolling,humidity_mean,mean,14.0,30.0,43.0,30.0,float32,14-day mean of humidity_mean from t-43 to t-30
+30,humidity_mean_roll_min_14,rolling,humidity_mean,min,14.0,30.0,43.0,30.0,float32,14-day min of humidity_mean from t-43 to t-30
+30,humidity_mean_roll_max_14,rolling,humidity_mean,max,14.0,30.0,43.0,30.0,float32,14-day max of humidity_mean from t-43 to t-30
+30,humidity_mean_roll_std_14,rolling,humidity_mean,std,14.0,30.0,43.0,30.0,float32,14-day std of humidity_mean from t-43 to t-30
+30,humidity_mean_roll_mean_30,rolling,humidity_mean,mean,30.0,30.0,59.0,30.0,float32,30-day mean of humidity_mean from t-59 to t-30
+30,humidity_mean_roll_min_30,rolling,humidity_mean,min,30.0,30.0,59.0,30.0,float32,30-day min of humidity_mean from t-59 to t-30
+30,humidity_mean_roll_max_30,rolling,humidity_mean,max,30.0,30.0,59.0,30.0,float32,30-day max of humidity_mean from t-59 to t-30
+30,humidity_mean_roll_std_30,rolling,humidity_mean,std,30.0,30.0,59.0,30.0,float32,30-day std of humidity_mean from t-59 to t-30
+30,dew_point_mean_roll_mean_3,rolling,dew_point_mean,mean,3.0,30.0,32.0,30.0,float32,3-day mean of dew_point_mean from t-32 to t-30
+30,dew_point_mean_roll_mean_7,rolling,dew_point_mean,mean,7.0,30.0,36.0,30.0,float32,7-day mean of dew_point_mean from t-36 to t-30
+30,dew_point_mean_roll_mean_14,rolling,dew_point_mean,mean,14.0,30.0,43.0,30.0,float32,14-day mean of dew_point_mean from t-43 to t-30
+30,dew_point_mean_roll_mean_30,rolling,dew_point_mean,mean,30.0,30.0,59.0,30.0,float32,30-day mean of dew_point_mean from t-59 to t-30
+30,precipitation_sum_roll_min_3,rolling,precipitation_sum,min,3.0,30.0,32.0,30.0,float32,3-day min of precipitation_sum from t-32 to t-30
+30,precipitation_sum_roll_max_3,rolling,precipitation_sum,max,3.0,30.0,32.0,30.0,float32,3-day max of precipitation_sum from t-32 to t-30
+30,precipitation_sum_roll_sum_3,rolling,precipitation_sum,sum,3.0,30.0,32.0,30.0,float32,3-day sum of precipitation_sum from t-32 to t-30
+30,precipitation_sum_roll_min_7,rolling,precipitation_sum,min,7.0,30.0,36.0,30.0,float32,7-day min of precipitation_sum from t-36 to t-30
+30,precipitation_sum_roll_max_7,rolling,precipitation_sum,max,7.0,30.0,36.0,30.0,float32,7-day max of precipitation_sum from t-36 to t-30
+30,precipitation_sum_roll_sum_7,rolling,precipitation_sum,sum,7.0,30.0,36.0,30.0,float32,7-day sum of precipitation_sum from t-36 to t-30
+30,precipitation_sum_roll_min_14,rolling,precipitation_sum,min,14.0,30.0,43.0,30.0,float32,14-day min of precipitation_sum from t-43 to t-30
+30,precipitation_sum_roll_max_14,rolling,precipitation_sum,max,14.0,30.0,43.0,30.0,float32,14-day max of precipitation_sum from t-43 to t-30
+30,precipitation_sum_roll_sum_14,rolling,precipitation_sum,sum,14.0,30.0,43.0,30.0,float32,14-day sum of precipitation_sum from t-43 to t-30
+30,precipitation_sum_roll_min_30,rolling,precipitation_sum,min,30.0,30.0,59.0,30.0,float32,30-day min of precipitation_sum from t-59 to t-30
+30,precipitation_sum_roll_max_30,rolling,precipitation_sum,max,30.0,30.0,59.0,30.0,float32,30-day max of precipitation_sum from t-59 to t-30
+30,precipitation_sum_roll_sum_30,rolling,precipitation_sum,sum,30.0,30.0,59.0,30.0,float32,30-day sum of precipitation_sum from t-59 to t-30
+30,wind_speed_max_roll_mean_3,rolling,wind_speed_max,mean,3.0,30.0,32.0,30.0,float32,3-day mean of wind_speed_max from t-32 to t-30
+30,wind_speed_max_roll_min_3,rolling,wind_speed_max,min,3.0,30.0,32.0,30.0,float32,3-day min of wind_speed_max from t-32 to t-30
+30,wind_speed_max_roll_max_3,rolling,wind_speed_max,max,3.0,30.0,32.0,30.0,float32,3-day max of wind_speed_max from t-32 to t-30
+30,wind_speed_max_roll_std_3,rolling,wind_speed_max,std,3.0,30.0,32.0,30.0,float32,3-day std of wind_speed_max from t-32 to t-30
+30,wind_speed_max_roll_mean_7,rolling,wind_speed_max,mean,7.0,30.0,36.0,30.0,float32,7-day mean of wind_speed_max from t-36 to t-30
+30,wind_speed_max_roll_min_7,rolling,wind_speed_max,min,7.0,30.0,36.0,30.0,float32,7-day min of wind_speed_max from t-36 to t-30
+30,wind_speed_max_roll_max_7,rolling,wind_speed_max,max,7.0,30.0,36.0,30.0,float32,7-day max of wind_speed_max from t-36 to t-30
+30,wind_speed_max_roll_std_7,rolling,wind_speed_max,std,7.0,30.0,36.0,30.0,float32,7-day std of wind_speed_max from t-36 to t-30
+30,wind_speed_max_roll_mean_14,rolling,wind_speed_max,mean,14.0,30.0,43.0,30.0,float32,14-day mean of wind_speed_max from t-43 to t-30
+30,wind_speed_max_roll_min_14,rolling,wind_speed_max,min,14.0,30.0,43.0,30.0,float32,14-day min of wind_speed_max from t-43 to t-30
+30,wind_speed_max_roll_max_14,rolling,wind_speed_max,max,14.0,30.0,43.0,30.0,float32,14-day max of wind_speed_max from t-43 to t-30
+30,wind_speed_max_roll_std_14,rolling,wind_speed_max,std,14.0,30.0,43.0,30.0,float32,14-day std of wind_speed_max from t-43 to t-30
+30,wind_speed_max_roll_mean_30,rolling,wind_speed_max,mean,30.0,30.0,59.0,30.0,float32,30-day mean of wind_speed_max from t-59 to t-30
+30,wind_speed_max_roll_min_30,rolling,wind_speed_max,min,30.0,30.0,59.0,30.0,float32,30-day min of wind_speed_max from t-59 to t-30
+30,wind_speed_max_roll_max_30,rolling,wind_speed_max,max,30.0,30.0,59.0,30.0,float32,30-day max of wind_speed_max from t-59 to t-30
+30,wind_speed_max_roll_std_30,rolling,wind_speed_max,std,30.0,30.0,59.0,30.0,float32,30-day std of wind_speed_max from t-59 to t-30
+30,wind_gusts_max_roll_mean_3,rolling,wind_gusts_max,mean,3.0,30.0,32.0,30.0,float32,3-day mean of wind_gusts_max from t-32 to t-30
+30,wind_gusts_max_roll_min_3,rolling,wind_gusts_max,min,3.0,30.0,32.0,30.0,float32,3-day min of wind_gusts_max from t-32 to t-30
+30,wind_gusts_max_roll_max_3,rolling,wind_gusts_max,max,3.0,30.0,32.0,30.0,float32,3-day max of wind_gusts_max from t-32 to t-30
+30,wind_gusts_max_roll_mean_7,rolling,wind_gusts_max,mean,7.0,30.0,36.0,30.0,float32,7-day mean of wind_gusts_max from t-36 to t-30
+30,wind_gusts_max_roll_min_7,rolling,wind_gusts_max,min,7.0,30.0,36.0,30.0,float32,7-day min of wind_gusts_max from t-36 to t-30
+30,wind_gusts_max_roll_max_7,rolling,wind_gusts_max,max,7.0,30.0,36.0,30.0,float32,7-day max of wind_gusts_max from t-36 to t-30
+30,wind_gusts_max_roll_mean_14,rolling,wind_gusts_max,mean,14.0,30.0,43.0,30.0,float32,14-day mean of wind_gusts_max from t-43 to t-30
+30,wind_gusts_max_roll_min_14,rolling,wind_gusts_max,min,14.0,30.0,43.0,30.0,float32,14-day min of wind_gusts_max from t-43 to t-30
+30,wind_gusts_max_roll_max_14,rolling,wind_gusts_max,max,14.0,30.0,43.0,30.0,float32,14-day max of wind_gusts_max from t-43 to t-30
+30,wind_gusts_max_roll_mean_30,rolling,wind_gusts_max,mean,30.0,30.0,59.0,30.0,float32,30-day mean of wind_gusts_max from t-59 to t-30
+30,wind_gusts_max_roll_min_30,rolling,wind_gusts_max,min,30.0,30.0,59.0,30.0,float32,30-day min of wind_gusts_max from t-59 to t-30
+30,wind_gusts_max_roll_max_30,rolling,wind_gusts_max,max,30.0,30.0,59.0,30.0,float32,30-day max of wind_gusts_max from t-59 to t-30
+30,evapotranspiration_et0_roll_mean_3,rolling,evapotranspiration_et0,mean,3.0,30.0,32.0,30.0,float32,3-day mean of evapotranspiration_et0 from t-32 to t-30
+30,evapotranspiration_et0_roll_sum_3,rolling,evapotranspiration_et0,sum,3.0,30.0,32.0,30.0,float32,3-day sum of evapotranspiration_et0 from t-32 to t-30
+30,evapotranspiration_et0_roll_mean_7,rolling,evapotranspiration_et0,mean,7.0,30.0,36.0,30.0,float32,7-day mean of evapotranspiration_et0 from t-36 to t-30
+30,evapotranspiration_et0_roll_sum_7,rolling,evapotranspiration_et0,sum,7.0,30.0,36.0,30.0,float32,7-day sum of evapotranspiration_et0 from t-36 to t-30
+30,evapotranspiration_et0_roll_mean_14,rolling,evapotranspiration_et0,mean,14.0,30.0,43.0,30.0,float32,14-day mean of evapotranspiration_et0 from t-43 to t-30
+30,evapotranspiration_et0_roll_sum_14,rolling,evapotranspiration_et0,sum,14.0,30.0,43.0,30.0,float32,14-day sum of evapotranspiration_et0 from t-43 to t-30
+30,evapotranspiration_et0_roll_mean_30,rolling,evapotranspiration_et0,mean,30.0,30.0,59.0,30.0,float32,30-day mean of evapotranspiration_et0 from t-59 to t-30
+30,evapotranspiration_et0_roll_sum_30,rolling,evapotranspiration_et0,sum,30.0,30.0,59.0,30.0,float32,30-day sum of evapotranspiration_et0 from t-59 to t-30
+30,soil_moisture_surface_roll_mean_3,rolling,soil_moisture_surface,mean,3.0,30.0,32.0,30.0,float32,3-day mean of soil_moisture_surface from t-32 to t-30
+30,soil_moisture_surface_roll_min_3,rolling,soil_moisture_surface,min,3.0,30.0,32.0,30.0,float32,3-day min of soil_moisture_surface from t-32 to t-30
+30,soil_moisture_surface_roll_max_3,rolling,soil_moisture_surface,max,3.0,30.0,32.0,30.0,float32,3-day max of soil_moisture_surface from t-32 to t-30
+30,soil_moisture_surface_roll_std_3,rolling,soil_moisture_surface,std,3.0,30.0,32.0,30.0,float32,3-day std of soil_moisture_surface from t-32 to t-30
+30,soil_moisture_surface_roll_mean_7,rolling,soil_moisture_surface,mean,7.0,30.0,36.0,30.0,float32,7-day mean of soil_moisture_surface from t-36 to t-30
+30,soil_moisture_surface_roll_min_7,rolling,soil_moisture_surface,min,7.0,30.0,36.0,30.0,float32,7-day min of soil_moisture_surface from t-36 to t-30
+30,soil_moisture_surface_roll_max_7,rolling,soil_moisture_surface,max,7.0,30.0,36.0,30.0,float32,7-day max of soil_moisture_surface from t-36 to t-30
+30,soil_moisture_surface_roll_std_7,rolling,soil_moisture_surface,std,7.0,30.0,36.0,30.0,float32,7-day std of soil_moisture_surface from t-36 to t-30
+30,soil_moisture_surface_roll_mean_14,rolling,soil_moisture_surface,mean,14.0,30.0,43.0,30.0,float32,14-day mean of soil_moisture_surface from t-43 to t-30
+30,soil_moisture_surface_roll_min_14,rolling,soil_moisture_surface,min,14.0,30.0,43.0,30.0,float32,14-day min of soil_moisture_surface from t-43 to t-30
+30,soil_moisture_surface_roll_max_14,rolling,soil_moisture_surface,max,14.0,30.0,43.0,30.0,float32,14-day max of soil_moisture_surface from t-43 to t-30
+30,soil_moisture_surface_roll_std_14,rolling,soil_moisture_surface,std,14.0,30.0,43.0,30.0,float32,14-day std of soil_moisture_surface from t-43 to t-30
+30,soil_moisture_surface_roll_mean_30,rolling,soil_moisture_surface,mean,30.0,30.0,59.0,30.0,float32,30-day mean of soil_moisture_surface from t-59 to t-30
+30,soil_moisture_surface_roll_min_30,rolling,soil_moisture_surface,min,30.0,30.0,59.0,30.0,float32,30-day min of soil_moisture_surface from t-59 to t-30
+30,soil_moisture_surface_roll_max_30,rolling,soil_moisture_surface,max,30.0,30.0,59.0,30.0,float32,30-day max of soil_moisture_surface from t-59 to t-30
+30,soil_moisture_surface_roll_std_30,rolling,soil_moisture_surface,std,30.0,30.0,59.0,30.0,float32,30-day std of soil_moisture_surface from t-59 to t-30
+30,soil_moisture_root_zone_roll_mean_3,rolling,soil_moisture_root_zone,mean,3.0,30.0,32.0,30.0,float32,3-day mean of soil_moisture_root_zone from t-32 to t-30
+30,soil_moisture_root_zone_roll_min_3,rolling,soil_moisture_root_zone,min,3.0,30.0,32.0,30.0,float32,3-day min of soil_moisture_root_zone from t-32 to t-30
+30,soil_moisture_root_zone_roll_max_3,rolling,soil_moisture_root_zone,max,3.0,30.0,32.0,30.0,float32,3-day max of soil_moisture_root_zone from t-32 to t-30
+30,soil_moisture_root_zone_roll_std_3,rolling,soil_moisture_root_zone,std,3.0,30.0,32.0,30.0,float32,3-day std of soil_moisture_root_zone from t-32 to t-30
+30,soil_moisture_root_zone_roll_mean_7,rolling,soil_moisture_root_zone,mean,7.0,30.0,36.0,30.0,float32,7-day mean of soil_moisture_root_zone from t-36 to t-30
+30,soil_moisture_root_zone_roll_min_7,rolling,soil_moisture_root_zone,min,7.0,30.0,36.0,30.0,float32,7-day min of soil_moisture_root_zone from t-36 to t-30
+30,soil_moisture_root_zone_roll_max_7,rolling,soil_moisture_root_zone,max,7.0,30.0,36.0,30.0,float32,7-day max of soil_moisture_root_zone from t-36 to t-30
+30,soil_moisture_root_zone_roll_std_7,rolling,soil_moisture_root_zone,std,7.0,30.0,36.0,30.0,float32,7-day std of soil_moisture_root_zone from t-36 to t-30
+30,soil_moisture_root_zone_roll_mean_14,rolling,soil_moisture_root_zone,mean,14.0,30.0,43.0,30.0,float32,14-day mean of soil_moisture_root_zone from t-43 to t-30
+30,soil_moisture_root_zone_roll_min_14,rolling,soil_moisture_root_zone,min,14.0,30.0,43.0,30.0,float32,14-day min of soil_moisture_root_zone from t-43 to t-30
+30,soil_moisture_root_zone_roll_max_14,rolling,soil_moisture_root_zone,max,14.0,30.0,43.0,30.0,float32,14-day max of soil_moisture_root_zone from t-43 to t-30
+30,soil_moisture_root_zone_roll_std_14,rolling,soil_moisture_root_zone,std,14.0,30.0,43.0,30.0,float32,14-day std of soil_moisture_root_zone from t-43 to t-30
+30,soil_moisture_root_zone_roll_mean_30,rolling,soil_moisture_root_zone,mean,30.0,30.0,59.0,30.0,float32,30-day mean of soil_moisture_root_zone from t-59 to t-30
+30,soil_moisture_root_zone_roll_min_30,rolling,soil_moisture_root_zone,min,30.0,30.0,59.0,30.0,float32,30-day min of soil_moisture_root_zone from t-59 to t-30
+30,soil_moisture_root_zone_roll_max_30,rolling,soil_moisture_root_zone,max,30.0,30.0,59.0,30.0,float32,30-day max of soil_moisture_root_zone from t-59 to t-30
+30,soil_moisture_root_zone_roll_std_30,rolling,soil_moisture_root_zone,std,30.0,30.0,59.0,30.0,float32,30-day std of soil_moisture_root_zone from t-59 to t-30
+30,soil_temperature_roll_mean_3,rolling,soil_temperature,mean,3.0,30.0,32.0,30.0,float32,3-day mean of soil_temperature from t-32 to t-30
+30,soil_temperature_roll_min_3,rolling,soil_temperature,min,3.0,30.0,32.0,30.0,float32,3-day min of soil_temperature from t-32 to t-30
+30,soil_temperature_roll_max_3,rolling,soil_temperature,max,3.0,30.0,32.0,30.0,float32,3-day max of soil_temperature from t-32 to t-30
+30,soil_temperature_roll_mean_7,rolling,soil_temperature,mean,7.0,30.0,36.0,30.0,float32,7-day mean of soil_temperature from t-36 to t-30
+30,soil_temperature_roll_min_7,rolling,soil_temperature,min,7.0,30.0,36.0,30.0,float32,7-day min of soil_temperature from t-36 to t-30
+30,soil_temperature_roll_max_7,rolling,soil_temperature,max,7.0,30.0,36.0,30.0,float32,7-day max of soil_temperature from t-36 to t-30
+30,soil_temperature_roll_mean_14,rolling,soil_temperature,mean,14.0,30.0,43.0,30.0,float32,14-day mean of soil_temperature from t-43 to t-30
+30,soil_temperature_roll_min_14,rolling,soil_temperature,min,14.0,30.0,43.0,30.0,float32,14-day min of soil_temperature from t-43 to t-30
+30,soil_temperature_roll_max_14,rolling,soil_temperature,max,14.0,30.0,43.0,30.0,float32,14-day max of soil_temperature from t-43 to t-30
+30,soil_temperature_roll_mean_30,rolling,soil_temperature,mean,30.0,30.0,59.0,30.0,float32,30-day mean of soil_temperature from t-59 to t-30
+30,soil_temperature_roll_min_30,rolling,soil_temperature,min,30.0,30.0,59.0,30.0,float32,30-day min of soil_temperature from t-59 to t-30
+30,soil_temperature_roll_max_30,rolling,soil_temperature,max,30.0,30.0,59.0,30.0,float32,30-day max of soil_temperature from t-59 to t-30
+30,vpd_max_roll_mean_3,rolling,vpd_max,mean,3.0,30.0,32.0,30.0,float32,3-day mean of vpd_max from t-32 to t-30
+30,vpd_max_roll_min_3,rolling,vpd_max,min,3.0,30.0,32.0,30.0,float32,3-day min of vpd_max from t-32 to t-30
+30,vpd_max_roll_max_3,rolling,vpd_max,max,3.0,30.0,32.0,30.0,float32,3-day max of vpd_max from t-32 to t-30
+30,vpd_max_roll_std_3,rolling,vpd_max,std,3.0,30.0,32.0,30.0,float32,3-day std of vpd_max from t-32 to t-30
+30,vpd_max_roll_mean_7,rolling,vpd_max,mean,7.0,30.0,36.0,30.0,float32,7-day mean of vpd_max from t-36 to t-30
+30,vpd_max_roll_min_7,rolling,vpd_max,min,7.0,30.0,36.0,30.0,float32,7-day min of vpd_max from t-36 to t-30
+30,vpd_max_roll_max_7,rolling,vpd_max,max,7.0,30.0,36.0,30.0,float32,7-day max of vpd_max from t-36 to t-30
+30,vpd_max_roll_std_7,rolling,vpd_max,std,7.0,30.0,36.0,30.0,float32,7-day std of vpd_max from t-36 to t-30
+30,vpd_max_roll_mean_14,rolling,vpd_max,mean,14.0,30.0,43.0,30.0,float32,14-day mean of vpd_max from t-43 to t-30
+30,vpd_max_roll_min_14,rolling,vpd_max,min,14.0,30.0,43.0,30.0,float32,14-day min of vpd_max from t-43 to t-30
+30,vpd_max_roll_max_14,rolling,vpd_max,max,14.0,30.0,43.0,30.0,float32,14-day max of vpd_max from t-43 to t-30
+30,vpd_max_roll_std_14,rolling,vpd_max,std,14.0,30.0,43.0,30.0,float32,14-day std of vpd_max from t-43 to t-30
+30,vpd_max_roll_mean_30,rolling,vpd_max,mean,30.0,30.0,59.0,30.0,float32,30-day mean of vpd_max from t-59 to t-30
+30,vpd_max_roll_min_30,rolling,vpd_max,min,30.0,30.0,59.0,30.0,float32,30-day min of vpd_max from t-59 to t-30
+30,vpd_max_roll_max_30,rolling,vpd_max,max,30.0,30.0,59.0,30.0,float32,30-day max of vpd_max from t-59 to t-30
+30,vpd_max_roll_std_30,rolling,vpd_max,std,30.0,30.0,59.0,30.0,float32,30-day std of vpd_max from t-59 to t-30
+30,month,calendar,date,,,,,,int8,Target date month (1-12)
+30,day_of_year,calendar,date,,,,,,int16,Target date day of year (1-366)
+30,season,calendar,date,,,,,,int8,"Winter=0, Spring=1, Summer=2, Autumn=3"
+30,month_sin,calendar,date,,,,,,float32,Cyclical month sine encoding
+30,month_cos,calendar,date,,,,,,float32,Cyclical month cosine encoding
+30,day_of_year_sin,calendar,date,,,,,,float32,Cyclical day of year sine encoding
+30,day_of_year_cos,calendar,date,,,,,,float32,Cyclical day of year cosine encoding
+30,elevation,static,elevation,,,,,,float32,Time-invariant grid elevation obtained during soil data collection

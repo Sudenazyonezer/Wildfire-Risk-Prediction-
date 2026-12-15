@@ -1,0 +1,15 @@
+check,flagged_records,passed
+Maximum temperature below mean temperature,0,True
+Humidity below 0,0,True
+Humidity above 100,0,True
+Negative precipitation,0,True
+Negative wind speed,0,True
+Negative wind gust,0,True
+Wind gust below wind speed,0,True
+Negative evapotranspiration,0,True
+Negative surface soil moisture,0,True
+Surface soil moisture above 1,0,True
+Negative root-zone soil moisture,0,True
+Root-zone soil moisture above 1,0,True
+Negative VPD,0,True
+Dew point above mean temperature,0,True

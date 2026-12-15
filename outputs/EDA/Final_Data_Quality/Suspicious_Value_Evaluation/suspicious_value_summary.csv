@@ -1,0 +1,5 @@
+variable,candidate_count,candidate_percent,candidate_min,candidate_max,candidate_mean,affected_cells,review_reason
+temp_max,108,0.012995998917000089,45.1,47.9,45.83981481481482,24,Maximum temperature above 45 C
+precipitation_sum,22,0.0026473331127222404,100.2,172.0,115.2181818181818,17,Daily precipitation above 100 mm
+wind_gusts_max,17,0.0020456664961944586,150.1,180.4,161.4764705882353,9,Wind gust above 150 km/h
+soil_moisture_root_zone,1,0.00012033332330555639,-0.001,-0.001,-0.001,1,Negative root-zone soil moisture

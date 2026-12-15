@@ -1,0 +1,4 @@
+boundary_date,total_cells,previous_day_available,previous_day_unavailable
+2019-01-01,325,0,325
+2024-01-01,325,325,0
+2025-01-01,325,325,0

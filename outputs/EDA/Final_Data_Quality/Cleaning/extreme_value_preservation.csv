@@ -1,0 +1,4 @@
+variable,review_threshold,before_cleaning,after_cleaning,preserved
+temp_max,45,108,108,True
+precipitation_sum,100,22,22,True
+wind_gusts_max,150,17,17,True

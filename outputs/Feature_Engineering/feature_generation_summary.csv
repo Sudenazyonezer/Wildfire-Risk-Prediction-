@@ -1,0 +1,6 @@
+horizon_days,grid_cells,master_start_date,master_end_date,master_rows,lag_features,rolling_features,calendar_features,static_features,total_features,metadata_columns,target_columns,total_columns,max_lookback_days,first_complete_feature_date,warmup_rows,complete_feature_rows,train_rows,validation_rows,test_rows,model_ready_rows,additional_excluded_rows,total_excluded_rows,retention_rate_pct,file_count,file_format,compression,total_size_mib
+1,325,2019-01-01,2025-12-31,831025,12,160,7,1,180,6,1,187,30,2019-01-31,9750,821275,574275,109200,108875,792350,28925,38675,95.3461,3,parquet,zstd,183.4021
+3,325,2019-01-01,2025-12-31,831025,12,160,7,1,180,6,1,187,32,2019-02-02,10400,820625,574275,109200,108875,792350,28275,38675,95.3461,3,parquet,zstd,183.4345
+7,325,2019-01-01,2025-12-31,831025,12,160,7,1,180,6,1,187,36,2019-02-06,11700,819325,574275,109200,108875,792350,26975,38675,95.3461,3,parquet,zstd,183.4013
+14,325,2019-01-01,2025-12-31,831025,12,160,7,1,180,6,1,187,43,2019-02-13,13975,817050,574275,109200,108875,792350,24700,38675,95.3461,3,parquet,zstd,183.396
+30,325,2019-01-01,2025-12-31,831025,12,160,7,1,180,6,1,187,59,2019-03-01,19175,811850,574275,109200,108875,792350,19500,38675,95.3461,3,parquet,zstd,183.2925

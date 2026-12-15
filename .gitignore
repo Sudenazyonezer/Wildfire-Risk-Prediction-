@@ -1,7 +1,7 @@
 .env
 .env.*
 !.env.example
-
+data/processed/model_ready
 __pycache__/
 .venv/
 firms_2019_2026/

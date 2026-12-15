@@ -1,0 +1,7 @@
+metric,value
+total_cell_days,831025.0
+zero_precipitation_cell_days,489090.0
+positive_precipitation_cell_days,341935.0
+negative_precipitation_cell_days,0.0
+zero_precipitation_percentage,58.85382509551458
+positive_precipitation_percentage,41.14617490448542

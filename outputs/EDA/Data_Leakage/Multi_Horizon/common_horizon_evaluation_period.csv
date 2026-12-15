@@ -1,0 +1,4 @@
+split,maximum_horizon,maximum_rolling_window,common_start_date,common_end_date,original_rows,common_rows,excluded_rows,positive_rows,negative_rows,positive_rate_percent,unique_cells
+train,30,30,2019-03-01,2023-12-31,593450,574275,19175,59388,514887,10.341386966174742,325
+validation,30,30,2024-01-31,2024-12-31,118950,109200,9750,14773,94427,13.52838827838828,325
+test,30,30,2025-01-31,2025-12-31,118625,108875,9750,12067,96808,11.083352468427094,325

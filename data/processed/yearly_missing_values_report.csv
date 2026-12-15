@@ -1,0 +1,8 @@
+﻿year,date,temp_max,temp_mean,humidity_mean,dew_point_mean,precipitation_sum,wind_speed_max,wind_gusts_max,evapotranspiration_et0,soil_moisture_surface,soil_moisture_root_zone,vpd_max,cell_id,latitude,longitude,province,block_id,soil_temperature,elevation
+2019,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2020,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2021,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2022,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2023,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2024,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2025,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

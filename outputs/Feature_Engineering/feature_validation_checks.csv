@@ -1,0 +1,174 @@
+horizon_days,scope,check_name,status,details
+,master,master_data_validation,PASS,Master dataset validation completed successfully
+,shared,calendar_validation,PASS,Seven target-date calendar features validated
+,shared,static_validation,PASS,Elevation is finite and constant within each grid cell
+1.0,horizon,feature_inventory,PASS,Expected 180 model features
+1.0,horizon,forbidden_feature_columns,PASS,Forbidden columns found: []
+1.0,horizon,lag_date_validation,PASS,All lag values matched date-based master lookup
+1.0,horizon,rolling_date_validation,PASS,Missing counts and independent sampled rolling window calculations validated
+1.0,train,parquet_schema,PASS,"Expected 187 columns, found 187"
+1.0,train,parquet_row_count,PASS,"Expected 574,275, found 574,275"
+1.0,train,parquet_compression,PASS,All Parquet column chunks use ZSTD
+1.0,train,missing_values,PASS,Missing values: 0
+1.0,train,infinite_values,PASS,Infinite values: 0
+1.0,train,target_consistency,PASS,Target values match master dataset
+1.0,train,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+1.0,train,duplicate_keys,PASS,No duplicate cell_id/date keys
+1.0,train,saved_feature_value_integrity,PASS,"Compared 574,275 rows and 103,369,500 feature values"
+1.0,validation,parquet_schema,PASS,"Expected 187 columns, found 187"
+1.0,validation,parquet_row_count,PASS,"Expected 109,200, found 109,200"
+1.0,validation,parquet_compression,PASS,All Parquet column chunks use ZSTD
+1.0,validation,missing_values,PASS,Missing values: 0
+1.0,validation,infinite_values,PASS,Infinite values: 0
+1.0,validation,target_consistency,PASS,Target values match master dataset
+1.0,validation,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+1.0,validation,duplicate_keys,PASS,No duplicate cell_id/date keys
+1.0,validation,saved_feature_value_integrity,PASS,"Compared 109,200 rows and 19,656,000 feature values"
+1.0,test,parquet_schema,PASS,"Expected 187 columns, found 187"
+1.0,test,parquet_row_count,PASS,"Expected 108,875, found 108,875"
+1.0,test,parquet_compression,PASS,All Parquet column chunks use ZSTD
+1.0,test,missing_values,PASS,Missing values: 0
+1.0,test,infinite_values,PASS,Infinite values: 0
+1.0,test,target_consistency,PASS,Target values match master dataset
+1.0,test,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+1.0,test,duplicate_keys,PASS,No duplicate cell_id/date keys
+1.0,test,saved_feature_value_integrity,PASS,"Compared 108,875 rows and 19,597,500 feature values"
+1.0,horizon,temporal_boundaries,PASS,No target overlap or forecast boundary violation
+1.0,horizon,total_model_ready_rows,PASS,"Expected 792,350 model-ready rows"
+3.0,horizon,feature_inventory,PASS,Expected 180 model features
+3.0,horizon,forbidden_feature_columns,PASS,Forbidden columns found: []
+3.0,horizon,lag_date_validation,PASS,All lag values matched date-based master lookup
+3.0,horizon,rolling_date_validation,PASS,Missing counts and independent sampled rolling window calculations validated
+3.0,train,parquet_schema,PASS,"Expected 187 columns, found 187"
+3.0,train,parquet_row_count,PASS,"Expected 574,275, found 574,275"
+3.0,train,parquet_compression,PASS,All Parquet column chunks use ZSTD
+3.0,train,missing_values,PASS,Missing values: 0
+3.0,train,infinite_values,PASS,Infinite values: 0
+3.0,train,target_consistency,PASS,Target values match master dataset
+3.0,train,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+3.0,train,duplicate_keys,PASS,No duplicate cell_id/date keys
+3.0,train,saved_feature_value_integrity,PASS,"Compared 574,275 rows and 103,369,500 feature values"
+3.0,validation,parquet_schema,PASS,"Expected 187 columns, found 187"
+3.0,validation,parquet_row_count,PASS,"Expected 109,200, found 109,200"
+3.0,validation,parquet_compression,PASS,All Parquet column chunks use ZSTD
+3.0,validation,missing_values,PASS,Missing values: 0
+3.0,validation,infinite_values,PASS,Infinite values: 0
+3.0,validation,target_consistency,PASS,Target values match master dataset
+3.0,validation,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+3.0,validation,duplicate_keys,PASS,No duplicate cell_id/date keys
+3.0,validation,saved_feature_value_integrity,PASS,"Compared 109,200 rows and 19,656,000 feature values"
+3.0,test,parquet_schema,PASS,"Expected 187 columns, found 187"
+3.0,test,parquet_row_count,PASS,"Expected 108,875, found 108,875"
+3.0,test,parquet_compression,PASS,All Parquet column chunks use ZSTD
+3.0,test,missing_values,PASS,Missing values: 0
+3.0,test,infinite_values,PASS,Infinite values: 0
+3.0,test,target_consistency,PASS,Target values match master dataset
+3.0,test,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+3.0,test,duplicate_keys,PASS,No duplicate cell_id/date keys
+3.0,test,saved_feature_value_integrity,PASS,"Compared 108,875 rows and 19,597,500 feature values"
+3.0,horizon,temporal_boundaries,PASS,No target overlap or forecast boundary violation
+3.0,horizon,total_model_ready_rows,PASS,"Expected 792,350 model-ready rows"
+7.0,horizon,feature_inventory,PASS,Expected 180 model features
+7.0,horizon,forbidden_feature_columns,PASS,Forbidden columns found: []
+7.0,horizon,lag_date_validation,PASS,All lag values matched date-based master lookup
+7.0,horizon,rolling_date_validation,PASS,Missing counts and independent sampled rolling window calculations validated
+7.0,train,parquet_schema,PASS,"Expected 187 columns, found 187"
+7.0,train,parquet_row_count,PASS,"Expected 574,275, found 574,275"
+7.0,train,parquet_compression,PASS,All Parquet column chunks use ZSTD
+7.0,train,missing_values,PASS,Missing values: 0
+7.0,train,infinite_values,PASS,Infinite values: 0
+7.0,train,target_consistency,PASS,Target values match master dataset
+7.0,train,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+7.0,train,duplicate_keys,PASS,No duplicate cell_id/date keys
+7.0,train,saved_feature_value_integrity,PASS,"Compared 574,275 rows and 103,369,500 feature values"
+7.0,validation,parquet_schema,PASS,"Expected 187 columns, found 187"
+7.0,validation,parquet_row_count,PASS,"Expected 109,200, found 109,200"
+7.0,validation,parquet_compression,PASS,All Parquet column chunks use ZSTD
+7.0,validation,missing_values,PASS,Missing values: 0
+7.0,validation,infinite_values,PASS,Infinite values: 0
+7.0,validation,target_consistency,PASS,Target values match master dataset
+7.0,validation,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+7.0,validation,duplicate_keys,PASS,No duplicate cell_id/date keys
+7.0,validation,saved_feature_value_integrity,PASS,"Compared 109,200 rows and 19,656,000 feature values"
+7.0,test,parquet_schema,PASS,"Expected 187 columns, found 187"
+7.0,test,parquet_row_count,PASS,"Expected 108,875, found 108,875"
+7.0,test,parquet_compression,PASS,All Parquet column chunks use ZSTD
+7.0,test,missing_values,PASS,Missing values: 0
+7.0,test,infinite_values,PASS,Infinite values: 0
+7.0,test,target_consistency,PASS,Target values match master dataset
+7.0,test,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+7.0,test,duplicate_keys,PASS,No duplicate cell_id/date keys
+7.0,test,saved_feature_value_integrity,PASS,"Compared 108,875 rows and 19,597,500 feature values"
+7.0,horizon,temporal_boundaries,PASS,No target overlap or forecast boundary violation
+7.0,horizon,total_model_ready_rows,PASS,"Expected 792,350 model-ready rows"
+14.0,horizon,feature_inventory,PASS,Expected 180 model features
+14.0,horizon,forbidden_feature_columns,PASS,Forbidden columns found: []
+14.0,horizon,lag_date_validation,PASS,All lag values matched date-based master lookup
+14.0,horizon,rolling_date_validation,PASS,Missing counts and independent sampled rolling window calculations validated
+14.0,train,parquet_schema,PASS,"Expected 187 columns, found 187"
+14.0,train,parquet_row_count,PASS,"Expected 574,275, found 574,275"
+14.0,train,parquet_compression,PASS,All Parquet column chunks use ZSTD
+14.0,train,missing_values,PASS,Missing values: 0
+14.0,train,infinite_values,PASS,Infinite values: 0
+14.0,train,target_consistency,PASS,Target values match master dataset
+14.0,train,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+14.0,train,duplicate_keys,PASS,No duplicate cell_id/date keys
+14.0,train,saved_feature_value_integrity,PASS,"Compared 574,275 rows and 103,369,500 feature values"
+14.0,validation,parquet_schema,PASS,"Expected 187 columns, found 187"
+14.0,validation,parquet_row_count,PASS,"Expected 109,200, found 109,200"
+14.0,validation,parquet_compression,PASS,All Parquet column chunks use ZSTD
+14.0,validation,missing_values,PASS,Missing values: 0
+14.0,validation,infinite_values,PASS,Infinite values: 0
+14.0,validation,target_consistency,PASS,Target values match master dataset
+14.0,validation,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+14.0,validation,duplicate_keys,PASS,No duplicate cell_id/date keys
+14.0,validation,saved_feature_value_integrity,PASS,"Compared 109,200 rows and 19,656,000 feature values"
+14.0,test,parquet_schema,PASS,"Expected 187 columns, found 187"
+14.0,test,parquet_row_count,PASS,"Expected 108,875, found 108,875"
+14.0,test,parquet_compression,PASS,All Parquet column chunks use ZSTD
+14.0,test,missing_values,PASS,Missing values: 0
+14.0,test,infinite_values,PASS,Infinite values: 0
+14.0,test,target_consistency,PASS,Target values match master dataset
+14.0,test,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+14.0,test,duplicate_keys,PASS,No duplicate cell_id/date keys
+14.0,test,saved_feature_value_integrity,PASS,"Compared 108,875 rows and 19,597,500 feature values"
+14.0,horizon,temporal_boundaries,PASS,No target overlap or forecast boundary violation
+14.0,horizon,total_model_ready_rows,PASS,"Expected 792,350 model-ready rows"
+30.0,horizon,feature_inventory,PASS,Expected 180 model features
+30.0,horizon,forbidden_feature_columns,PASS,Forbidden columns found: []
+30.0,horizon,lag_date_validation,PASS,All lag values matched date-based master lookup
+30.0,horizon,rolling_date_validation,PASS,Missing counts and independent sampled rolling window calculations validated
+30.0,train,parquet_schema,PASS,"Expected 187 columns, found 187"
+30.0,train,parquet_row_count,PASS,"Expected 574,275, found 574,275"
+30.0,train,parquet_compression,PASS,All Parquet column chunks use ZSTD
+30.0,train,missing_values,PASS,Missing values: 0
+30.0,train,infinite_values,PASS,Infinite values: 0
+30.0,train,target_consistency,PASS,Target values match master dataset
+30.0,train,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+30.0,train,duplicate_keys,PASS,No duplicate cell_id/date keys
+30.0,train,saved_feature_value_integrity,PASS,"Compared 574,275 rows and 103,369,500 feature values"
+30.0,validation,parquet_schema,PASS,"Expected 187 columns, found 187"
+30.0,validation,parquet_row_count,PASS,"Expected 109,200, found 109,200"
+30.0,validation,parquet_compression,PASS,All Parquet column chunks use ZSTD
+30.0,validation,missing_values,PASS,Missing values: 0
+30.0,validation,infinite_values,PASS,Infinite values: 0
+30.0,validation,target_consistency,PASS,Target values match master dataset
+30.0,validation,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+30.0,validation,duplicate_keys,PASS,No duplicate cell_id/date keys
+30.0,validation,saved_feature_value_integrity,PASS,"Compared 109,200 rows and 19,656,000 feature values"
+30.0,test,parquet_schema,PASS,"Expected 187 columns, found 187"
+30.0,test,parquet_row_count,PASS,"Expected 108,875, found 108,875"
+30.0,test,parquet_compression,PASS,All Parquet column chunks use ZSTD
+30.0,test,missing_values,PASS,Missing values: 0
+30.0,test,infinite_values,PASS,Infinite values: 0
+30.0,test,target_consistency,PASS,Target values match master dataset
+30.0,test,cross_horizon_consistency,PASS,Target keys and labels match reference horizon
+30.0,test,duplicate_keys,PASS,No duplicate cell_id/date keys
+30.0,test,saved_feature_value_integrity,PASS,"Compared 108,875 rows and 19,597,500 feature values"
+30.0,horizon,temporal_boundaries,PASS,No target overlap or forecast boundary violation
+30.0,horizon,total_model_ready_rows,PASS,"Expected 792,350 model-ready rows"
+,master,master_file_integrity,PASS,SHA-256 unchanged during reporting
+,methodology,meteorological_publication_delay,NOT_VERIFIED,Open-Meteo historical data publication delays were not verified. Results represent retrospective forecasting under an end-of-day availability assumption.
+,methodology,initial_warmup_period,INFO,The first 59 days of 2019 are used as historical context. Common target dates begin on 2019-03-01.
+,methodology,target_definition,INFO,"fire_detected represents FIRMS active fire detections, not independently confirmed wildfires."
+,methodology,elevation_provenance,NOT_VERIFIED,Elevation was obtained during soil data collection. Its exact underlying source was not independently verified.

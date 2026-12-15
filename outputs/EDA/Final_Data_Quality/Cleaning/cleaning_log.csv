@@ -1,0 +1,2 @@
+cell_id,province,date,old_value,variable,new_value,cleaning_method,reason,source_verified,source_value_preserved
+r05_c014,Konya,2023-03-11,-0.001,soil_moisture_root_zone,0.0,Physical lower-bound clipping,Small negative volumetric soil moisture value. Corrected to the physical lower bound after temporal neighborhood evaluation.,False,True

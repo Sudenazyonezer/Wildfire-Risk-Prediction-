@@ -1,0 +1,4 @@
+split,expected_rows,actual_rows,difference,passed
+train,593450,593450,0,True
+validation,118950,118950,0,True
+test,118625,118625,0,True

@@ -1,0 +1,14 @@
+C4 - TARGET DISTRIBUTION ANALYSIS
+============================================================
+Total rows: 831,025
+Unique cells: 325
+Positive cell-days: 87,760
+Negative cell-days: 743,265
+Fire ratio: 10.56%
+Class imbalance ratio: 8.47:1
+Duplicate cell-date rows: 0
+Invalid target values: 0
+
+This analysis is descriptive.
+Consecutive-day patterns do not establish causality.
+No data was modified or resampled.

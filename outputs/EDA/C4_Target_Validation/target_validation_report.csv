@@ -1,0 +1,11 @@
+validation_check,result
+Missing target values,0
+Invalid target values,0
+Missing fire_count,0
+Negative fire_count,0
+Fire count-target mismatches,0
+Duplicate cell-date rows,0
+Missing cell_id,0
+Missing date,0
+Cells with expected day count,325
+Cells with unexpected day count,0

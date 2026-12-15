@@ -9,3 +9,4 @@ shap
 requests
 geopandas
 dotenv
+pyarrow

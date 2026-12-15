@@ -1,0 +1,27 @@
+C3 - COMBINED FIRE AND WEATHER EDA
+============================================================
+Total rows: 831,025
+Unique cells: 325
+Date range: 2019-01-01 00:00:00 - 2025-12-31 00:00:00
+No-fire cell-days: 743,265
+Fire cell-days: 87,760
+Fire rate: 10.56%
+
+Features analyzed:
+temp_max
+temp_mean
+humidity_mean
+dew_point_mean
+precipitation_sum
+wind_speed_max
+wind_gusts_max
+evapotranspiration_et0
+soil_moisture_surface
+soil_moisture_root_zone
+soil_temperature
+vpd_max
+
+Important note:
+These are descriptive same-day associations.
+They do not establish causality or validate future prediction.
+Future prediction must use information available before target day.

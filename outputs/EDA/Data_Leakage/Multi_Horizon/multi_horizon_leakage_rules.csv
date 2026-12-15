@@ -1,0 +1,18 @@
+operation,leakage_prevention_rule
+Prediction target,Predict fire_detected on the exact target date t.
+Forecast origin,Forecast origin equals target date minus horizon.
+Lag features,Use dynamic observations dated t-H or earlier.
+Rolling features,Use trailing windows from t-H-W+1 through t-H.
+Cell grouping,Compute lag and rolling features separately per cell.
+Calendar features,Target date calendar features are allowed.
+Target leakage,"Exclude fire_count, frp_max and target from X."
+Historical fire features,Exclude from initial experiments.
+Spatial metadata,Exclude location identifiers from initial X.
+Split assignment,Assign rows using chronological target dates.
+Boundary feature history,Earlier observations may cross split boundaries.
+Label availability,Model fitting and tuning labels must precede forecast origin.
+Training preprocessing,"Fit scaling, PCA and learned transformations on training only."
+Resampling,Apply resampling only to training data or training folds.
+Common evaluation,Compare horizons using identical eligible target dates.
+Source availability,Verify observation publication delays before operational claims.
+Final test,Do not use test results for model selection or tuning.

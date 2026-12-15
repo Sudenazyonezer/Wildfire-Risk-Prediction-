@@ -1,0 +1,22 @@
+check,passed
+Row count preserved,True
+Column count preserved,True
+Column names preserved,True
+Expected total rows,True
+Expected cell count,True
+Expected date range,True
+No duplicate cell-date records,True
+No missing cell IDs,True
+No missing dates,True
+Expected days per cell,True
+No missing target,True
+No invalid target,True
+No target-fire_count mismatch,True
+No missing fire_count,True
+No negative fire_count,True
+No missing weather values,True
+No infinite weather values,True
+Target distribution preserved,True
+Only approved correction applied,True
+Other columns unchanged,True
+Other records unchanged,True

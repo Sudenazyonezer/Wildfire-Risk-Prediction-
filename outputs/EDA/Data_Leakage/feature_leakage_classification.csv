@@ -1,0 +1,23 @@
+column,category,recommended_action,risk,reason
+date,Temporal metadata,Use for splitting and calendar features,Low if used correctly,Target date is known before prediction. Calendar features can be derived from it.
+temp_max,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+temp_mean,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+humidity_mean,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+dew_point_mean,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+precipitation_sum,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+wind_speed_max,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+wind_gusts_max,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+evapotranspiration_et0,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+soil_moisture_surface,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+soil_moisture_root_zone,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+vpd_max,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+cell_id,Spatial metadata,Exclude from initial model features,Spatial memorization,"Useful for grouping and spatial evaluation, but may encourage location memorization."
+latitude,Spatial metadata,Exclude from initial model features,Spatial memorization,"Useful for grouping and spatial evaluation, but may encourage location memorization."
+longitude,Spatial metadata,Exclude from initial model features,Spatial memorization,"Useful for grouping and spatial evaluation, but may encourage location memorization."
+province,Spatial metadata,Exclude from initial model features,Spatial memorization,"Useful for grouping and spatial evaluation, but may encourage location memorization."
+block_id,Spatial metadata,Exclude from initial model features,Spatial memorization,"Useful for grouping and spatial evaluation, but may encourage location memorization."
+soil_temperature,Dynamic environmental feature,Lag by at least 1 day,Temporal leakage,Observed daily value is not fully available before the target day.
+elevation,Static environmental feature,Keep after source review,Low temporal leakage risk,Static physical feature; verify that it does not encode future information.
+fire_count,Direct leakage,Exclude from model features,Direct target leakage,Contains fire information from the target day.
+frp_max,Direct leakage,Exclude from model features,Direct target leakage,Contains fire information from the target day.
+fire_detected,Target,Target only,Target leakage,Prediction label; never included in X.

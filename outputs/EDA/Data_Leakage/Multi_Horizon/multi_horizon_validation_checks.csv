@@ -1,0 +1,10 @@
+check,passed
+No duplicate records,True
+No missing values in analyzed columns,True
+No invalid targets,True
+No nonconsecutive records,True
+All horizon-window-split combinations analyzed,True
+No hypothetical source date violations,True
+All horizon-window checks passed,True
+Common evaluation periods available,True
+All cells retained in common periods,True

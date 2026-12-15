@@ -1,0 +1,45 @@
+WILDFIRE RISK PROJECT - QUALITY REPORT
+============================================================
+
+Rows: 831,025
+Columns: 22
+Cells: 325
+Start date: 2019-01-01
+End date: 2025-12-31
+
+Fire-positive cell-days: 87,760
+Fire-negative cell-days: 743,265
+Matched FIRMS detections: 260,728
+FIRMS records outside grid: 349,818
+
+Missing values:
+frp_max: 743,265 (89.4395%)
+date: 0 (0.0000%)
+temp_mean: 0 (0.0000%)
+humidity_mean: 0 (0.0000%)
+dew_point_mean: 0 (0.0000%)
+temp_max: 0 (0.0000%)
+precipitation_sum: 0 (0.0000%)
+wind_speed_max: 0 (0.0000%)
+evapotranspiration_et0: 0 (0.0000%)
+wind_gusts_max: 0 (0.0000%)
+soil_moisture_root_zone: 0 (0.0000%)
+vpd_max: 0 (0.0000%)
+cell_id: 0 (0.0000%)
+soil_moisture_surface: 0 (0.0000%)
+latitude: 0 (0.0000%)
+longitude: 0 (0.0000%)
+block_id: 0 (0.0000%)
+province: 0 (0.0000%)
+soil_temperature: 0 (0.0000%)
+elevation: 0 (0.0000%)
+fire_count: 0 (0.0000%)
+fire_detected: 0 (0.0000%)
+
+SOURCE SELECTION:
+Weather variables: Open-Meteo
+Soil temperature and elevation: Soil
+Fire detections: NASA FIRMS
+No weather/soil missing values were imputed.
+No FIRMS confidence/type filtering was applied.
+FIRMS absence means no FIRMS detection, not proof of no fire.

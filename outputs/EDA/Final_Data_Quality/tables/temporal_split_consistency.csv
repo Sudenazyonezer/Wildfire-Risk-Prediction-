@@ -1,0 +1,4 @@
+split,master_rows,split_rows,missing_records,extra_records,passed
+train,593450,593450,0,0,True
+validation,118950,118950,0,0,True
+test,118625,118625,0,0,True
