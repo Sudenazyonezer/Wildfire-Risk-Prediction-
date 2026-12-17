@@ -226,3 +226,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/processed/model_ready/
+outputs/A_results/predictions/
