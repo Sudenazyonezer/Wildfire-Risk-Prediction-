@@ -1,0 +1,15 @@
+{
+    "total_checks": 1055,
+    "passed": 1055,
+    "failed": 0,
+    "elapsed_seconds": 2.7685882999794558,
+    "models_trained": 0,
+    "project_datasets_modified": 0,
+    "validation_datasets_loaded": 0,
+    "test_datasets_loaded": 0,
+    "real_training_sample_rows": 5000,
+    "real_sample_horizon": 7,
+    "pipeline_fit_predict_tested": false,
+    "temporal_cv_integration_tested": false,
+    "full_dataset_sampling_tested": false
+}
