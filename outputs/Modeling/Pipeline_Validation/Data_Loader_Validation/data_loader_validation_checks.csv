@@ -1,0 +1,536 @@
+check,passed
+H01 | full: non-empty,True
+H01 | full: unique feature names,True
+H01 | full: no forbidden features,True
+H01 | full: subset of full features,True
+H01 | full: expected feature count,True
+H01 | mathematical_reduced: non-empty,True
+H01 | mathematical_reduced: unique feature names,True
+H01 | mathematical_reduced: no forbidden features,True
+H01 | mathematical_reduced: subset of full features,True
+H01 | mathematical_reduced: expected feature count,True
+H01 | basic_reduced: non-empty,True
+H01 | basic_reduced: unique feature names,True
+H01 | basic_reduced: no forbidden features,True
+H01 | basic_reduced: subset of full features,True
+H01 | basic_reduced: expected feature count,True
+H01 | dynamic_only: non-empty,True
+H01 | dynamic_only: unique feature names,True
+H01 | dynamic_only: no forbidden features,True
+H01 | dynamic_only: subset of full features,True
+H01 | dynamic_only: expected feature count,True
+H01 | dynamic_reduced: non-empty,True
+H01 | dynamic_reduced: unique feature names,True
+H01 | dynamic_reduced: no forbidden features,True
+H01 | dynamic_reduced: subset of full features,True
+H01 | dynamic_reduced: expected feature count,True
+H01 | calendar_only: non-empty,True
+H01 | calendar_only: unique feature names,True
+H01 | calendar_only: no forbidden features,True
+H01 | calendar_only: subset of full features,True
+H01 | calendar_only: expected feature count,True
+H01 | without_elevation: non-empty,True
+H01 | without_elevation: unique feature names,True
+H01 | without_elevation: no forbidden features,True
+H01 | without_elevation: subset of full features,True
+H01 | without_elevation: expected feature count,True
+H01 | elevation_only: non-empty,True
+H01 | elevation_only: unique feature names,True
+H01 | elevation_only: no forbidden features,True
+H01 | elevation_only: subset of full features,True
+H01 | elevation_only: expected feature count,True
+H01 | calendar_elevation: non-empty,True
+H01 | calendar_elevation: unique feature names,True
+H01 | calendar_elevation: no forbidden features,True
+H01 | calendar_elevation: subset of full features,True
+H01 | calendar_elevation: expected feature count,True
+H01 | correlation_reduced_95: non-empty,True
+H01 | correlation_reduced_95: unique feature names,True
+H01 | correlation_reduced_95: no forbidden features,True
+H01 | correlation_reduced_95: subset of full features,True
+H01 | correlation_reduced_99: non-empty,True
+H01 | correlation_reduced_99: unique feature names,True
+H01 | correlation_reduced_99: no forbidden features,True
+H01 | correlation_reduced_99: subset of full features,True
+H01: virtual feature set order,True
+H03 | full: non-empty,True
+H03 | full: unique feature names,True
+H03 | full: no forbidden features,True
+H03 | full: subset of full features,True
+H03 | full: expected feature count,True
+H03 | mathematical_reduced: non-empty,True
+H03 | mathematical_reduced: unique feature names,True
+H03 | mathematical_reduced: no forbidden features,True
+H03 | mathematical_reduced: subset of full features,True
+H03 | mathematical_reduced: expected feature count,True
+H03 | basic_reduced: non-empty,True
+H03 | basic_reduced: unique feature names,True
+H03 | basic_reduced: no forbidden features,True
+H03 | basic_reduced: subset of full features,True
+H03 | basic_reduced: expected feature count,True
+H03 | dynamic_only: non-empty,True
+H03 | dynamic_only: unique feature names,True
+H03 | dynamic_only: no forbidden features,True
+H03 | dynamic_only: subset of full features,True
+H03 | dynamic_only: expected feature count,True
+H03 | dynamic_reduced: non-empty,True
+H03 | dynamic_reduced: unique feature names,True
+H03 | dynamic_reduced: no forbidden features,True
+H03 | dynamic_reduced: subset of full features,True
+H03 | dynamic_reduced: expected feature count,True
+H03 | calendar_only: non-empty,True
+H03 | calendar_only: unique feature names,True
+H03 | calendar_only: no forbidden features,True
+H03 | calendar_only: subset of full features,True
+H03 | calendar_only: expected feature count,True
+H03 | without_elevation: non-empty,True
+H03 | without_elevation: unique feature names,True
+H03 | without_elevation: no forbidden features,True
+H03 | without_elevation: subset of full features,True
+H03 | without_elevation: expected feature count,True
+H03 | elevation_only: non-empty,True
+H03 | elevation_only: unique feature names,True
+H03 | elevation_only: no forbidden features,True
+H03 | elevation_only: subset of full features,True
+H03 | elevation_only: expected feature count,True
+H03 | calendar_elevation: non-empty,True
+H03 | calendar_elevation: unique feature names,True
+H03 | calendar_elevation: no forbidden features,True
+H03 | calendar_elevation: subset of full features,True
+H03 | calendar_elevation: expected feature count,True
+H03 | correlation_reduced_95: non-empty,True
+H03 | correlation_reduced_95: unique feature names,True
+H03 | correlation_reduced_95: no forbidden features,True
+H03 | correlation_reduced_95: subset of full features,True
+H03 | correlation_reduced_99: non-empty,True
+H03 | correlation_reduced_99: unique feature names,True
+H03 | correlation_reduced_99: no forbidden features,True
+H03 | correlation_reduced_99: subset of full features,True
+H03: virtual feature set order,True
+H07 | full: non-empty,True
+H07 | full: unique feature names,True
+H07 | full: no forbidden features,True
+H07 | full: subset of full features,True
+H07 | full: expected feature count,True
+H07 | mathematical_reduced: non-empty,True
+H07 | mathematical_reduced: unique feature names,True
+H07 | mathematical_reduced: no forbidden features,True
+H07 | mathematical_reduced: subset of full features,True
+H07 | mathematical_reduced: expected feature count,True
+H07 | basic_reduced: non-empty,True
+H07 | basic_reduced: unique feature names,True
+H07 | basic_reduced: no forbidden features,True
+H07 | basic_reduced: subset of full features,True
+H07 | basic_reduced: expected feature count,True
+H07 | dynamic_only: non-empty,True
+H07 | dynamic_only: unique feature names,True
+H07 | dynamic_only: no forbidden features,True
+H07 | dynamic_only: subset of full features,True
+H07 | dynamic_only: expected feature count,True
+H07 | dynamic_reduced: non-empty,True
+H07 | dynamic_reduced: unique feature names,True
+H07 | dynamic_reduced: no forbidden features,True
+H07 | dynamic_reduced: subset of full features,True
+H07 | dynamic_reduced: expected feature count,True
+H07 | calendar_only: non-empty,True
+H07 | calendar_only: unique feature names,True
+H07 | calendar_only: no forbidden features,True
+H07 | calendar_only: subset of full features,True
+H07 | calendar_only: expected feature count,True
+H07 | without_elevation: non-empty,True
+H07 | without_elevation: unique feature names,True
+H07 | without_elevation: no forbidden features,True
+H07 | without_elevation: subset of full features,True
+H07 | without_elevation: expected feature count,True
+H07 | elevation_only: non-empty,True
+H07 | elevation_only: unique feature names,True
+H07 | elevation_only: no forbidden features,True
+H07 | elevation_only: subset of full features,True
+H07 | elevation_only: expected feature count,True
+H07 | calendar_elevation: non-empty,True
+H07 | calendar_elevation: unique feature names,True
+H07 | calendar_elevation: no forbidden features,True
+H07 | calendar_elevation: subset of full features,True
+H07 | calendar_elevation: expected feature count,True
+H07 | correlation_reduced_95: non-empty,True
+H07 | correlation_reduced_95: unique feature names,True
+H07 | correlation_reduced_95: no forbidden features,True
+H07 | correlation_reduced_95: subset of full features,True
+H07 | correlation_reduced_99: non-empty,True
+H07 | correlation_reduced_99: unique feature names,True
+H07 | correlation_reduced_99: no forbidden features,True
+H07 | correlation_reduced_99: subset of full features,True
+H07: virtual feature set order,True
+H14 | full: non-empty,True
+H14 | full: unique feature names,True
+H14 | full: no forbidden features,True
+H14 | full: subset of full features,True
+H14 | full: expected feature count,True
+H14 | mathematical_reduced: non-empty,True
+H14 | mathematical_reduced: unique feature names,True
+H14 | mathematical_reduced: no forbidden features,True
+H14 | mathematical_reduced: subset of full features,True
+H14 | mathematical_reduced: expected feature count,True
+H14 | basic_reduced: non-empty,True
+H14 | basic_reduced: unique feature names,True
+H14 | basic_reduced: no forbidden features,True
+H14 | basic_reduced: subset of full features,True
+H14 | basic_reduced: expected feature count,True
+H14 | dynamic_only: non-empty,True
+H14 | dynamic_only: unique feature names,True
+H14 | dynamic_only: no forbidden features,True
+H14 | dynamic_only: subset of full features,True
+H14 | dynamic_only: expected feature count,True
+H14 | dynamic_reduced: non-empty,True
+H14 | dynamic_reduced: unique feature names,True
+H14 | dynamic_reduced: no forbidden features,True
+H14 | dynamic_reduced: subset of full features,True
+H14 | dynamic_reduced: expected feature count,True
+H14 | calendar_only: non-empty,True
+H14 | calendar_only: unique feature names,True
+H14 | calendar_only: no forbidden features,True
+H14 | calendar_only: subset of full features,True
+H14 | calendar_only: expected feature count,True
+H14 | without_elevation: non-empty,True
+H14 | without_elevation: unique feature names,True
+H14 | without_elevation: no forbidden features,True
+H14 | without_elevation: subset of full features,True
+H14 | without_elevation: expected feature count,True
+H14 | elevation_only: non-empty,True
+H14 | elevation_only: unique feature names,True
+H14 | elevation_only: no forbidden features,True
+H14 | elevation_only: subset of full features,True
+H14 | elevation_only: expected feature count,True
+H14 | calendar_elevation: non-empty,True
+H14 | calendar_elevation: unique feature names,True
+H14 | calendar_elevation: no forbidden features,True
+H14 | calendar_elevation: subset of full features,True
+H14 | calendar_elevation: expected feature count,True
+H14 | correlation_reduced_95: non-empty,True
+H14 | correlation_reduced_95: unique feature names,True
+H14 | correlation_reduced_95: no forbidden features,True
+H14 | correlation_reduced_95: subset of full features,True
+H14 | correlation_reduced_99: non-empty,True
+H14 | correlation_reduced_99: unique feature names,True
+H14 | correlation_reduced_99: no forbidden features,True
+H14 | correlation_reduced_99: subset of full features,True
+H14: virtual feature set order,True
+H30 | full: non-empty,True
+H30 | full: unique feature names,True
+H30 | full: no forbidden features,True
+H30 | full: subset of full features,True
+H30 | full: expected feature count,True
+H30 | mathematical_reduced: non-empty,True
+H30 | mathematical_reduced: unique feature names,True
+H30 | mathematical_reduced: no forbidden features,True
+H30 | mathematical_reduced: subset of full features,True
+H30 | mathematical_reduced: expected feature count,True
+H30 | basic_reduced: non-empty,True
+H30 | basic_reduced: unique feature names,True
+H30 | basic_reduced: no forbidden features,True
+H30 | basic_reduced: subset of full features,True
+H30 | basic_reduced: expected feature count,True
+H30 | dynamic_only: non-empty,True
+H30 | dynamic_only: unique feature names,True
+H30 | dynamic_only: no forbidden features,True
+H30 | dynamic_only: subset of full features,True
+H30 | dynamic_only: expected feature count,True
+H30 | dynamic_reduced: non-empty,True
+H30 | dynamic_reduced: unique feature names,True
+H30 | dynamic_reduced: no forbidden features,True
+H30 | dynamic_reduced: subset of full features,True
+H30 | dynamic_reduced: expected feature count,True
+H30 | calendar_only: non-empty,True
+H30 | calendar_only: unique feature names,True
+H30 | calendar_only: no forbidden features,True
+H30 | calendar_only: subset of full features,True
+H30 | calendar_only: expected feature count,True
+H30 | without_elevation: non-empty,True
+H30 | without_elevation: unique feature names,True
+H30 | without_elevation: no forbidden features,True
+H30 | without_elevation: subset of full features,True
+H30 | without_elevation: expected feature count,True
+H30 | elevation_only: non-empty,True
+H30 | elevation_only: unique feature names,True
+H30 | elevation_only: no forbidden features,True
+H30 | elevation_only: subset of full features,True
+H30 | elevation_only: expected feature count,True
+H30 | calendar_elevation: non-empty,True
+H30 | calendar_elevation: unique feature names,True
+H30 | calendar_elevation: no forbidden features,True
+H30 | calendar_elevation: subset of full features,True
+H30 | calendar_elevation: expected feature count,True
+H30 | correlation_reduced_95: non-empty,True
+H30 | correlation_reduced_95: unique feature names,True
+H30 | correlation_reduced_95: no forbidden features,True
+H30 | correlation_reduced_95: subset of full features,True
+H30 | correlation_reduced_99: non-empty,True
+H30 | correlation_reduced_99: unique feature names,True
+H30 | correlation_reduced_99: no forbidden features,True
+H30 | correlation_reduced_99: subset of full features,True
+H30: virtual feature set order,True
+H01 | train: row count,True
+H01 | train: positive count,True
+H01 | train: feature order,True
+H01 | train: metadata columns,True
+H01 | train: index alignment,True
+H01 | train: unique cell count,True
+H01 | train: forecast origin,True
+H01 | train: unique cell-date pairs,True
+H01 | train: no missing features,True
+H01 | train: finite feature values,True
+H01 | validation: row count,True
+H01 | validation: positive count,True
+H01 | validation: feature order,True
+H01 | validation: metadata columns,True
+H01 | validation: index alignment,True
+H01 | validation: unique cell count,True
+H01 | validation: forecast origin,True
+H01 | validation: unique cell-date pairs,True
+H01 | validation: no missing features,True
+H01 | validation: finite feature values,True
+H01 | test: row count,True
+H01 | test: positive count,True
+H01 | test: feature order,True
+H01 | test: metadata columns,True
+H01 | test: index alignment,True
+H01 | test: unique cell count,True
+H01 | test: forecast origin,True
+H01 | test: unique cell-date pairs,True
+H01 | test: no missing features,True
+H01 | test: finite feature values,True
+H03 | train: row count,True
+H03 | train: positive count,True
+H03 | train: feature order,True
+H03 | train: metadata columns,True
+H03 | train: index alignment,True
+H03 | train: unique cell count,True
+H03 | train: forecast origin,True
+H03 | train: unique cell-date pairs,True
+H03 | train: no missing features,True
+H03 | train: finite feature values,True
+H03 | validation: row count,True
+H03 | validation: positive count,True
+H03 | validation: feature order,True
+H03 | validation: metadata columns,True
+H03 | validation: index alignment,True
+H03 | validation: unique cell count,True
+H03 | validation: forecast origin,True
+H03 | validation: unique cell-date pairs,True
+H03 | validation: no missing features,True
+H03 | validation: finite feature values,True
+H03 | test: row count,True
+H03 | test: positive count,True
+H03 | test: feature order,True
+H03 | test: metadata columns,True
+H03 | test: index alignment,True
+H03 | test: unique cell count,True
+H03 | test: forecast origin,True
+H03 | test: unique cell-date pairs,True
+H03 | test: no missing features,True
+H03 | test: finite feature values,True
+H07 | train: row count,True
+H07 | train: positive count,True
+H07 | train: feature order,True
+H07 | train: metadata columns,True
+H07 | train: index alignment,True
+H07 | train: unique cell count,True
+H07 | train: forecast origin,True
+H07 | train: unique cell-date pairs,True
+H07 | train: no missing features,True
+H07 | train: finite feature values,True
+H07 | validation: row count,True
+H07 | validation: positive count,True
+H07 | validation: feature order,True
+H07 | validation: metadata columns,True
+H07 | validation: index alignment,True
+H07 | validation: unique cell count,True
+H07 | validation: forecast origin,True
+H07 | validation: unique cell-date pairs,True
+H07 | validation: no missing features,True
+H07 | validation: finite feature values,True
+H07 | test: row count,True
+H07 | test: positive count,True
+H07 | test: feature order,True
+H07 | test: metadata columns,True
+H07 | test: index alignment,True
+H07 | test: unique cell count,True
+H07 | test: forecast origin,True
+H07 | test: unique cell-date pairs,True
+H07 | test: no missing features,True
+H07 | test: finite feature values,True
+H14 | train: row count,True
+H14 | train: positive count,True
+H14 | train: feature order,True
+H14 | train: metadata columns,True
+H14 | train: index alignment,True
+H14 | train: unique cell count,True
+H14 | train: forecast origin,True
+H14 | train: unique cell-date pairs,True
+H14 | train: no missing features,True
+H14 | train: finite feature values,True
+H14 | validation: row count,True
+H14 | validation: positive count,True
+H14 | validation: feature order,True
+H14 | validation: metadata columns,True
+H14 | validation: index alignment,True
+H14 | validation: unique cell count,True
+H14 | validation: forecast origin,True
+H14 | validation: unique cell-date pairs,True
+H14 | validation: no missing features,True
+H14 | validation: finite feature values,True
+H14 | test: row count,True
+H14 | test: positive count,True
+H14 | test: feature order,True
+H14 | test: metadata columns,True
+H14 | test: index alignment,True
+H14 | test: unique cell count,True
+H14 | test: forecast origin,True
+H14 | test: unique cell-date pairs,True
+H14 | test: no missing features,True
+H14 | test: finite feature values,True
+H30 | train: row count,True
+H30 | train: positive count,True
+H30 | train: feature order,True
+H30 | train: metadata columns,True
+H30 | train: index alignment,True
+H30 | train: unique cell count,True
+H30 | train: forecast origin,True
+H30 | train: unique cell-date pairs,True
+H30 | train: no missing features,True
+H30 | train: finite feature values,True
+H30 | validation: row count,True
+H30 | validation: positive count,True
+H30 | validation: feature order,True
+H30 | validation: metadata columns,True
+H30 | validation: index alignment,True
+H30 | validation: unique cell count,True
+H30 | validation: forecast origin,True
+H30 | validation: unique cell-date pairs,True
+H30 | validation: no missing features,True
+H30 | validation: finite feature values,True
+H30 | test: row count,True
+H30 | test: positive count,True
+H30 | test: feature order,True
+H30 | test: metadata columns,True
+H30 | test: index alignment,True
+H30 | test: unique cell count,True
+H30 | test: forecast origin,True
+H30 | test: unique cell-date pairs,True
+H30 | test: no missing features,True
+H30 | test: finite feature values,True
+H07 | full: selected columns,True
+H07 | full: feature count,True
+H07 | full: metadata preserved,True
+H07 | full: target preserved,True
+H07 | full: feature names preserved,True
+H07 | mathematical_reduced: selected columns,True
+H07 | mathematical_reduced: feature count,True
+H07 | mathematical_reduced: metadata preserved,True
+H07 | mathematical_reduced: target preserved,True
+H07 | mathematical_reduced: feature names preserved,True
+H07 | basic_reduced: selected columns,True
+H07 | basic_reduced: feature count,True
+H07 | basic_reduced: metadata preserved,True
+H07 | basic_reduced: target preserved,True
+H07 | basic_reduced: feature names preserved,True
+H07 | dynamic_only: selected columns,True
+H07 | dynamic_only: feature count,True
+H07 | dynamic_only: metadata preserved,True
+H07 | dynamic_only: target preserved,True
+H07 | dynamic_only: feature names preserved,True
+H07 | dynamic_reduced: selected columns,True
+H07 | dynamic_reduced: feature count,True
+H07 | dynamic_reduced: metadata preserved,True
+H07 | dynamic_reduced: target preserved,True
+H07 | dynamic_reduced: feature names preserved,True
+H07 | calendar_only: selected columns,True
+H07 | calendar_only: feature count,True
+H07 | calendar_only: metadata preserved,True
+H07 | calendar_only: target preserved,True
+H07 | calendar_only: feature names preserved,True
+H07 | without_elevation: selected columns,True
+H07 | without_elevation: feature count,True
+H07 | without_elevation: metadata preserved,True
+H07 | without_elevation: target preserved,True
+H07 | without_elevation: feature names preserved,True
+H07 | elevation_only: selected columns,True
+H07 | elevation_only: feature count,True
+H07 | elevation_only: metadata preserved,True
+H07 | elevation_only: target preserved,True
+H07 | elevation_only: feature names preserved,True
+H07 | calendar_elevation: selected columns,True
+H07 | calendar_elevation: feature count,True
+H07 | calendar_elevation: metadata preserved,True
+H07 | calendar_elevation: target preserved,True
+H07 | calendar_elevation: feature names preserved,True
+H07 | correlation_reduced_95: selected columns,True
+H07 | correlation_reduced_95: feature count,True
+H07 | correlation_reduced_95: metadata preserved,True
+H07 | correlation_reduced_95: target preserved,True
+H07 | correlation_reduced_95: feature names preserved,True
+H07 | correlation_reduced_99: selected columns,True
+H07 | correlation_reduced_99: feature count,True
+H07 | correlation_reduced_99: metadata preserved,True
+H07 | correlation_reduced_99: target preserved,True
+H07 | correlation_reduced_99: feature names preserved,True
+H01: CV rejects basic_reduced,True
+H01: CV rejects dynamic_reduced,True
+H01: CV rejects correlation_reduced_95,True
+H01: CV rejects correlation_reduced_99,True
+H01: CV rejects validation,True
+H01: CV rejects test,True
+H03: CV rejects basic_reduced,True
+H03: CV rejects dynamic_reduced,True
+H03: CV rejects correlation_reduced_95,True
+H03: CV rejects correlation_reduced_99,True
+H03: CV rejects validation,True
+H03: CV rejects test,True
+H07: CV rejects basic_reduced,True
+H07: CV rejects dynamic_reduced,True
+H07: CV rejects correlation_reduced_95,True
+H07: CV rejects correlation_reduced_99,True
+H07: CV rejects validation,True
+H07: CV rejects test,True
+H14: CV rejects basic_reduced,True
+H14: CV rejects dynamic_reduced,True
+H14: CV rejects correlation_reduced_95,True
+H14: CV rejects correlation_reduced_99,True
+H14: CV rejects validation,True
+H14: CV rejects test,True
+H30: CV rejects basic_reduced,True
+H30: CV rejects dynamic_reduced,True
+H30: CV rejects correlation_reduced_95,True
+H30: CV rejects correlation_reduced_99,True
+H30: CV rejects validation,True
+H30: CV rejects test,True
+CV accepts full training dataset,True
+Invalid horizon rejected,True
+Invalid split rejected,True
+Unknown feature set rejected,True
+Empty feature list rejected,True
+Duplicate feature names rejected,True
+Forbidden feature rejected: fire_count,True
+Forbidden feature rejected: frp_max,True
+Forbidden feature rejected: forecast_origin,True
+Forbidden feature rejected: fire_detected,True
+Forbidden feature rejected: cell_id,True
+Forbidden feature rejected: date,True
+Forbidden feature rejected: latitude,True
+Forbidden feature rejected: longitude,True
+Forbidden feature rejected: province,True
+Forbidden feature rejected: block_id,True
+Incorrect fixed feature count rejected,True
+Missing feature value rejected,True
+Positive infinity rejected,True
+Negative infinity rejected,True
+Non-numeric feature rejected,True
+Incorrect feature order rejected,True
+Missing target rejected,True
+Invalid target class rejected,True
+Single target class rejected,True
+Incorrect positive count rejected,True
+Duplicate cell-date pair rejected,True
+Missing metadata rejected,True
+Missing daily grid cell rejected,True
+Incorrect forecast origin rejected,True

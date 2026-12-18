@@ -1,0 +1,262 @@
+check,passed
+100 generated experiment IDs are unique,True
+Experiment ID contains model name,True
+Experiment ID contains horizon,True
+Experiment ID contains feature set,True
+Experiment ID contains sampling method,True
+Non-CV experiment ID contains final marker,True
+CV experiment ID contains fold marker,True
+H01: correct ID horizon,True
+H03: correct ID horizon,True
+H07: correct ID horizon,True
+H14: correct ID horizon,True
+H30: correct ID horizon,True
+Invalid ID horizon rejected,True
+Missing ID configuration rejected,True
+Empty model name rejected,True
+JSON serialization: integer,True
+JSON serialization: float,True
+JSON serialization: boolean,True
+JSON serialization: array,True
+JSON serialization: timestamp,True
+JSON serialization: path,True
+JSON serialization: nan,True
+JSON serialization: positive_infinity,True
+JSON serialization: negative_infinity,True
+JSON serialization: missing,True
+JSON serialization: missing_date,True
+JSON serialization: nested,True
+Unsupported JSON object rejected,True
+H01: calendar_only JSON saved,True
+H01: calendar_only feature order,True
+H01: calendar_only feature count,True
+H01: elevation_only JSON saved,True
+H01: elevation_only feature order,True
+H01: elevation_only feature count,True
+H01: calendar_elevation JSON saved,True
+H01: calendar_elevation feature order,True
+H01: calendar_elevation feature count,True
+H03: calendar_only JSON saved,True
+H03: calendar_only feature order,True
+H03: calendar_only feature count,True
+H03: elevation_only JSON saved,True
+H03: elevation_only feature order,True
+H03: elevation_only feature count,True
+H03: calendar_elevation JSON saved,True
+H03: calendar_elevation feature order,True
+H03: calendar_elevation feature count,True
+H07: calendar_only JSON saved,True
+H07: calendar_only feature order,True
+H07: calendar_only feature count,True
+H07: elevation_only JSON saved,True
+H07: elevation_only feature order,True
+H07: elevation_only feature count,True
+H07: calendar_elevation JSON saved,True
+H07: calendar_elevation feature order,True
+H07: calendar_elevation feature count,True
+H14: calendar_only JSON saved,True
+H14: calendar_only feature order,True
+H14: calendar_only feature count,True
+H14: elevation_only JSON saved,True
+H14: elevation_only feature order,True
+H14: elevation_only feature count,True
+H14: calendar_elevation JSON saved,True
+H14: calendar_elevation feature order,True
+H14: calendar_elevation feature count,True
+H30: calendar_only JSON saved,True
+H30: calendar_only feature order,True
+H30: calendar_only feature count,True
+H30: elevation_only JSON saved,True
+H30: elevation_only feature order,True
+H30: elevation_only feature count,True
+H30: calendar_elevation JSON saved,True
+H30: calendar_elevation feature order,True
+H30: calendar_elevation feature count,True
+Failed experiment can be recorded,True
+Failure message preserved,True
+Skipped experiment can be recorded,True
+Default random state applied,True
+Default threshold applied,True
+Default status applied,True
+Unknown experiment field rejected,True
+Unknown experiment group rejected,True
+Invalid horizon rejected,True
+Unknown feature set rejected,True
+Empty model name rejected,True
+Incorrect feature count rejected,True
+Duplicate features rejected,True
+Forbidden target feature rejected,True
+Forbidden date feature rejected,True
+Forbidden forecast origin feature rejected,True
+Forbidden cell ID feature rejected,True
+Forbidden raw fire count feature rejected,True
+Forbidden FRP feature rejected,True
+Invalid feature name rejected,True
+Negative threshold rejected,True
+Threshold above one rejected,True
+NaN threshold rejected,True
+Infinite threshold rejected,True
+Boolean threshold rejected,True
+Test threshold optimization rejected,True
+Train threshold optimization rejected,True
+Negative fit time rejected,True
+Infinite inference time rejected,True
+Unknown status rejected,True
+Completed experiment without metrics rejected,True
+Completed experiment with empty metrics rejected,True
+Failed experiment without error message rejected,True
+Unknown metric split rejected,True
+Invalid metric structure rejected,True
+CV experiment with test metrics rejected,True
+Unsafe experiment ID rejected,True
+H01: prediction file exists,True
+H01: correct prediction row count,True
+H01: exact prediction schema and order,True
+H01: experiment ID preserved,True
+H01: horizon preserved,True
+H01: cell IDs preserved,True
+H01: target dates preserved,True
+H01: forecast origin preserved,True
+H01: targets preserved,True
+H01: probabilities preserved,True
+H01: correct predicted classes,True
+H01: threshold preserved,True
+H01: raw probability marker,True
+H01: non-CV fold IDs are null,True
+H03: prediction file exists,True
+H03: correct prediction row count,True
+H03: exact prediction schema and order,True
+H03: experiment ID preserved,True
+H03: horizon preserved,True
+H03: cell IDs preserved,True
+H03: target dates preserved,True
+H03: forecast origin preserved,True
+H03: targets preserved,True
+H03: probabilities preserved,True
+H03: correct predicted classes,True
+H03: threshold preserved,True
+H03: raw probability marker,True
+H03: non-CV fold IDs are null,True
+H07: prediction file exists,True
+H07: correct prediction row count,True
+H07: exact prediction schema and order,True
+H07: experiment ID preserved,True
+H07: horizon preserved,True
+H07: cell IDs preserved,True
+H07: target dates preserved,True
+H07: forecast origin preserved,True
+H07: targets preserved,True
+H07: probabilities preserved,True
+H07: correct predicted classes,True
+H07: threshold preserved,True
+H07: raw probability marker,True
+H07: non-CV fold IDs are null,True
+H14: prediction file exists,True
+H14: correct prediction row count,True
+H14: exact prediction schema and order,True
+H14: experiment ID preserved,True
+H14: horizon preserved,True
+H14: cell IDs preserved,True
+H14: target dates preserved,True
+H14: forecast origin preserved,True
+H14: targets preserved,True
+H14: probabilities preserved,True
+H14: correct predicted classes,True
+H14: threshold preserved,True
+H14: raw probability marker,True
+H14: non-CV fold IDs are null,True
+H30: prediction file exists,True
+H30: correct prediction row count,True
+H30: exact prediction schema and order,True
+H30: experiment ID preserved,True
+H30: horizon preserved,True
+H30: cell IDs preserved,True
+H30: target dates preserved,True
+H30: forecast origin preserved,True
+H30: targets preserved,True
+H30: probabilities preserved,True
+H30: correct predicted classes,True
+H30: threshold preserved,True
+H30: raw probability marker,True
+H30: non-CV fold IDs are null,True
+Probability equal to threshold is positive,True
+Threshold boundary 0.0,True
+Threshold boundary 1.0,True
+Raw and calibrated paths are different,True
+Raw and calibrated files coexist,True
+Calibrated probability marker preserved,True
+CV fold ID preserved,True
+CV split preserved,True
+Invalid experiment ID rejected,True
+Unknown prediction split rejected,True
+Unknown probability type rejected,True
+Invalid prediction horizon rejected,True
+CV without fold ID rejected,True
+Invalid CV fold ID rejected,True
+CV test predictions rejected,True
+Incorrect target length rejected,True
+Incorrect probability length rejected,True
+Two-dimensional targets rejected,True
+Two-dimensional probabilities rejected,True
+Invalid target class rejected,True
+Missing target rejected,True
+Negative probability rejected,True
+Probability above one rejected,True
+NaN probability rejected,True
+Infinite probability rejected,True
+Target index mismatch rejected,True
+Probability index mismatch rejected,True
+Invalid prediction threshold rejected,True
+Missing date column rejected,True
+Missing forecast origin column rejected,True
+Empty metadata rejected,True
+Duplicate cell-date pair rejected,True
+Missing cell ID rejected,True
+Incorrect forecast origin rejected,True
+Non-daily target dates rejected,True
+Duplicate experiment ID rejected,True
+Original experiment JSON unchanged,True
+Duplicate prediction file rejected,True
+Original prediction file unchanged,True
+Invalid experiment fold ID rejected,True
+Boolean experiment fold ID rejected,True
+Float experiment fold ID rejected,True
+Global record with CV metrics rejected,True
+Global record with CV threshold rejected,True
+Invalid sampling method rejected,True
+Invalid requested ratio rejected,True
+Invalid actual ratio rejected,True
+Invalid scaler rejected,True
+Train range outside training period rejected,True
+CV record with global validation metrics rejected,True
+CV record with global threshold selection rejected,True
+Unregistered experiment rejected,True
+Wrong experiment group rejected,True
+Threshold mismatch rejected,True
+Horizon mismatch rejected,True
+Global split with fold ID rejected,True
+Validation dates in test year rejected,True
+CV dates outside fold rejected,True
+Prediction fold differs from JSON,True
+Boolean prediction fold ID rejected,True
+Failed experiment predictions rejected,True
+Prediction outside recorded date range rejected,True
+Concurrent writer 1 completed,True
+Concurrent writer 2 completed,True
+Concurrent writer 3 completed,True
+Concurrent writer 4 completed,True
+Concurrent writes retain all 16 experiments,True
+Concurrent summary matches JSON IDs,True
+Concurrent summary has no duplicate experiment IDs,True
+One CSV row per experiment JSON,True
+Summary experiment IDs are unique,True
+Validation AP metric flattened,True
+Validation F2 metric flattened,True
+Validation ROC-AUC metric flattened,True
+Failed experiments included in summary,True
+Skipped experiments included in summary,True
+Summary CSV removed for recovery test,True
+Summary CSV reconstructed successfully,True
+Reconstructed summary matches original,True
+No temporary output files remain,True
+Temporary test directory cleaned,True

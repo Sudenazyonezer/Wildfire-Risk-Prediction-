@@ -1,0 +1,567 @@
+check,passed
+H01: correct fold count,True
+H01 | Fold 1: expected train rows,True
+H01 | Fold 1: expected validation rows,True
+H01 | Fold 1: train start,True
+H01 | Fold 1: train end,True
+H01 | Fold 1: validation start,True
+H01 | Fold 1: validation end,True
+H01 | Fold 1: no row overlap,True
+H01 | Fold 1: no date overlap,True
+H01 | Fold 1: strict forecast origin,True
+H01 | Fold 1: correct forecast origin,True
+H01 | Fold 1: 30-day gap,True
+H01 | Fold 1: correct origin margin,True
+H01 | Fold 1: complete training grids,True
+H01 | Fold 1: complete validation grids,True
+H01 | Fold 1: both training classes,True
+H01 | Fold 1: both validation classes,True
+H01 | Fold 1: excludes 2024 and 2025,True
+H01 | Fold 1: unique training indices,True
+H01 | Fold 1: unique validation indices,True
+H01 | Fold 2: expected train rows,True
+H01 | Fold 2: expected validation rows,True
+H01 | Fold 2: train start,True
+H01 | Fold 2: train end,True
+H01 | Fold 2: validation start,True
+H01 | Fold 2: validation end,True
+H01 | Fold 2: no row overlap,True
+H01 | Fold 2: no date overlap,True
+H01 | Fold 2: strict forecast origin,True
+H01 | Fold 2: correct forecast origin,True
+H01 | Fold 2: 30-day gap,True
+H01 | Fold 2: correct origin margin,True
+H01 | Fold 2: complete training grids,True
+H01 | Fold 2: complete validation grids,True
+H01 | Fold 2: both training classes,True
+H01 | Fold 2: both validation classes,True
+H01 | Fold 2: excludes 2024 and 2025,True
+H01 | Fold 2: unique training indices,True
+H01 | Fold 2: unique validation indices,True
+H01 | Fold 2: expanding training size,True
+H01 | Fold 2: previous train preserved,True
+H01 | Fold 2: previous validation included,True
+H01 | Fold 3: expected train rows,True
+H01 | Fold 3: expected validation rows,True
+H01 | Fold 3: train start,True
+H01 | Fold 3: train end,True
+H01 | Fold 3: validation start,True
+H01 | Fold 3: validation end,True
+H01 | Fold 3: no row overlap,True
+H01 | Fold 3: no date overlap,True
+H01 | Fold 3: strict forecast origin,True
+H01 | Fold 3: correct forecast origin,True
+H01 | Fold 3: 30-day gap,True
+H01 | Fold 3: correct origin margin,True
+H01 | Fold 3: complete training grids,True
+H01 | Fold 3: complete validation grids,True
+H01 | Fold 3: both training classes,True
+H01 | Fold 3: both validation classes,True
+H01 | Fold 3: excludes 2024 and 2025,True
+H01 | Fold 3: unique training indices,True
+H01 | Fold 3: unique validation indices,True
+H01 | Fold 3: expanding training size,True
+H01 | Fold 3: previous train preserved,True
+H01 | Fold 3: previous validation included,True
+H01 | Fold 4: expected train rows,True
+H01 | Fold 4: expected validation rows,True
+H01 | Fold 4: train start,True
+H01 | Fold 4: train end,True
+H01 | Fold 4: validation start,True
+H01 | Fold 4: validation end,True
+H01 | Fold 4: no row overlap,True
+H01 | Fold 4: no date overlap,True
+H01 | Fold 4: strict forecast origin,True
+H01 | Fold 4: correct forecast origin,True
+H01 | Fold 4: 30-day gap,True
+H01 | Fold 4: correct origin margin,True
+H01 | Fold 4: complete training grids,True
+H01 | Fold 4: complete validation grids,True
+H01 | Fold 4: both training classes,True
+H01 | Fold 4: both validation classes,True
+H01 | Fold 4: excludes 2024 and 2025,True
+H01 | Fold 4: unique training indices,True
+H01 | Fold 4: unique validation indices,True
+H01 | Fold 4: expanding training size,True
+H01 | Fold 4: previous train preserved,True
+H01 | Fold 4: previous validation included,True
+H01: disjoint validation folds,True
+H01: sklearn split count,True
+H01 | Fold 1: sklearn train indices,True
+H01 | Fold 1: sklearn validation indices,True
+H01 | Fold 2: sklearn train indices,True
+H01 | Fold 2: sklearn validation indices,True
+H01 | Fold 3: sklearn train indices,True
+H01 | Fold 3: sklearn validation indices,True
+H01 | Fold 4: sklearn train indices,True
+H01 | Fold 4: sklearn validation indices,True
+H03: correct fold count,True
+H03 | Fold 1: expected train rows,True
+H03 | Fold 1: expected validation rows,True
+H03 | Fold 1: train start,True
+H03 | Fold 1: train end,True
+H03 | Fold 1: validation start,True
+H03 | Fold 1: validation end,True
+H03 | Fold 1: no row overlap,True
+H03 | Fold 1: no date overlap,True
+H03 | Fold 1: strict forecast origin,True
+H03 | Fold 1: correct forecast origin,True
+H03 | Fold 1: 30-day gap,True
+H03 | Fold 1: correct origin margin,True
+H03 | Fold 1: complete training grids,True
+H03 | Fold 1: complete validation grids,True
+H03 | Fold 1: both training classes,True
+H03 | Fold 1: both validation classes,True
+H03 | Fold 1: excludes 2024 and 2025,True
+H03 | Fold 1: unique training indices,True
+H03 | Fold 1: unique validation indices,True
+H03 | Fold 2: expected train rows,True
+H03 | Fold 2: expected validation rows,True
+H03 | Fold 2: train start,True
+H03 | Fold 2: train end,True
+H03 | Fold 2: validation start,True
+H03 | Fold 2: validation end,True
+H03 | Fold 2: no row overlap,True
+H03 | Fold 2: no date overlap,True
+H03 | Fold 2: strict forecast origin,True
+H03 | Fold 2: correct forecast origin,True
+H03 | Fold 2: 30-day gap,True
+H03 | Fold 2: correct origin margin,True
+H03 | Fold 2: complete training grids,True
+H03 | Fold 2: complete validation grids,True
+H03 | Fold 2: both training classes,True
+H03 | Fold 2: both validation classes,True
+H03 | Fold 2: excludes 2024 and 2025,True
+H03 | Fold 2: unique training indices,True
+H03 | Fold 2: unique validation indices,True
+H03 | Fold 2: expanding training size,True
+H03 | Fold 2: previous train preserved,True
+H03 | Fold 2: previous validation included,True
+H03 | Fold 3: expected train rows,True
+H03 | Fold 3: expected validation rows,True
+H03 | Fold 3: train start,True
+H03 | Fold 3: train end,True
+H03 | Fold 3: validation start,True
+H03 | Fold 3: validation end,True
+H03 | Fold 3: no row overlap,True
+H03 | Fold 3: no date overlap,True
+H03 | Fold 3: strict forecast origin,True
+H03 | Fold 3: correct forecast origin,True
+H03 | Fold 3: 30-day gap,True
+H03 | Fold 3: correct origin margin,True
+H03 | Fold 3: complete training grids,True
+H03 | Fold 3: complete validation grids,True
+H03 | Fold 3: both training classes,True
+H03 | Fold 3: both validation classes,True
+H03 | Fold 3: excludes 2024 and 2025,True
+H03 | Fold 3: unique training indices,True
+H03 | Fold 3: unique validation indices,True
+H03 | Fold 3: expanding training size,True
+H03 | Fold 3: previous train preserved,True
+H03 | Fold 3: previous validation included,True
+H03 | Fold 4: expected train rows,True
+H03 | Fold 4: expected validation rows,True
+H03 | Fold 4: train start,True
+H03 | Fold 4: train end,True
+H03 | Fold 4: validation start,True
+H03 | Fold 4: validation end,True
+H03 | Fold 4: no row overlap,True
+H03 | Fold 4: no date overlap,True
+H03 | Fold 4: strict forecast origin,True
+H03 | Fold 4: correct forecast origin,True
+H03 | Fold 4: 30-day gap,True
+H03 | Fold 4: correct origin margin,True
+H03 | Fold 4: complete training grids,True
+H03 | Fold 4: complete validation grids,True
+H03 | Fold 4: both training classes,True
+H03 | Fold 4: both validation classes,True
+H03 | Fold 4: excludes 2024 and 2025,True
+H03 | Fold 4: unique training indices,True
+H03 | Fold 4: unique validation indices,True
+H03 | Fold 4: expanding training size,True
+H03 | Fold 4: previous train preserved,True
+H03 | Fold 4: previous validation included,True
+H03: disjoint validation folds,True
+H03: sklearn split count,True
+H03 | Fold 1: sklearn train indices,True
+H03 | Fold 1: sklearn validation indices,True
+H03 | Fold 2: sklearn train indices,True
+H03 | Fold 2: sklearn validation indices,True
+H03 | Fold 3: sklearn train indices,True
+H03 | Fold 3: sklearn validation indices,True
+H03 | Fold 4: sklearn train indices,True
+H03 | Fold 4: sklearn validation indices,True
+H07: correct fold count,True
+H07 | Fold 1: expected train rows,True
+H07 | Fold 1: expected validation rows,True
+H07 | Fold 1: train start,True
+H07 | Fold 1: train end,True
+H07 | Fold 1: validation start,True
+H07 | Fold 1: validation end,True
+H07 | Fold 1: no row overlap,True
+H07 | Fold 1: no date overlap,True
+H07 | Fold 1: strict forecast origin,True
+H07 | Fold 1: correct forecast origin,True
+H07 | Fold 1: 30-day gap,True
+H07 | Fold 1: correct origin margin,True
+H07 | Fold 1: complete training grids,True
+H07 | Fold 1: complete validation grids,True
+H07 | Fold 1: both training classes,True
+H07 | Fold 1: both validation classes,True
+H07 | Fold 1: excludes 2024 and 2025,True
+H07 | Fold 1: unique training indices,True
+H07 | Fold 1: unique validation indices,True
+H07 | Fold 2: expected train rows,True
+H07 | Fold 2: expected validation rows,True
+H07 | Fold 2: train start,True
+H07 | Fold 2: train end,True
+H07 | Fold 2: validation start,True
+H07 | Fold 2: validation end,True
+H07 | Fold 2: no row overlap,True
+H07 | Fold 2: no date overlap,True
+H07 | Fold 2: strict forecast origin,True
+H07 | Fold 2: correct forecast origin,True
+H07 | Fold 2: 30-day gap,True
+H07 | Fold 2: correct origin margin,True
+H07 | Fold 2: complete training grids,True
+H07 | Fold 2: complete validation grids,True
+H07 | Fold 2: both training classes,True
+H07 | Fold 2: both validation classes,True
+H07 | Fold 2: excludes 2024 and 2025,True
+H07 | Fold 2: unique training indices,True
+H07 | Fold 2: unique validation indices,True
+H07 | Fold 2: expanding training size,True
+H07 | Fold 2: previous train preserved,True
+H07 | Fold 2: previous validation included,True
+H07 | Fold 3: expected train rows,True
+H07 | Fold 3: expected validation rows,True
+H07 | Fold 3: train start,True
+H07 | Fold 3: train end,True
+H07 | Fold 3: validation start,True
+H07 | Fold 3: validation end,True
+H07 | Fold 3: no row overlap,True
+H07 | Fold 3: no date overlap,True
+H07 | Fold 3: strict forecast origin,True
+H07 | Fold 3: correct forecast origin,True
+H07 | Fold 3: 30-day gap,True
+H07 | Fold 3: correct origin margin,True
+H07 | Fold 3: complete training grids,True
+H07 | Fold 3: complete validation grids,True
+H07 | Fold 3: both training classes,True
+H07 | Fold 3: both validation classes,True
+H07 | Fold 3: excludes 2024 and 2025,True
+H07 | Fold 3: unique training indices,True
+H07 | Fold 3: unique validation indices,True
+H07 | Fold 3: expanding training size,True
+H07 | Fold 3: previous train preserved,True
+H07 | Fold 3: previous validation included,True
+H07 | Fold 4: expected train rows,True
+H07 | Fold 4: expected validation rows,True
+H07 | Fold 4: train start,True
+H07 | Fold 4: train end,True
+H07 | Fold 4: validation start,True
+H07 | Fold 4: validation end,True
+H07 | Fold 4: no row overlap,True
+H07 | Fold 4: no date overlap,True
+H07 | Fold 4: strict forecast origin,True
+H07 | Fold 4: correct forecast origin,True
+H07 | Fold 4: 30-day gap,True
+H07 | Fold 4: correct origin margin,True
+H07 | Fold 4: complete training grids,True
+H07 | Fold 4: complete validation grids,True
+H07 | Fold 4: both training classes,True
+H07 | Fold 4: both validation classes,True
+H07 | Fold 4: excludes 2024 and 2025,True
+H07 | Fold 4: unique training indices,True
+H07 | Fold 4: unique validation indices,True
+H07 | Fold 4: expanding training size,True
+H07 | Fold 4: previous train preserved,True
+H07 | Fold 4: previous validation included,True
+H07: disjoint validation folds,True
+H07: sklearn split count,True
+H07 | Fold 1: sklearn train indices,True
+H07 | Fold 1: sklearn validation indices,True
+H07 | Fold 2: sklearn train indices,True
+H07 | Fold 2: sklearn validation indices,True
+H07 | Fold 3: sklearn train indices,True
+H07 | Fold 3: sklearn validation indices,True
+H07 | Fold 4: sklearn train indices,True
+H07 | Fold 4: sklearn validation indices,True
+H14: correct fold count,True
+H14 | Fold 1: expected train rows,True
+H14 | Fold 1: expected validation rows,True
+H14 | Fold 1: train start,True
+H14 | Fold 1: train end,True
+H14 | Fold 1: validation start,True
+H14 | Fold 1: validation end,True
+H14 | Fold 1: no row overlap,True
+H14 | Fold 1: no date overlap,True
+H14 | Fold 1: strict forecast origin,True
+H14 | Fold 1: correct forecast origin,True
+H14 | Fold 1: 30-day gap,True
+H14 | Fold 1: correct origin margin,True
+H14 | Fold 1: complete training grids,True
+H14 | Fold 1: complete validation grids,True
+H14 | Fold 1: both training classes,True
+H14 | Fold 1: both validation classes,True
+H14 | Fold 1: excludes 2024 and 2025,True
+H14 | Fold 1: unique training indices,True
+H14 | Fold 1: unique validation indices,True
+H14 | Fold 2: expected train rows,True
+H14 | Fold 2: expected validation rows,True
+H14 | Fold 2: train start,True
+H14 | Fold 2: train end,True
+H14 | Fold 2: validation start,True
+H14 | Fold 2: validation end,True
+H14 | Fold 2: no row overlap,True
+H14 | Fold 2: no date overlap,True
+H14 | Fold 2: strict forecast origin,True
+H14 | Fold 2: correct forecast origin,True
+H14 | Fold 2: 30-day gap,True
+H14 | Fold 2: correct origin margin,True
+H14 | Fold 2: complete training grids,True
+H14 | Fold 2: complete validation grids,True
+H14 | Fold 2: both training classes,True
+H14 | Fold 2: both validation classes,True
+H14 | Fold 2: excludes 2024 and 2025,True
+H14 | Fold 2: unique training indices,True
+H14 | Fold 2: unique validation indices,True
+H14 | Fold 2: expanding training size,True
+H14 | Fold 2: previous train preserved,True
+H14 | Fold 2: previous validation included,True
+H14 | Fold 3: expected train rows,True
+H14 | Fold 3: expected validation rows,True
+H14 | Fold 3: train start,True
+H14 | Fold 3: train end,True
+H14 | Fold 3: validation start,True
+H14 | Fold 3: validation end,True
+H14 | Fold 3: no row overlap,True
+H14 | Fold 3: no date overlap,True
+H14 | Fold 3: strict forecast origin,True
+H14 | Fold 3: correct forecast origin,True
+H14 | Fold 3: 30-day gap,True
+H14 | Fold 3: correct origin margin,True
+H14 | Fold 3: complete training grids,True
+H14 | Fold 3: complete validation grids,True
+H14 | Fold 3: both training classes,True
+H14 | Fold 3: both validation classes,True
+H14 | Fold 3: excludes 2024 and 2025,True
+H14 | Fold 3: unique training indices,True
+H14 | Fold 3: unique validation indices,True
+H14 | Fold 3: expanding training size,True
+H14 | Fold 3: previous train preserved,True
+H14 | Fold 3: previous validation included,True
+H14 | Fold 4: expected train rows,True
+H14 | Fold 4: expected validation rows,True
+H14 | Fold 4: train start,True
+H14 | Fold 4: train end,True
+H14 | Fold 4: validation start,True
+H14 | Fold 4: validation end,True
+H14 | Fold 4: no row overlap,True
+H14 | Fold 4: no date overlap,True
+H14 | Fold 4: strict forecast origin,True
+H14 | Fold 4: correct forecast origin,True
+H14 | Fold 4: 30-day gap,True
+H14 | Fold 4: correct origin margin,True
+H14 | Fold 4: complete training grids,True
+H14 | Fold 4: complete validation grids,True
+H14 | Fold 4: both training classes,True
+H14 | Fold 4: both validation classes,True
+H14 | Fold 4: excludes 2024 and 2025,True
+H14 | Fold 4: unique training indices,True
+H14 | Fold 4: unique validation indices,True
+H14 | Fold 4: expanding training size,True
+H14 | Fold 4: previous train preserved,True
+H14 | Fold 4: previous validation included,True
+H14: disjoint validation folds,True
+H14: sklearn split count,True
+H14 | Fold 1: sklearn train indices,True
+H14 | Fold 1: sklearn validation indices,True
+H14 | Fold 2: sklearn train indices,True
+H14 | Fold 2: sklearn validation indices,True
+H14 | Fold 3: sklearn train indices,True
+H14 | Fold 3: sklearn validation indices,True
+H14 | Fold 4: sklearn train indices,True
+H14 | Fold 4: sklearn validation indices,True
+H30: correct fold count,True
+H30 | Fold 1: expected train rows,True
+H30 | Fold 1: expected validation rows,True
+H30 | Fold 1: train start,True
+H30 | Fold 1: train end,True
+H30 | Fold 1: validation start,True
+H30 | Fold 1: validation end,True
+H30 | Fold 1: no row overlap,True
+H30 | Fold 1: no date overlap,True
+H30 | Fold 1: strict forecast origin,True
+H30 | Fold 1: correct forecast origin,True
+H30 | Fold 1: 30-day gap,True
+H30 | Fold 1: correct origin margin,True
+H30 | Fold 1: complete training grids,True
+H30 | Fold 1: complete validation grids,True
+H30 | Fold 1: both training classes,True
+H30 | Fold 1: both validation classes,True
+H30 | Fold 1: excludes 2024 and 2025,True
+H30 | Fold 1: unique training indices,True
+H30 | Fold 1: unique validation indices,True
+H30 | Fold 2: expected train rows,True
+H30 | Fold 2: expected validation rows,True
+H30 | Fold 2: train start,True
+H30 | Fold 2: train end,True
+H30 | Fold 2: validation start,True
+H30 | Fold 2: validation end,True
+H30 | Fold 2: no row overlap,True
+H30 | Fold 2: no date overlap,True
+H30 | Fold 2: strict forecast origin,True
+H30 | Fold 2: correct forecast origin,True
+H30 | Fold 2: 30-day gap,True
+H30 | Fold 2: correct origin margin,True
+H30 | Fold 2: complete training grids,True
+H30 | Fold 2: complete validation grids,True
+H30 | Fold 2: both training classes,True
+H30 | Fold 2: both validation classes,True
+H30 | Fold 2: excludes 2024 and 2025,True
+H30 | Fold 2: unique training indices,True
+H30 | Fold 2: unique validation indices,True
+H30 | Fold 2: expanding training size,True
+H30 | Fold 2: previous train preserved,True
+H30 | Fold 2: previous validation included,True
+H30 | Fold 3: expected train rows,True
+H30 | Fold 3: expected validation rows,True
+H30 | Fold 3: train start,True
+H30 | Fold 3: train end,True
+H30 | Fold 3: validation start,True
+H30 | Fold 3: validation end,True
+H30 | Fold 3: no row overlap,True
+H30 | Fold 3: no date overlap,True
+H30 | Fold 3: strict forecast origin,True
+H30 | Fold 3: correct forecast origin,True
+H30 | Fold 3: 30-day gap,True
+H30 | Fold 3: correct origin margin,True
+H30 | Fold 3: complete training grids,True
+H30 | Fold 3: complete validation grids,True
+H30 | Fold 3: both training classes,True
+H30 | Fold 3: both validation classes,True
+H30 | Fold 3: excludes 2024 and 2025,True
+H30 | Fold 3: unique training indices,True
+H30 | Fold 3: unique validation indices,True
+H30 | Fold 3: expanding training size,True
+H30 | Fold 3: previous train preserved,True
+H30 | Fold 3: previous validation included,True
+H30 | Fold 4: expected train rows,True
+H30 | Fold 4: expected validation rows,True
+H30 | Fold 4: train start,True
+H30 | Fold 4: train end,True
+H30 | Fold 4: validation start,True
+H30 | Fold 4: validation end,True
+H30 | Fold 4: no row overlap,True
+H30 | Fold 4: no date overlap,True
+H30 | Fold 4: strict forecast origin,True
+H30 | Fold 4: correct forecast origin,True
+H30 | Fold 4: 30-day gap,True
+H30 | Fold 4: correct origin margin,True
+H30 | Fold 4: complete training grids,True
+H30 | Fold 4: complete validation grids,True
+H30 | Fold 4: both training classes,True
+H30 | Fold 4: both validation classes,True
+H30 | Fold 4: excludes 2024 and 2025,True
+H30 | Fold 4: unique training indices,True
+H30 | Fold 4: unique validation indices,True
+H30 | Fold 4: expanding training size,True
+H30 | Fold 4: previous train preserved,True
+H30 | Fold 4: previous validation included,True
+H30: disjoint validation folds,True
+H30: sklearn split count,True
+H30 | Fold 1: sklearn train indices,True
+H30 | Fold 1: sklearn validation indices,True
+H30 | Fold 2: sklearn train indices,True
+H30 | Fold 2: sklearn validation indices,True
+H30 | Fold 3: sklearn train indices,True
+H30 | Fold 3: sklearn validation indices,True
+H30 | Fold 4: sklearn train indices,True
+H30 | Fold 4: sklearn validation indices,True
+Fold 1: all horizons present,True
+Fold 1: common train_start,True
+Fold 1: common train_end,True
+Fold 1: common validation_start,True
+Fold 1: common validation_end,True
+Fold 1: common gap_days,True
+Fold 1: common train_rows,True
+Fold 1: common validation_rows,True
+Fold 1: common train_negative,True
+Fold 1: common train_positive,True
+Fold 1: common validation_negative,True
+Fold 1: common validation_positive,True
+Fold 2: all horizons present,True
+Fold 2: common train_start,True
+Fold 2: common train_end,True
+Fold 2: common validation_start,True
+Fold 2: common validation_end,True
+Fold 2: common gap_days,True
+Fold 2: common train_rows,True
+Fold 2: common validation_rows,True
+Fold 2: common train_negative,True
+Fold 2: common train_positive,True
+Fold 2: common validation_negative,True
+Fold 2: common validation_positive,True
+Fold 3: all horizons present,True
+Fold 3: common train_start,True
+Fold 3: common train_end,True
+Fold 3: common validation_start,True
+Fold 3: common validation_end,True
+Fold 3: common gap_days,True
+Fold 3: common train_rows,True
+Fold 3: common validation_rows,True
+Fold 3: common train_negative,True
+Fold 3: common train_positive,True
+Fold 3: common validation_negative,True
+Fold 3: common validation_positive,True
+Fold 4: all horizons present,True
+Fold 4: common train_start,True
+Fold 4: common train_end,True
+Fold 4: common validation_start,True
+Fold 4: common validation_end,True
+Fold 4: common gap_days,True
+Fold 4: common train_rows,True
+Fold 4: common validation_rows,True
+Fold 4: common train_negative,True
+Fold 4: common train_positive,True
+Fold 4: common validation_negative,True
+Fold 4: common validation_positive,True
+Invalid horizon rejected,True
+Empty metadata rejected,True
+Missing date column rejected,True
+Missing forecast origin rejected,True
+Incomplete training dataset rejected,True
+Duplicate cell-date pair rejected,True
+Incorrect forecast origin rejected,True
+Out-of-training-period data rejected,True
+Missing cell ID rejected,True
+Incorrect fold count rejected,True
+Incorrect fold ID rejected,True
+Incorrect fold horizon rejected,True
+Empty training indices rejected,True
+Empty validation indices rejected,True
+Negative index rejected,True
+Out-of-bounds index rejected,True
+Non-integer indices rejected,True
+Duplicate indices rejected,True
+Train-validation overlap rejected,True
+Incomplete training rows rejected,True
+Incomplete validation rows rejected,True
+Incorrect train end rejected,True
+Incorrect validation start rejected,True
+Incorrect stored forecast origin rejected,True
+Target index mismatch rejected,True
+Missing target rejected,True
+Invalid target class rejected,True
+Single global class rejected,True
+Single training-fold class rejected,True
+Single validation-fold class rejected,True
+Fold 1: shuffled train positions,True
+Fold 1: shuffled validation positions,True
+Fold 2: shuffled train positions,True
+Fold 2: shuffled validation positions,True
+Fold 3: shuffled train positions,True
+Fold 3: shuffled validation positions,True
+Fold 4: shuffled train positions,True
+Fold 4: shuffled validation positions,True
