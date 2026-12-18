@@ -1,0 +1,6 @@
+horizon,training_rows,features,dynamic_features,analyzed_feature_values,zero_iqr_features,zero_mad_features,high_outlier_features,scaling_review_candidates,physical_checks,physical_passed,physical_review_required,flagged_check_row_occurrences
+1,574275,180,172,103369500,4,5,5,15,277,277,0,0
+3,574275,180,172,103369500,4,5,5,15,277,277,0,0
+7,574275,180,172,103369500,4,5,5,15,277,277,0,0
+14,574275,180,172,103369500,4,5,5,15,277,277,0,0
+30,574275,180,172,103369500,4,5,5,15,277,277,0,0

@@ -1,0 +1,278 @@
+horizon,check,feature,rule,checked_rows,invalid_rows,invalid_percent,status
+3,Humidity bounds,humidity_mean_lag_3,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_lag_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_lag_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_lag_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_lag_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_lag_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_lag_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_lag_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_lag_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_lag_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_max_roll_std_3,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_max_roll_std_7,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_max_roll_std_14,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_max_roll_std_30,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_mean_roll_std_3,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_mean_roll_std_7,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_mean_roll_std_14,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,temp_mean_roll_std_30,Rolling std >= 0,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_mean_3,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_min_3,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_max_3,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Nonnegative standard deviation,humidity_mean_roll_std_3,Rolling std >= 0,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_mean_7,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_min_7,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_max_7,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Nonnegative standard deviation,humidity_mean_roll_std_7,Rolling std >= 0,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_mean_14,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_min_14,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_max_14,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Nonnegative standard deviation,humidity_mean_roll_std_14,Rolling std >= 0,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_mean_30,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_min_30,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Humidity bounds,humidity_mean_roll_max_30,0 <= humidity <= 100,574275,0,0.0,PASS
+3,Nonnegative standard deviation,humidity_mean_roll_std_30,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_min_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_max_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_sum_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_min_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_max_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_sum_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_min_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_max_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_sum_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_min_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_max_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,precipitation_sum_roll_sum_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_mean_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_min_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_max_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,wind_speed_max_roll_std_3,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_mean_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_min_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_max_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,wind_speed_max_roll_std_7,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_mean_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_min_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_max_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,wind_speed_max_roll_std_14,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_mean_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_min_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_speed_max_roll_max_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,wind_speed_max_roll_std_30,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_mean_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_min_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_max_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_mean_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_min_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_max_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_mean_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_min_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_max_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_mean_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_min_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,wind_gusts_max_roll_max_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_mean_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_sum_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_mean_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_sum_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_mean_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_sum_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_mean_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,evapotranspiration_et0_roll_sum_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_mean_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_mean_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_min_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_min_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_max_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_max_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_surface_roll_std_3,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_mean_7,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_mean_7,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_min_7,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_min_7,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_max_7,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_max_7,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_surface_roll_std_7,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_mean_14,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_mean_14,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_min_14,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_min_14,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_max_14,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_max_14,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_surface_roll_std_14,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_mean_30,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_mean_30,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_min_30,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_min_30,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_surface_roll_max_30,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_surface_roll_max_30,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_surface_roll_std_30,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_mean_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_mean_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_min_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_min_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_max_3,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_max_3,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_root_zone_roll_std_3,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_mean_7,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_mean_7,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_min_7,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_min_7,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_max_7,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_max_7,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_root_zone_roll_std_7,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_mean_14,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_mean_14,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_min_14,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_min_14,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_max_14,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_max_14,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_root_zone_roll_std_14,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_mean_30,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_mean_30,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_min_30,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_min_30,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative environmental value,soil_moisture_root_zone_roll_max_30,Value >= 0,574275,0,0.0,PASS
+3,Soil moisture upper bound,soil_moisture_root_zone_roll_max_30,Volumetric soil moisture <= 1,574275,0,0.0,PASS
+3,Nonnegative standard deviation,soil_moisture_root_zone_roll_std_30,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_mean_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_min_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_max_3,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,vpd_max_roll_std_3,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_mean_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_min_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_max_7,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,vpd_max_roll_std_7,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_mean_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_min_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_max_14,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,vpd_max_roll_std_14,Rolling std >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_mean_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_min_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative environmental value,vpd_max_roll_max_30,Value >= 0,574275,0,0.0,PASS
+3,Nonnegative standard deviation,vpd_max_roll_std_30,Rolling std >= 0,574275,0,0.0,PASS
+3,Month bounds,month,"Integer month in [1, 12]",574275,0,0.0,PASS
+3,Day of year bounds,day_of_year,"Integer day of year in [1, 366]",574275,0,0.0,PASS
+3,Season bounds,season,"Season in {0, 1, 2, 3}",574275,0,0.0,PASS
+3,Cyclic encoding bounds,month_sin,"Cyclic encoding in [-1, 1]",574275,0,0.0,PASS
+3,Cyclic encoding bounds,month_cos,"Cyclic encoding in [-1, 1]",574275,0,0.0,PASS
+3,Cyclic encoding bounds,day_of_year_sin,"Cyclic encoding in [-1, 1]",574275,0,0.0,PASS
+3,Cyclic encoding bounds,day_of_year_cos,"Cyclic encoding in [-1, 1]",574275,0,0.0,PASS
+3,Rolling minimum <= mean,humidity_mean_roll_min_3,humidity_mean_roll_min_3 <= humidity_mean_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,humidity_mean_roll_mean_3,humidity_mean_roll_mean_3 <= humidity_mean_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,humidity_mean_roll_min_3,humidity_mean_roll_min_3 <= humidity_mean_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,humidity_mean_roll_min_7,humidity_mean_roll_min_7 <= humidity_mean_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,humidity_mean_roll_mean_7,humidity_mean_roll_mean_7 <= humidity_mean_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,humidity_mean_roll_min_7,humidity_mean_roll_min_7 <= humidity_mean_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,humidity_mean_roll_min_14,humidity_mean_roll_min_14 <= humidity_mean_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,humidity_mean_roll_mean_14,humidity_mean_roll_mean_14 <= humidity_mean_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,humidity_mean_roll_min_14,humidity_mean_roll_min_14 <= humidity_mean_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,humidity_mean_roll_min_30,humidity_mean_roll_min_30 <= humidity_mean_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,humidity_mean_roll_mean_30,humidity_mean_roll_mean_30 <= humidity_mean_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,humidity_mean_roll_min_30,humidity_mean_roll_min_30 <= humidity_mean_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,precipitation_sum_roll_min_3,precipitation_sum_roll_min_3 <= precipitation_sum_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,precipitation_sum_roll_min_7,precipitation_sum_roll_min_7 <= precipitation_sum_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,precipitation_sum_roll_min_14,precipitation_sum_roll_min_14 <= precipitation_sum_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,precipitation_sum_roll_min_30,precipitation_sum_roll_min_30 <= precipitation_sum_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_root_zone_roll_min_3,soil_moisture_root_zone_roll_min_3 <= soil_moisture_root_zone_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_root_zone_roll_mean_3,soil_moisture_root_zone_roll_mean_3 <= soil_moisture_root_zone_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_root_zone_roll_min_3,soil_moisture_root_zone_roll_min_3 <= soil_moisture_root_zone_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_root_zone_roll_min_7,soil_moisture_root_zone_roll_min_7 <= soil_moisture_root_zone_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_root_zone_roll_mean_7,soil_moisture_root_zone_roll_mean_7 <= soil_moisture_root_zone_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_root_zone_roll_min_7,soil_moisture_root_zone_roll_min_7 <= soil_moisture_root_zone_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_root_zone_roll_min_14,soil_moisture_root_zone_roll_min_14 <= soil_moisture_root_zone_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_root_zone_roll_mean_14,soil_moisture_root_zone_roll_mean_14 <= soil_moisture_root_zone_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_root_zone_roll_min_14,soil_moisture_root_zone_roll_min_14 <= soil_moisture_root_zone_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_root_zone_roll_min_30,soil_moisture_root_zone_roll_min_30 <= soil_moisture_root_zone_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_root_zone_roll_mean_30,soil_moisture_root_zone_roll_mean_30 <= soil_moisture_root_zone_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_root_zone_roll_min_30,soil_moisture_root_zone_roll_min_30 <= soil_moisture_root_zone_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_surface_roll_min_3,soil_moisture_surface_roll_min_3 <= soil_moisture_surface_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_surface_roll_mean_3,soil_moisture_surface_roll_mean_3 <= soil_moisture_surface_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_surface_roll_min_3,soil_moisture_surface_roll_min_3 <= soil_moisture_surface_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_surface_roll_min_7,soil_moisture_surface_roll_min_7 <= soil_moisture_surface_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_surface_roll_mean_7,soil_moisture_surface_roll_mean_7 <= soil_moisture_surface_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_surface_roll_min_7,soil_moisture_surface_roll_min_7 <= soil_moisture_surface_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_surface_roll_min_14,soil_moisture_surface_roll_min_14 <= soil_moisture_surface_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_surface_roll_mean_14,soil_moisture_surface_roll_mean_14 <= soil_moisture_surface_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_surface_roll_min_14,soil_moisture_surface_roll_min_14 <= soil_moisture_surface_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_moisture_surface_roll_min_30,soil_moisture_surface_roll_min_30 <= soil_moisture_surface_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_moisture_surface_roll_mean_30,soil_moisture_surface_roll_mean_30 <= soil_moisture_surface_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_moisture_surface_roll_min_30,soil_moisture_surface_roll_min_30 <= soil_moisture_surface_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_temperature_roll_min_3,soil_temperature_roll_min_3 <= soil_temperature_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_temperature_roll_mean_3,soil_temperature_roll_mean_3 <= soil_temperature_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_temperature_roll_min_3,soil_temperature_roll_min_3 <= soil_temperature_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_temperature_roll_min_7,soil_temperature_roll_min_7 <= soil_temperature_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_temperature_roll_mean_7,soil_temperature_roll_mean_7 <= soil_temperature_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_temperature_roll_min_7,soil_temperature_roll_min_7 <= soil_temperature_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_temperature_roll_min_14,soil_temperature_roll_min_14 <= soil_temperature_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_temperature_roll_mean_14,soil_temperature_roll_mean_14 <= soil_temperature_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_temperature_roll_min_14,soil_temperature_roll_min_14 <= soil_temperature_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,soil_temperature_roll_min_30,soil_temperature_roll_min_30 <= soil_temperature_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,soil_temperature_roll_mean_30,soil_temperature_roll_mean_30 <= soil_temperature_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,soil_temperature_roll_min_30,soil_temperature_roll_min_30 <= soil_temperature_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_max_roll_min_3,temp_max_roll_min_3 <= temp_max_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_max_roll_mean_3,temp_max_roll_mean_3 <= temp_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_max_roll_min_3,temp_max_roll_min_3 <= temp_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_max_roll_min_7,temp_max_roll_min_7 <= temp_max_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_max_roll_mean_7,temp_max_roll_mean_7 <= temp_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_max_roll_min_7,temp_max_roll_min_7 <= temp_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_max_roll_min_14,temp_max_roll_min_14 <= temp_max_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_max_roll_mean_14,temp_max_roll_mean_14 <= temp_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_max_roll_min_14,temp_max_roll_min_14 <= temp_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_max_roll_min_30,temp_max_roll_min_30 <= temp_max_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_max_roll_mean_30,temp_max_roll_mean_30 <= temp_max_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_max_roll_min_30,temp_max_roll_min_30 <= temp_max_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_mean_roll_min_3,temp_mean_roll_min_3 <= temp_mean_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_mean_roll_mean_3,temp_mean_roll_mean_3 <= temp_mean_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_mean_roll_min_3,temp_mean_roll_min_3 <= temp_mean_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_mean_roll_min_7,temp_mean_roll_min_7 <= temp_mean_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_mean_roll_mean_7,temp_mean_roll_mean_7 <= temp_mean_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_mean_roll_min_7,temp_mean_roll_min_7 <= temp_mean_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_mean_roll_min_14,temp_mean_roll_min_14 <= temp_mean_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_mean_roll_mean_14,temp_mean_roll_mean_14 <= temp_mean_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_mean_roll_min_14,temp_mean_roll_min_14 <= temp_mean_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,temp_mean_roll_min_30,temp_mean_roll_min_30 <= temp_mean_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,temp_mean_roll_mean_30,temp_mean_roll_mean_30 <= temp_mean_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,temp_mean_roll_min_30,temp_mean_roll_min_30 <= temp_mean_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,vpd_max_roll_min_3,vpd_max_roll_min_3 <= vpd_max_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,vpd_max_roll_mean_3,vpd_max_roll_mean_3 <= vpd_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,vpd_max_roll_min_3,vpd_max_roll_min_3 <= vpd_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,vpd_max_roll_min_7,vpd_max_roll_min_7 <= vpd_max_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,vpd_max_roll_mean_7,vpd_max_roll_mean_7 <= vpd_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,vpd_max_roll_min_7,vpd_max_roll_min_7 <= vpd_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,vpd_max_roll_min_14,vpd_max_roll_min_14 <= vpd_max_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,vpd_max_roll_mean_14,vpd_max_roll_mean_14 <= vpd_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,vpd_max_roll_min_14,vpd_max_roll_min_14 <= vpd_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,vpd_max_roll_min_30,vpd_max_roll_min_30 <= vpd_max_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,vpd_max_roll_mean_30,vpd_max_roll_mean_30 <= vpd_max_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,vpd_max_roll_min_30,vpd_max_roll_min_30 <= vpd_max_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_gusts_max_roll_min_3,wind_gusts_max_roll_min_3 <= wind_gusts_max_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_gusts_max_roll_mean_3,wind_gusts_max_roll_mean_3 <= wind_gusts_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_gusts_max_roll_min_3,wind_gusts_max_roll_min_3 <= wind_gusts_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_gusts_max_roll_min_7,wind_gusts_max_roll_min_7 <= wind_gusts_max_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_gusts_max_roll_mean_7,wind_gusts_max_roll_mean_7 <= wind_gusts_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_gusts_max_roll_min_7,wind_gusts_max_roll_min_7 <= wind_gusts_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_gusts_max_roll_min_14,wind_gusts_max_roll_min_14 <= wind_gusts_max_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_gusts_max_roll_mean_14,wind_gusts_max_roll_mean_14 <= wind_gusts_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_gusts_max_roll_min_14,wind_gusts_max_roll_min_14 <= wind_gusts_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_gusts_max_roll_min_30,wind_gusts_max_roll_min_30 <= wind_gusts_max_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_gusts_max_roll_mean_30,wind_gusts_max_roll_mean_30 <= wind_gusts_max_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_gusts_max_roll_min_30,wind_gusts_max_roll_min_30 <= wind_gusts_max_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_speed_max_roll_min_3,wind_speed_max_roll_min_3 <= wind_speed_max_roll_mean_3,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_speed_max_roll_mean_3,wind_speed_max_roll_mean_3 <= wind_speed_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_speed_max_roll_min_3,wind_speed_max_roll_min_3 <= wind_speed_max_roll_max_3,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_speed_max_roll_min_7,wind_speed_max_roll_min_7 <= wind_speed_max_roll_mean_7,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_speed_max_roll_mean_7,wind_speed_max_roll_mean_7 <= wind_speed_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_speed_max_roll_min_7,wind_speed_max_roll_min_7 <= wind_speed_max_roll_max_7,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_speed_max_roll_min_14,wind_speed_max_roll_min_14 <= wind_speed_max_roll_mean_14,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_speed_max_roll_mean_14,wind_speed_max_roll_mean_14 <= wind_speed_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_speed_max_roll_min_14,wind_speed_max_roll_min_14 <= wind_speed_max_roll_max_14,574275,0,0.0,PASS
+3,Rolling minimum <= mean,wind_speed_max_roll_min_30,wind_speed_max_roll_min_30 <= wind_speed_max_roll_mean_30,574275,0,0.0,PASS
+3,Rolling mean <= maximum,wind_speed_max_roll_mean_30,wind_speed_max_roll_mean_30 <= wind_speed_max_roll_max_30,574275,0,0.0,PASS
+3,Rolling minimum <= maximum,wind_speed_max_roll_min_30,wind_speed_max_roll_min_30 <= wind_speed_max_roll_max_30,574275,0,0.0,PASS
+3,Maximum temperature >= mean,temp_max_lag_3,temp_max_lag_3 >= temp_mean_lag_3,574275,0,0.0,PASS
+3,Wind gust consistency,wind_gusts_max_lag_3,wind_gusts_max_lag_3 >= wind_speed_max_lag_3; review if violated,574275,0,0.0,PASS
+3,Cyclic unit circle,month_sin,month_sin^2 + month_cos^2 = 1,574275,0,0.0,PASS
+3,Cyclic unit circle,day_of_year_sin,day_of_year_sin^2 + day_of_year_cos^2 = 1,574275,0,0.0,PASS

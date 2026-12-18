@@ -1,0 +1,76 @@
+horizon,split,check,status,detail
+1,train,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+1,train,Master key and target alignment,PASS,574275
+1,train,Historical window availability,PASS,2019-01-30
+1,train,Forecast origin before target,PASS,
+1,validation,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+1,validation,Master key and target alignment,PASS,109200
+1,validation,Historical window availability,PASS,2024-01-01
+1,validation,Forecast origin before target,PASS,
+1,validation,Strict forecast boundary,PASS,2024-01-30 > 2023-12-31
+1,test,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+1,test,Master key and target alignment,PASS,108875
+1,test,Historical window availability,PASS,2025-01-01
+1,test,Forecast origin before target,PASS,
+1,test,Strict forecast boundary,PASS,2025-01-30 > 2024-12-31
+1,all,Horizon validation completed,PASS,
+3,train,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+3,train,Master key and target alignment,PASS,574275
+3,train,Historical window availability,PASS,2019-01-28
+3,train,Forecast origin before target,PASS,
+3,validation,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+3,validation,Master key and target alignment,PASS,109200
+3,validation,Historical window availability,PASS,2023-12-30
+3,validation,Forecast origin before target,PASS,
+3,validation,Strict forecast boundary,PASS,2024-01-28 > 2023-12-31
+3,test,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+3,test,Master key and target alignment,PASS,108875
+3,test,Historical window availability,PASS,2024-12-30
+3,test,Forecast origin before target,PASS,
+3,test,Strict forecast boundary,PASS,2025-01-28 > 2024-12-31
+3,all,Horizon validation completed,PASS,
+7,train,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+7,train,Master key and target alignment,PASS,574275
+7,train,Historical window availability,PASS,2019-01-24
+7,train,Forecast origin before target,PASS,
+7,validation,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+7,validation,Master key and target alignment,PASS,109200
+7,validation,Historical window availability,PASS,2023-12-26
+7,validation,Forecast origin before target,PASS,
+7,validation,Strict forecast boundary,PASS,2024-01-24 > 2023-12-31
+7,test,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+7,test,Master key and target alignment,PASS,108875
+7,test,Historical window availability,PASS,2024-12-26
+7,test,Forecast origin before target,PASS,
+7,test,Strict forecast boundary,PASS,2025-01-24 > 2024-12-31
+7,all,Horizon validation completed,PASS,
+14,train,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+14,train,Master key and target alignment,PASS,574275
+14,train,Historical window availability,PASS,2019-01-17
+14,train,Forecast origin before target,PASS,
+14,validation,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+14,validation,Master key and target alignment,PASS,109200
+14,validation,Historical window availability,PASS,2023-12-19
+14,validation,Forecast origin before target,PASS,
+14,validation,Strict forecast boundary,PASS,2024-01-17 > 2023-12-31
+14,test,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+14,test,Master key and target alignment,PASS,108875
+14,test,Historical window availability,PASS,2024-12-19
+14,test,Forecast origin before target,PASS,
+14,test,Strict forecast boundary,PASS,2025-01-17 > 2024-12-31
+14,all,Horizon validation completed,PASS,
+30,train,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+30,train,Master key and target alignment,PASS,574275
+30,train,Historical window availability,PASS,2019-01-01
+30,train,Forecast origin before target,PASS,
+30,validation,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+30,validation,Master key and target alignment,PASS,109200
+30,validation,Historical window availability,PASS,2023-12-03
+30,validation,Forecast origin before target,PASS,
+30,validation,Strict forecast boundary,PASS,2024-01-01 > 2023-12-31
+30,test,Exact feature schema,PASS,180 features + 6 metadata + 1 target
+30,test,Master key and target alignment,PASS,108875
+30,test,Historical window availability,PASS,2024-12-03
+30,test,Forecast origin before target,PASS,
+30,test,Strict forecast boundary,PASS,2025-01-01 > 2024-12-31
+30,all,Horizon validation completed,PASS,

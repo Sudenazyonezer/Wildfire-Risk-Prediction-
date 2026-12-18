@@ -1,0 +1,5 @@
+horizon,feature_a,feature_b,pearson_correlation,compared_rows,exact_duplicate
+30,evapotranspiration_et0_roll_mean_3,evapotranspiration_et0_roll_sum_3,1.0,574275,False
+30,evapotranspiration_et0_roll_mean_30,evapotranspiration_et0_roll_sum_30,0.9999999999999941,574275,False
+30,evapotranspiration_et0_roll_mean_14,evapotranspiration_et0_roll_sum_14,0.9999999999999934,574275,False
+30,evapotranspiration_et0_roll_mean_7,evapotranspiration_et0_roll_sum_7,0.999999999999987,574275,False

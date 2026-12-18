@@ -1,0 +1,5 @@
+horizon,window_days,keep_feature,remove_candidate,relationship,compared_rows,matching_rows,mismatching_rows,match_percent,mean_absolute_error,max_absolute_error,rtol,atol,verified
+7,3,evapotranspiration_et0_roll_mean_3,evapotranspiration_et0_roll_sum_3,sum = mean * 3,574275,574275,0,100.0,2.868623572851856e-07,2.86102294921875e-06,1e-06,1e-05,True
+7,7,evapotranspiration_et0_roll_mean_7,evapotranspiration_et0_roll_sum_7,sum = mean * 7,574275,574275,0,100.0,6.948483794127108e-07,6.67572021484375e-06,1e-06,1e-05,True
+7,14,evapotranspiration_et0_roll_mean_14,evapotranspiration_et0_roll_sum_14,sum = mean * 14,574275,574275,0,100.0,1.3945633168058814e-06,1.33514404296875e-05,1e-06,1e-05,True
+7,30,evapotranspiration_et0_roll_mean_30,evapotranspiration_et0_roll_sum_30,sum = mean * 30,574275,574275,0,100.0,2.9157923809315723e-06,2.86102294921875e-05,1e-06,1e-05,True

@@ -1,0 +1,6 @@
+normalized_feature,horizon_count,zero_iqr_horizon_count,zero_mad_horizon_count,mean_zero_percent
+precipitation_sum_lag,5,0,5,58.81412215402029
+precipitation_sum_roll_min_14,5,5,5,98.9764485655827
+precipitation_sum_roll_min_3,5,5,5,80.67761960733098
+precipitation_sum_roll_min_30,5,5,5,99.94932741282486
+precipitation_sum_roll_min_7,5,5,5,94.370571590266

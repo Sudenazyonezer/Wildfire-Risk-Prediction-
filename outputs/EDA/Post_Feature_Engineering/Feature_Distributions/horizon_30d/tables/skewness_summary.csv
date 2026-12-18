@@ -1,0 +1,6 @@
+skewness_category,feature_count,percentage
+Approximately symmetric,88,48.888888888888886
+High left skew,2,1.1111111111111112
+High right skew,52,28.888888888888886
+Moderate left skew,6,3.3333333333333335
+Moderate right skew,32,17.77777777777778

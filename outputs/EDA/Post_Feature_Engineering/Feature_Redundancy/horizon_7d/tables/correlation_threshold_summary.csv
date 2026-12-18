@@ -1,0 +1,5 @@
+horizon,threshold,pair_count,involved_features,total_clusters,non_singleton_clusters,largest_cluster
+7,0.9,1195,126,68,14,72
+7,0.95,562,100,90,10,39
+7,0.99,45,47,147,14,9
+7,0.999,4,8,176,4,2

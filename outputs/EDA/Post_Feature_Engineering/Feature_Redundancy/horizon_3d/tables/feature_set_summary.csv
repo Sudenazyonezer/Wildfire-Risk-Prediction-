@@ -1,0 +1,11 @@
+horizon,feature_set,original_features,selected_features,removed_features,reduction_percent,lag_features,rolling_features,calendar_features,static_features
+3,full,180,180,0,0.0,12,160,7,1
+3,mathematical_reduced,180,176,4,2.2222222222222223,12,156,7,1
+3,basic_reduced,180,175,5,2.7777777777777777,12,155,7,1
+3,dynamic_only,180,172,8,4.444444444444445,12,160,0,0
+3,dynamic_reduced,180,167,13,7.222222222222221,12,155,0,0
+3,calendar_only,180,7,173,96.11111111111111,0,0,7,0
+3,without_elevation,180,179,1,0.5555555555555556,12,160,7,0
+3,elevation_only,180,1,179,99.44444444444444,0,0,0,1
+3,correlation_reduced_95,180,109,71,39.44444444444444,6,95,7,1
+3,correlation_reduced_99,180,157,23,12.777777777777777,10,139,7,1

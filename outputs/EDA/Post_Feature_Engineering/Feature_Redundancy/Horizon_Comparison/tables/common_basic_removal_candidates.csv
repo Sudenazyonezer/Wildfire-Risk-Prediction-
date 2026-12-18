@@ -1,0 +1,6 @@
+feature_set,normalized_feature,selected_1d,selected_3d,selected_7d,selected_14d,selected_30d,selected_horizon_count,removed_horizon_count,selected_in_all_horizons,removed_in_all_horizons
+basic_reduced,precipitation_sum_roll_min_30,False,False,False,False,False,0,5,False,True
+basic_reduced,evapotranspiration_et0_roll_sum_3,False,False,False,False,False,0,5,False,True
+basic_reduced,evapotranspiration_et0_roll_sum_7,False,False,False,False,False,0,5,False,True
+basic_reduced,evapotranspiration_et0_roll_sum_14,False,False,False,False,False,0,5,False,True
+basic_reduced,evapotranspiration_et0_roll_sum_30,False,False,False,False,False,0,5,False,True

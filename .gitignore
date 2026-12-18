@@ -6,6 +6,7 @@ __pycache__/
 .venv/
 firms_2019_2026/
 src/inspect_firms.py
+project_structure.txt
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

@@ -1,0 +1,422 @@
+horizon,split,check,status,detail
+all,all,Total Parquet files,PASS,15
+1,train,File exists,PASS,train.parquet
+1,train,Column count,PASS,187
+1,train,Unique column names,PASS,
+1,train,Required columns,PASS,
+1,train,Feature count,PASS,180
+1,train,Forbidden features,PASS,[]
+1,train,Parquet row count,PASS,574275
+1,train,Feature schema consistency,PASS,
+1,train,Compression,PASS,['ZSTD']
+1,train,Missing keys,PASS,0
+1,train,Duplicate keys,PASS,0
+1,train,Start date,PASS,2019-03-01 00:00:00
+1,train,End date,PASS,2023-12-31 00:00:00
+1,train,Grid cell count,PASS,325
+1,train,Complete daily coverage,PASS,
+1,train,Binary target,PASS,
+1,train,Positive target count,PASS,59388
+1,train,Exact master key alignment,PASS,
+1,train,Target alignment,PASS,0
+1,train,Metadata alignment: latitude,PASS,0
+1,train,Metadata alignment: longitude,PASS,0
+1,train,Metadata alignment: province,PASS,0
+1,train,Metadata alignment: block_id,PASS,0
+1,train,Scanned row count,PASS,574275
+1,train,Numeric feature types,PASS,[]
+1,train,Missing feature values,PASS,0
+1,train,Infinite feature values,PASS,0
+1,train,Historical data availability,PASS,2019-01-30
+1,validation,File exists,PASS,validation.parquet
+1,validation,Column count,PASS,187
+1,validation,Unique column names,PASS,
+1,validation,Required columns,PASS,
+1,validation,Feature count,PASS,180
+1,validation,Forbidden features,PASS,[]
+1,validation,Parquet row count,PASS,109200
+1,validation,Feature schema consistency,PASS,
+1,validation,Compression,PASS,['ZSTD']
+1,validation,Missing keys,PASS,0
+1,validation,Duplicate keys,PASS,0
+1,validation,Start date,PASS,2024-01-31 00:00:00
+1,validation,End date,PASS,2024-12-31 00:00:00
+1,validation,Grid cell count,PASS,325
+1,validation,Complete daily coverage,PASS,
+1,validation,Binary target,PASS,
+1,validation,Positive target count,PASS,14773
+1,validation,Exact master key alignment,PASS,
+1,validation,Target alignment,PASS,0
+1,validation,Metadata alignment: latitude,PASS,0
+1,validation,Metadata alignment: longitude,PASS,0
+1,validation,Metadata alignment: province,PASS,0
+1,validation,Metadata alignment: block_id,PASS,0
+1,validation,Scanned row count,PASS,109200
+1,validation,Numeric feature types,PASS,[]
+1,validation,Missing feature values,PASS,0
+1,validation,Infinite feature values,PASS,0
+1,validation,Strict forecast boundary,PASS,2024-01-30 > 2023-12-31
+1,test,File exists,PASS,test.parquet
+1,test,Column count,PASS,187
+1,test,Unique column names,PASS,
+1,test,Required columns,PASS,
+1,test,Feature count,PASS,180
+1,test,Forbidden features,PASS,[]
+1,test,Parquet row count,PASS,108875
+1,test,Feature schema consistency,PASS,
+1,test,Compression,PASS,['ZSTD']
+1,test,Missing keys,PASS,0
+1,test,Duplicate keys,PASS,0
+1,test,Start date,PASS,2025-01-31 00:00:00
+1,test,End date,PASS,2025-12-31 00:00:00
+1,test,Grid cell count,PASS,325
+1,test,Complete daily coverage,PASS,
+1,test,Binary target,PASS,
+1,test,Positive target count,PASS,12067
+1,test,Exact master key alignment,PASS,
+1,test,Target alignment,PASS,0
+1,test,Metadata alignment: latitude,PASS,0
+1,test,Metadata alignment: longitude,PASS,0
+1,test,Metadata alignment: province,PASS,0
+1,test,Metadata alignment: block_id,PASS,0
+1,test,Scanned row count,PASS,108875
+1,test,Numeric feature types,PASS,[]
+1,test,Missing feature values,PASS,0
+1,test,Infinite feature values,PASS,0
+1,test,Strict forecast boundary,PASS,2025-01-30 > 2024-12-31
+3,train,File exists,PASS,train.parquet
+3,train,Column count,PASS,187
+3,train,Unique column names,PASS,
+3,train,Required columns,PASS,
+3,train,Feature count,PASS,180
+3,train,Forbidden features,PASS,[]
+3,train,Parquet row count,PASS,574275
+3,train,Feature schema consistency,PASS,
+3,train,Compression,PASS,['ZSTD']
+3,train,Missing keys,PASS,0
+3,train,Duplicate keys,PASS,0
+3,train,Start date,PASS,2019-03-01 00:00:00
+3,train,End date,PASS,2023-12-31 00:00:00
+3,train,Grid cell count,PASS,325
+3,train,Complete daily coverage,PASS,
+3,train,Binary target,PASS,
+3,train,Positive target count,PASS,59388
+3,train,Exact master key alignment,PASS,
+3,train,Target alignment,PASS,0
+3,train,Metadata alignment: latitude,PASS,0
+3,train,Metadata alignment: longitude,PASS,0
+3,train,Metadata alignment: province,PASS,0
+3,train,Metadata alignment: block_id,PASS,0
+3,train,Scanned row count,PASS,574275
+3,train,Numeric feature types,PASS,[]
+3,train,Missing feature values,PASS,0
+3,train,Infinite feature values,PASS,0
+3,train,Historical data availability,PASS,2019-01-28
+3,validation,File exists,PASS,validation.parquet
+3,validation,Column count,PASS,187
+3,validation,Unique column names,PASS,
+3,validation,Required columns,PASS,
+3,validation,Feature count,PASS,180
+3,validation,Forbidden features,PASS,[]
+3,validation,Parquet row count,PASS,109200
+3,validation,Feature schema consistency,PASS,
+3,validation,Compression,PASS,['ZSTD']
+3,validation,Missing keys,PASS,0
+3,validation,Duplicate keys,PASS,0
+3,validation,Start date,PASS,2024-01-31 00:00:00
+3,validation,End date,PASS,2024-12-31 00:00:00
+3,validation,Grid cell count,PASS,325
+3,validation,Complete daily coverage,PASS,
+3,validation,Binary target,PASS,
+3,validation,Positive target count,PASS,14773
+3,validation,Exact master key alignment,PASS,
+3,validation,Target alignment,PASS,0
+3,validation,Metadata alignment: latitude,PASS,0
+3,validation,Metadata alignment: longitude,PASS,0
+3,validation,Metadata alignment: province,PASS,0
+3,validation,Metadata alignment: block_id,PASS,0
+3,validation,Scanned row count,PASS,109200
+3,validation,Numeric feature types,PASS,[]
+3,validation,Missing feature values,PASS,0
+3,validation,Infinite feature values,PASS,0
+3,validation,Strict forecast boundary,PASS,2024-01-28 > 2023-12-31
+3,test,File exists,PASS,test.parquet
+3,test,Column count,PASS,187
+3,test,Unique column names,PASS,
+3,test,Required columns,PASS,
+3,test,Feature count,PASS,180
+3,test,Forbidden features,PASS,[]
+3,test,Parquet row count,PASS,108875
+3,test,Feature schema consistency,PASS,
+3,test,Compression,PASS,['ZSTD']
+3,test,Missing keys,PASS,0
+3,test,Duplicate keys,PASS,0
+3,test,Start date,PASS,2025-01-31 00:00:00
+3,test,End date,PASS,2025-12-31 00:00:00
+3,test,Grid cell count,PASS,325
+3,test,Complete daily coverage,PASS,
+3,test,Binary target,PASS,
+3,test,Positive target count,PASS,12067
+3,test,Exact master key alignment,PASS,
+3,test,Target alignment,PASS,0
+3,test,Metadata alignment: latitude,PASS,0
+3,test,Metadata alignment: longitude,PASS,0
+3,test,Metadata alignment: province,PASS,0
+3,test,Metadata alignment: block_id,PASS,0
+3,test,Scanned row count,PASS,108875
+3,test,Numeric feature types,PASS,[]
+3,test,Missing feature values,PASS,0
+3,test,Infinite feature values,PASS,0
+3,test,Strict forecast boundary,PASS,2025-01-28 > 2024-12-31
+7,train,File exists,PASS,train.parquet
+7,train,Column count,PASS,187
+7,train,Unique column names,PASS,
+7,train,Required columns,PASS,
+7,train,Feature count,PASS,180
+7,train,Forbidden features,PASS,[]
+7,train,Parquet row count,PASS,574275
+7,train,Feature schema consistency,PASS,
+7,train,Compression,PASS,['ZSTD']
+7,train,Missing keys,PASS,0
+7,train,Duplicate keys,PASS,0
+7,train,Start date,PASS,2019-03-01 00:00:00
+7,train,End date,PASS,2023-12-31 00:00:00
+7,train,Grid cell count,PASS,325
+7,train,Complete daily coverage,PASS,
+7,train,Binary target,PASS,
+7,train,Positive target count,PASS,59388
+7,train,Exact master key alignment,PASS,
+7,train,Target alignment,PASS,0
+7,train,Metadata alignment: latitude,PASS,0
+7,train,Metadata alignment: longitude,PASS,0
+7,train,Metadata alignment: province,PASS,0
+7,train,Metadata alignment: block_id,PASS,0
+7,train,Scanned row count,PASS,574275
+7,train,Numeric feature types,PASS,[]
+7,train,Missing feature values,PASS,0
+7,train,Infinite feature values,PASS,0
+7,train,Historical data availability,PASS,2019-01-24
+7,validation,File exists,PASS,validation.parquet
+7,validation,Column count,PASS,187
+7,validation,Unique column names,PASS,
+7,validation,Required columns,PASS,
+7,validation,Feature count,PASS,180
+7,validation,Forbidden features,PASS,[]
+7,validation,Parquet row count,PASS,109200
+7,validation,Feature schema consistency,PASS,
+7,validation,Compression,PASS,['ZSTD']
+7,validation,Missing keys,PASS,0
+7,validation,Duplicate keys,PASS,0
+7,validation,Start date,PASS,2024-01-31 00:00:00
+7,validation,End date,PASS,2024-12-31 00:00:00
+7,validation,Grid cell count,PASS,325
+7,validation,Complete daily coverage,PASS,
+7,validation,Binary target,PASS,
+7,validation,Positive target count,PASS,14773
+7,validation,Exact master key alignment,PASS,
+7,validation,Target alignment,PASS,0
+7,validation,Metadata alignment: latitude,PASS,0
+7,validation,Metadata alignment: longitude,PASS,0
+7,validation,Metadata alignment: province,PASS,0
+7,validation,Metadata alignment: block_id,PASS,0
+7,validation,Scanned row count,PASS,109200
+7,validation,Numeric feature types,PASS,[]
+7,validation,Missing feature values,PASS,0
+7,validation,Infinite feature values,PASS,0
+7,validation,Strict forecast boundary,PASS,2024-01-24 > 2023-12-31
+7,test,File exists,PASS,test.parquet
+7,test,Column count,PASS,187
+7,test,Unique column names,PASS,
+7,test,Required columns,PASS,
+7,test,Feature count,PASS,180
+7,test,Forbidden features,PASS,[]
+7,test,Parquet row count,PASS,108875
+7,test,Feature schema consistency,PASS,
+7,test,Compression,PASS,['ZSTD']
+7,test,Missing keys,PASS,0
+7,test,Duplicate keys,PASS,0
+7,test,Start date,PASS,2025-01-31 00:00:00
+7,test,End date,PASS,2025-12-31 00:00:00
+7,test,Grid cell count,PASS,325
+7,test,Complete daily coverage,PASS,
+7,test,Binary target,PASS,
+7,test,Positive target count,PASS,12067
+7,test,Exact master key alignment,PASS,
+7,test,Target alignment,PASS,0
+7,test,Metadata alignment: latitude,PASS,0
+7,test,Metadata alignment: longitude,PASS,0
+7,test,Metadata alignment: province,PASS,0
+7,test,Metadata alignment: block_id,PASS,0
+7,test,Scanned row count,PASS,108875
+7,test,Numeric feature types,PASS,[]
+7,test,Missing feature values,PASS,0
+7,test,Infinite feature values,PASS,0
+7,test,Strict forecast boundary,PASS,2025-01-24 > 2024-12-31
+14,train,File exists,PASS,train.parquet
+14,train,Column count,PASS,187
+14,train,Unique column names,PASS,
+14,train,Required columns,PASS,
+14,train,Feature count,PASS,180
+14,train,Forbidden features,PASS,[]
+14,train,Parquet row count,PASS,574275
+14,train,Feature schema consistency,PASS,
+14,train,Compression,PASS,['ZSTD']
+14,train,Missing keys,PASS,0
+14,train,Duplicate keys,PASS,0
+14,train,Start date,PASS,2019-03-01 00:00:00
+14,train,End date,PASS,2023-12-31 00:00:00
+14,train,Grid cell count,PASS,325
+14,train,Complete daily coverage,PASS,
+14,train,Binary target,PASS,
+14,train,Positive target count,PASS,59388
+14,train,Exact master key alignment,PASS,
+14,train,Target alignment,PASS,0
+14,train,Metadata alignment: latitude,PASS,0
+14,train,Metadata alignment: longitude,PASS,0
+14,train,Metadata alignment: province,PASS,0
+14,train,Metadata alignment: block_id,PASS,0
+14,train,Scanned row count,PASS,574275
+14,train,Numeric feature types,PASS,[]
+14,train,Missing feature values,PASS,0
+14,train,Infinite feature values,PASS,0
+14,train,Historical data availability,PASS,2019-01-17
+14,validation,File exists,PASS,validation.parquet
+14,validation,Column count,PASS,187
+14,validation,Unique column names,PASS,
+14,validation,Required columns,PASS,
+14,validation,Feature count,PASS,180
+14,validation,Forbidden features,PASS,[]
+14,validation,Parquet row count,PASS,109200
+14,validation,Feature schema consistency,PASS,
+14,validation,Compression,PASS,['ZSTD']
+14,validation,Missing keys,PASS,0
+14,validation,Duplicate keys,PASS,0
+14,validation,Start date,PASS,2024-01-31 00:00:00
+14,validation,End date,PASS,2024-12-31 00:00:00
+14,validation,Grid cell count,PASS,325
+14,validation,Complete daily coverage,PASS,
+14,validation,Binary target,PASS,
+14,validation,Positive target count,PASS,14773
+14,validation,Exact master key alignment,PASS,
+14,validation,Target alignment,PASS,0
+14,validation,Metadata alignment: latitude,PASS,0
+14,validation,Metadata alignment: longitude,PASS,0
+14,validation,Metadata alignment: province,PASS,0
+14,validation,Metadata alignment: block_id,PASS,0
+14,validation,Scanned row count,PASS,109200
+14,validation,Numeric feature types,PASS,[]
+14,validation,Missing feature values,PASS,0
+14,validation,Infinite feature values,PASS,0
+14,validation,Strict forecast boundary,PASS,2024-01-17 > 2023-12-31
+14,test,File exists,PASS,test.parquet
+14,test,Column count,PASS,187
+14,test,Unique column names,PASS,
+14,test,Required columns,PASS,
+14,test,Feature count,PASS,180
+14,test,Forbidden features,PASS,[]
+14,test,Parquet row count,PASS,108875
+14,test,Feature schema consistency,PASS,
+14,test,Compression,PASS,['ZSTD']
+14,test,Missing keys,PASS,0
+14,test,Duplicate keys,PASS,0
+14,test,Start date,PASS,2025-01-31 00:00:00
+14,test,End date,PASS,2025-12-31 00:00:00
+14,test,Grid cell count,PASS,325
+14,test,Complete daily coverage,PASS,
+14,test,Binary target,PASS,
+14,test,Positive target count,PASS,12067
+14,test,Exact master key alignment,PASS,
+14,test,Target alignment,PASS,0
+14,test,Metadata alignment: latitude,PASS,0
+14,test,Metadata alignment: longitude,PASS,0
+14,test,Metadata alignment: province,PASS,0
+14,test,Metadata alignment: block_id,PASS,0
+14,test,Scanned row count,PASS,108875
+14,test,Numeric feature types,PASS,[]
+14,test,Missing feature values,PASS,0
+14,test,Infinite feature values,PASS,0
+14,test,Strict forecast boundary,PASS,2025-01-17 > 2024-12-31
+30,train,File exists,PASS,train.parquet
+30,train,Column count,PASS,187
+30,train,Unique column names,PASS,
+30,train,Required columns,PASS,
+30,train,Feature count,PASS,180
+30,train,Forbidden features,PASS,[]
+30,train,Parquet row count,PASS,574275
+30,train,Feature schema consistency,PASS,
+30,train,Compression,PASS,['ZSTD']
+30,train,Missing keys,PASS,0
+30,train,Duplicate keys,PASS,0
+30,train,Start date,PASS,2019-03-01 00:00:00
+30,train,End date,PASS,2023-12-31 00:00:00
+30,train,Grid cell count,PASS,325
+30,train,Complete daily coverage,PASS,
+30,train,Binary target,PASS,
+30,train,Positive target count,PASS,59388
+30,train,Exact master key alignment,PASS,
+30,train,Target alignment,PASS,0
+30,train,Metadata alignment: latitude,PASS,0
+30,train,Metadata alignment: longitude,PASS,0
+30,train,Metadata alignment: province,PASS,0
+30,train,Metadata alignment: block_id,PASS,0
+30,train,Scanned row count,PASS,574275
+30,train,Numeric feature types,PASS,[]
+30,train,Missing feature values,PASS,0
+30,train,Infinite feature values,PASS,0
+30,train,Historical data availability,PASS,2019-01-01
+30,validation,File exists,PASS,validation.parquet
+30,validation,Column count,PASS,187
+30,validation,Unique column names,PASS,
+30,validation,Required columns,PASS,
+30,validation,Feature count,PASS,180
+30,validation,Forbidden features,PASS,[]
+30,validation,Parquet row count,PASS,109200
+30,validation,Feature schema consistency,PASS,
+30,validation,Compression,PASS,['ZSTD']
+30,validation,Missing keys,PASS,0
+30,validation,Duplicate keys,PASS,0
+30,validation,Start date,PASS,2024-01-31 00:00:00
+30,validation,End date,PASS,2024-12-31 00:00:00
+30,validation,Grid cell count,PASS,325
+30,validation,Complete daily coverage,PASS,
+30,validation,Binary target,PASS,
+30,validation,Positive target count,PASS,14773
+30,validation,Exact master key alignment,PASS,
+30,validation,Target alignment,PASS,0
+30,validation,Metadata alignment: latitude,PASS,0
+30,validation,Metadata alignment: longitude,PASS,0
+30,validation,Metadata alignment: province,PASS,0
+30,validation,Metadata alignment: block_id,PASS,0
+30,validation,Scanned row count,PASS,109200
+30,validation,Numeric feature types,PASS,[]
+30,validation,Missing feature values,PASS,0
+30,validation,Infinite feature values,PASS,0
+30,validation,Strict forecast boundary,PASS,2024-01-01 > 2023-12-31
+30,test,File exists,PASS,test.parquet
+30,test,Column count,PASS,187
+30,test,Unique column names,PASS,
+30,test,Required columns,PASS,
+30,test,Feature count,PASS,180
+30,test,Forbidden features,PASS,[]
+30,test,Parquet row count,PASS,108875
+30,test,Feature schema consistency,PASS,
+30,test,Compression,PASS,['ZSTD']
+30,test,Missing keys,PASS,0
+30,test,Duplicate keys,PASS,0
+30,test,Start date,PASS,2025-01-31 00:00:00
+30,test,End date,PASS,2025-12-31 00:00:00
+30,test,Grid cell count,PASS,325
+30,test,Complete daily coverage,PASS,
+30,test,Binary target,PASS,
+30,test,Positive target count,PASS,12067
+30,test,Exact master key alignment,PASS,
+30,test,Target alignment,PASS,0
+30,test,Metadata alignment: latitude,PASS,0
+30,test,Metadata alignment: longitude,PASS,0
+30,test,Metadata alignment: province,PASS,0
+30,test,Metadata alignment: block_id,PASS,0
+30,test,Scanned row count,PASS,108875
+30,test,Numeric feature types,PASS,[]
+30,test,Missing feature values,PASS,0
+30,test,Infinite feature values,PASS,0
+30,test,Strict forecast boundary,PASS,2025-01-01 > 2024-12-31

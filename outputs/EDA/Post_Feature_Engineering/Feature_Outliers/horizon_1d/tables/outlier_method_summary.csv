@@ -1,0 +1,5 @@
+horizon,method,dynamic_features,applicable_features,not_applicable_features,features_with_outliers,features_above_5_percent,features_above_10_percent,mean_outlier_percent,median_outlier_percent,max_outlier_percent,flagged_feature_values,applicable_feature_values
+1,iqr,172,168,4,126,10,2,1.5305778922077735,0.6018022724304557,17.178703582778283,1476674.0,96478200
+1,extreme_iqr,172,168,4,78,1,1,0.29885196863125557,0.0,12.91019111053067,288327.0,96478200
+1,zscore,172,172,0,135,0,0,0.6137900871979128,0.1691698228200775,2.213747768926037,606273.0,98775300
+1,modified_zscore,172,167,5,90,9,4,1.2938907349203905,0.004527447651386531,30.41748291323843,1240892.0,95903925

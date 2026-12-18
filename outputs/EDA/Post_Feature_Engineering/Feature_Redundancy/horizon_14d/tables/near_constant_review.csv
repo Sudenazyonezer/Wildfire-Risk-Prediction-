@@ -1,0 +1,2 @@
+horizon,feature,reported_mode_frequency,verified_mode_frequency,mode_value,unique_values,zero_percent,point_biserial_absolute,mutual_information,average_precision,positive_prevalence,ap_above_prevalence,verified_near_constant
+14,precipitation_sum_roll_min_30,0.9994932741282486,0.9994932741282486,0.0,12,99.94932741282486,0.0021425108419652,0.0011685266065653,0.1034331923903843,0.1034138696617474,1.9322728636902986e-05,True

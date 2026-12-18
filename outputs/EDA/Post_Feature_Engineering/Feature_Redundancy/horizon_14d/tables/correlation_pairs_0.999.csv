@@ -1,0 +1,5 @@
+horizon,feature_a,feature_b,feature_a_type,feature_b_type,pearson_correlation,absolute_correlation
+14,evapotranspiration_et0_roll_mean_7,evapotranspiration_et0_roll_sum_7,Rolling,Rolling,1.0,1.0
+14,evapotranspiration_et0_roll_mean_30,evapotranspiration_et0_roll_sum_30,Rolling,Rolling,0.9999999999999792,0.9999999999999792
+14,evapotranspiration_et0_roll_mean_14,evapotranspiration_et0_roll_sum_14,Rolling,Rolling,0.9999999999999716,0.9999999999999716
+14,evapotranspiration_et0_roll_mean_3,evapotranspiration_et0_roll_sum_3,Rolling,Rolling,0.9999999999998712,0.9999999999998712
