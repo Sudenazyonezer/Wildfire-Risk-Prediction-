@@ -1,0 +1,17 @@
+{
+    "created_at": "2026-12-19T13:58:06.167024+00:00",
+    "validation_scope": "synthetic_end_to_end",
+    "horizon": 7,
+    "synthetic_cells": 8,
+    "total_checks": 233,
+    "passed_checks": 233,
+    "failed_checks": 0,
+    "synthetic_train_accesses": 2,
+    "synthetic_validation_accesses": 1,
+    "synthetic_test_accesses": 1,
+    "production_models_trained": 0,
+    "real_datasets_loaded": 0,
+    "real_test_datasets_loaded": 0,
+    "error": null,
+    "status": "PASS"
+}

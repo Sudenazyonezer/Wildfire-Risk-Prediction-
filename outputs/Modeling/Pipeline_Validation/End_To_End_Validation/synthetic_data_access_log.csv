@@ -1,0 +1,5 @@
+split,horizon,for_cv,synthetic_only
+train,7,True,True
+train,7,False,True
+validation,7,False,True
+test,7,False,True

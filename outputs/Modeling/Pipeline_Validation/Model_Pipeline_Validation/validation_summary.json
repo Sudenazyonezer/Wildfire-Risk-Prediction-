@@ -1,0 +1,17 @@
+{
+    "created_at": "2026-12-19T13:48:28.620670+00:00",
+    "validation_scope": "synthetic_pipeline_core",
+    "total_checks": 282,
+    "passed_checks": 282,
+    "failed_checks": 0,
+    "synthetic_experiments": 13,
+    "synthetic_models_fitted": 13,
+    "production_models_trained": 0,
+    "real_datasets_loaded": 0,
+    "real_test_datasets_loaded": 0,
+    "full_persistence_validated": false,
+    "full_logger_validated": false,
+    "full_temporal_cv_validated": false,
+    "full_calibration_validated": false,
+    "status": "PASS"
+}
