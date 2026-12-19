@@ -136,8 +136,128 @@ CV_FOLDS = (
     },
 )
 
-# Calibration protocol is not finalized yet.
-CALIBRATION_CONFIG = None
+# =========================================================
+# CALIBRATION PROTOCOL C
+# =========================================================
+
+CALIBRATION_METHODS = (
+    "raw",
+    "sigmoid",
+    "isotonic",
+)
+
+CALIBRATION_PRIMARY_METRIC = "brier_score"
+CALIBRATION_SECONDARY_METRIC = "log_loss"
+
+CALIBRATION_METRICS = (
+    "brier_score",
+    "log_loss",
+    "ece",
+)
+
+CALIBRATION_N_BINS = 10
+
+CALIBRATION_BIN_STRATEGY = "uniform"
+
+CALIBRATION_MIN_POSITIVE_SAMPLES = 1000
+CALIBRATION_MIN_NEGATIVE_SAMPLES = 1000
+
+CALIBRATION_PROBABILITY_EPSILON = 1e-15
+
+CALIBRATION_TIE_TOLERANCE = 1e-12
+
+CALIBRATION_METHOD_PRIORITY = (
+    "raw",
+    "sigmoid",
+    "isotonic",
+)
+
+CALIBRATION_CONFIG = {
+    "protocol": "C",
+
+    "model_selection_source": "temporal_cv",
+
+    "source_split": "validation",
+
+    "calibration": {
+        "start": "2024-01-31",
+        "end": "2024-07-31",
+        "expected_days": 183,
+        "expected_rows": 59475,
+        "expected_positive": 6064,
+        "expected_negative": 53411,
+    },
+
+    "gap": {
+        "start": "2024-08-01",
+        "end": "2024-08-30",
+        "expected_days": 30,
+        "expected_rows": 9750,
+        "expected_positive": 1992,
+        "expected_negative": 7758,
+    },
+
+    "threshold_validation": {
+        "start": "2024-08-31",
+        "end": "2024-12-31",
+        "expected_days": 123,
+        "expected_rows": 39975,
+        "expected_positive": 6717,
+        "expected_negative": 33258,
+    },
+
+    "fit_split": "calibration",
+
+    "selection_split": "threshold_validation",
+
+    "threshold_selection_split": "threshold_validation",
+
+    "methods": CALIBRATION_METHODS,
+
+    "primary_metric": CALIBRATION_PRIMARY_METRIC,
+
+    "secondary_metric": CALIBRATION_SECONDARY_METRIC,
+
+    "metrics": CALIBRATION_METRICS,
+
+    "n_bins": CALIBRATION_N_BINS,
+
+    "bin_strategy": CALIBRATION_BIN_STRATEGY,
+
+    "minimum_positive_samples":
+        CALIBRATION_MIN_POSITIVE_SAMPLES,
+
+    "minimum_negative_samples":
+        CALIBRATION_MIN_NEGATIVE_SAMPLES,
+
+    "probability_epsilon":
+        CALIBRATION_PROBABILITY_EPSILON,
+
+    "tie_tolerance":
+        CALIBRATION_TIE_TOLERANCE,
+
+    "method_priority":
+        CALIBRATION_METHOD_PRIORITY,
+
+    "threshold_metric": "f2",
+
+    "default_threshold": 0.50,
+
+    "random_state": RANDOM_STATE,
+
+    "allow_sampling": False,
+
+    "allow_class_weight": False,
+
+    "allow_model_refit_after_calibration": False,
+
+    "allow_test_selection": False,
+
+    "strict_forecast_origin": True,
+
+    "common_gap_days": max(HORIZONS),
+}
+
 
 # =========================================================
 # 4. FEATURE SETTINGS
@@ -988,10 +1108,407 @@ def validate_config():
                     False,
                 )
 
+    # =====================================================
+    # CALIBRATION PROTOCOL C VALIDATION
+    # =====================================================
+
+    print("\nCALIBRATION PROTOCOL CHECKS")
+    print("-" * 70)
+
+    config = CALIBRATION_CONFIG
+
     check(
-        "Calibration protocol remains pending",
-        CALIBRATION_CONFIG is None,
+        "Calibration configuration is defined",
+        isinstance(config, dict),
     )
+
+    check(
+        "Calibration protocol C",
+        config["protocol"] == "C",
+    )
+
+    check(
+        "Model selection uses temporal CV",
+        config["model_selection_source"] == "temporal_cv",
+    )
+
+    check(
+        "Calibration source is validation only",
+        config["source_split"] == "validation",
+    )
+
+    check(
+        "Calibration fitting split is correct",
+        config["fit_split"] == "calibration",
+    )
+
+    check(
+        "Calibration method selection split is correct",
+        config["selection_split"] == "threshold_validation",
+    )
+
+    check(
+        "Threshold selection split is correct",
+        config["threshold_selection_split"]
+        == "threshold_validation",
+    )
+
+    check(
+        "Calibration methods are correct",
+        config["methods"] == (
+            "raw",
+            "sigmoid",
+            "isotonic",
+        ),
+    )
+
+    check(
+        "Calibration method priority is valid",
+        len(config["method_priority"])
+        == len(config["methods"])
+        and set(config["method_priority"])
+        == set(config["methods"]),
+    )
+
+    check(
+        "Brier Score is primary calibration metric",
+        config["primary_metric"] == "brier_score",
+    )
+
+    check(
+        "Log Loss is secondary calibration metric",
+        config["secondary_metric"] == "log_loss",
+    )
+
+    check(
+        "Calibration metrics are registered",
+        set(config["metrics"]) == {
+            "brier_score",
+            "log_loss",
+            "ece",
+        },
+    )
+
+    check(
+        "Calibration uses ten reliability bins",
+        config["n_bins"] == 10,
+    )
+
+    check(
+        "Calibration uses uniform bins",
+        config["bin_strategy"] == "uniform",
+    )
+
+    check(
+        "Calibration probability epsilon is valid",
+        0 < config["probability_epsilon"] < 0.5,
+    )
+
+    check(
+        "Calibration tie tolerance is valid",
+        0 <= config["tie_tolerance"] <= 1e-8,
+    )
+
+    check(
+        "Calibration minimum positive samples",
+        config["minimum_positive_samples"] == 1000,
+    )
+
+    check(
+        "Calibration minimum negative samples",
+        config["minimum_negative_samples"] == 1000,
+    )
+
+    check(
+        "Calibration threshold metric matches global config",
+        config["threshold_metric"] == THRESHOLD_METRIC,
+    )
+
+    check(
+        "Calibration default threshold matches global config",
+        config["default_threshold"] == DEFAULT_THRESHOLD,
+    )
+
+    check(
+        "Calibration random state matches global config",
+        config["random_state"] == RANDOM_STATE,
+    )
+
+    check(
+        "Calibration sampling is prohibited",
+        config["allow_sampling"] is False,
+    )
+
+    check(
+        "Calibration class weighting is prohibited",
+        config["allow_class_weight"] is False,
+    )
+
+    check(
+        "Model refit after calibration is prohibited",
+        config["allow_model_refit_after_calibration"] is False,
+    )
+
+    check(
+        "Test-based selection is prohibited",
+        config["allow_test_selection"] is False,
+    )
+
+    check(
+        "Calibration strict forecast origin is enabled",
+        config["strict_forecast_origin"] is True
+        and STRICT_FORECAST_ORIGIN is True,
+    )
+
+    check(
+        "Calibration common gap equals maximum horizon",
+        config["common_gap_days"] == max(HORIZONS),
+    )
+
+    validation_start = date.fromisoformat(
+        SPLIT_DATES["validation"]["start"]
+    )
+
+    validation_end = date.fromisoformat(
+        SPLIT_DATES["validation"]["end"]
+    )
+
+    train_end = date.fromisoformat(
+        SPLIT_DATES["train"]["end"]
+    )
+
+    test_start = date.fromisoformat(
+        SPLIT_DATES["test"]["start"]
+    )
+
+    period_names = (
+        "calibration",
+        "gap",
+        "threshold_validation",
+    )
+
+    expected_periods = {
+        "calibration": (
+            "2024-01-31",
+            "2024-07-31",
+            183,
+            59475,
+            6064,
+            53411,
+        ),
+        "gap": (
+            "2024-08-01",
+            "2024-08-30",
+            30,
+            9750,
+            1992,
+            7758,
+        ),
+        "threshold_validation": (
+            "2024-08-31",
+            "2024-12-31",
+            123,
+            39975,
+            6717,
+            33258,
+        ),
+    }
+
+    period_dates = {}
+
+    total_rows = 0
+    total_positive = 0
+    total_negative = 0
+    total_days = 0
+
+    for period_name in period_names:
+
+        period = config[period_name]
+
+        start = date.fromisoformat(period["start"])
+        end = date.fromisoformat(period["end"])
+
+        period_dates[period_name] = (start, end)
+
+        days = (end - start).days + 1
+
+        rows = period["expected_rows"]
+
+        positive = period["expected_positive"]
+        negative = period["expected_negative"]
+
+        total_rows += rows
+        total_positive += positive
+        total_negative += negative
+        total_days += days
+
+        actual_configuration = (
+            period["start"],
+            period["end"],
+            period["expected_days"],
+            rows,
+            positive,
+            negative,
+        )
+
+        check(
+            f"{period_name}: matches audited protocol",
+            actual_configuration
+            == expected_periods[period_name],
+        )
+
+        check(
+            f"{period_name}: within validation dates",
+            validation_start <= start <= end <= validation_end,
+        )
+
+        check(
+            f"{period_name}: expected day count",
+            days == period["expected_days"],
+        )
+
+        check(
+            f"{period_name}: complete grid row count",
+            rows == days * EXPECTED_CELL_COUNT,
+        )
+
+        check(
+            f"{period_name}: class count conservation",
+            positive + negative == rows,
+        )
+
+        check(
+            f"{period_name}: both classes present",
+            positive > 0 and negative > 0,
+        )
+
+        if period_name != "gap":
+
+            check(
+                f"{period_name}: minimum positive samples",
+                positive >= config["minimum_positive_samples"],
+            )
+
+            check(
+                f"{period_name}: minimum negative samples",
+                negative >= config["minimum_negative_samples"],
+            )
+
+    calibration_start, calibration_end = (
+        period_dates["calibration"]
+    )
+
+    gap_start, gap_end = period_dates["gap"]
+
+    threshold_start, threshold_end = (
+        period_dates["threshold_validation"]
+    )
+
+    check(
+        "Calibration starts at validation boundary",
+        calibration_start == validation_start,
+    )
+
+    check(
+        "Threshold period ends at validation boundary",
+        threshold_end == validation_end,
+    )
+
+    check(
+        "Gap begins immediately after calibration",
+        gap_start == calibration_end + timedelta(days=1),
+    )
+
+    check(
+        "Threshold begins immediately after gap",
+        threshold_start == gap_end + timedelta(days=1),
+    )
+
+    check(
+        "Calibration and threshold do not overlap",
+        calibration_end < threshold_start,
+    )
+
+    check(
+        "Calibration temporal gap is exactly 30 days",
+        (gap_end - gap_start).days + 1
+        == max(HORIZONS),
+    )
+
+    check(
+        "Validation day count is conserved",
+        total_days
+        == (validation_end - validation_start).days + 1,
+    )
+
+    check(
+        "Validation row count is conserved",
+        total_rows == EXPECTED_SPLIT_ROWS["validation"],
+    )
+
+    check(
+        "Validation positive count is conserved",
+        total_positive
+        == EXPECTED_POSITIVE_COUNTS["validation"],
+    )
+
+    check(
+        "Validation negative count is conserved",
+        total_negative
+        == (
+            EXPECTED_SPLIT_ROWS["validation"]
+            - EXPECTED_POSITIVE_COUNTS["validation"]
+        ),
+    )
+
+    for horizon in HORIZONS:
+
+        first_calibration_origin = (
+            calibration_start
+            - timedelta(days=horizon)
+        )
+
+        first_threshold_origin = (
+            threshold_start
+            - timedelta(days=horizon)
+        )
+
+        first_test_origin = (
+            test_start
+            - timedelta(days=horizon)
+        )
+
+        check(
+            f"H{horizon}: train-calibration strict origin",
+            train_end < first_calibration_origin,
+        )
+
+        check(
+            f"H{horizon}: calibration-threshold strict origin",
+            calibration_end < first_threshold_origin,
+        )
+
+        check(
+            f"H{horizon}: threshold-test strict origin",
+            threshold_end < first_test_origin,
+        )
+
+        print(
+            f"  H{horizon:02d} | "
+            f"Calibration origin: {first_calibration_origin} | "
+            f"Threshold origin: {first_threshold_origin} | "
+            f"Test origin: {first_test_origin}"
+        )
+
+    print("\nCalibration protocol: C")
+    print("Calibration rows: 59,475")
+    print("Threshold validation rows: 39,975")
+    print("Temporal gap rows: 9,750")
+    print("Calibration methods: raw, sigmoid, isotonic")
+    print("Primary calibration metric: brier_score")
+    print("Secondary calibration metric: log_loss")
+    print("Threshold selection metric: f2")
+
 
 
     passed = sum(result for _, result in checks)
@@ -1048,8 +1565,18 @@ def validate_config():
     print("- Strict forecast origin policy")
     print("- Virtual calendar_elevation feature set")
     print("- Fold-specific data-dependent feature selection")
+    print("- Calibration Protocol C")
+    print("- Model selection through temporal CV")
+    print("- Separate calibration and threshold periods")
+    print("- Raw, sigmoid and isotonic comparison")
+    print("- Brier Score primary calibration metric")
+    print("- Log Loss secondary calibration metric")
+    print("- Maximum F2 threshold optimization")
+    print("- No sampling on calibration or threshold data")
+    print("- No calibration or threshold selection on test data")
     print("\nPending team decisions:")
-    print("- Calibration protocol")
+    print("- Final model experiment matrix")
+
 
     print("\nModels trained: 0")
     print("Sampling applied: 0")

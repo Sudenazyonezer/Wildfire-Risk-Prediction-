@@ -1,0 +1,14 @@
+category,PASS,FAIL,total
+Calibrator_Functionality,44,0,44
+Cross_Horizon_Consistency,5,0,5
+Data_Integrity,35,0,35
+Data_Partitioning,205,0,205
+End_to_End,290,0,290
+Execution,2,0,2
+Invalid_Inputs,51,0,51
+Metadata_Validation,80,0,80
+Method_Selection,28,0,28
+Metric_Validation,546,0,546
+Reproducibility,28,0,28
+Temporal_Leakage,75,0,75
+Threshold_Validation,25,0,25

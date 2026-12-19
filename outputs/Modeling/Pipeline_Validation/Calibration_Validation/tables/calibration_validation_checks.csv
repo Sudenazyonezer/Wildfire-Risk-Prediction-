@@ -1,0 +1,1603 @@
+category,horizon,check,status,details
+Invalid_Inputs,,Reject probability: empty,PASS,ValueError
+Invalid_Inputs,,Reject probability: nan,PASS,ValueError
+Invalid_Inputs,,Reject probability: positive_infinity,PASS,ValueError
+Invalid_Inputs,,Reject probability: negative_infinity,PASS,ValueError
+Invalid_Inputs,,Reject probability: negative_probability,PASS,ValueError
+Invalid_Inputs,,Reject probability: probability_above_one,PASS,ValueError
+Invalid_Inputs,,Reject probability: two_dimensional,PASS,ValueError
+Invalid_Inputs,,Reject probability: scalar,PASS,ValueError
+Invalid_Inputs,,Reject probability: string_values,PASS,TypeError
+Invalid_Inputs,,Reject probability: complex_values,PASS,TypeError
+Invalid_Inputs,,Reject target: empty,PASS,ValueError
+Invalid_Inputs,,Reject target: nan,PASS,ValueError
+Invalid_Inputs,,Reject target: infinity,PASS,ValueError
+Invalid_Inputs,,Reject target: invalid_class,PASS,ValueError
+Invalid_Inputs,,Reject target: negative_class,PASS,ValueError
+Invalid_Inputs,,Reject target: fractional_class,PASS,ValueError
+Invalid_Inputs,,Reject target: single_negative_class,PASS,ValueError
+Invalid_Inputs,,Reject target: single_positive_class,PASS,ValueError
+Invalid_Inputs,,Reject target: two_dimensional,PASS,ValueError
+Invalid_Inputs,,Reject target: string_values,PASS,TypeError
+Invalid_Inputs,,Reject unequal target/probability lengths,PASS,ValueError
+Invalid_Inputs,,Reject misaligned pandas indices,PASS,ValueError
+Invalid_Inputs,,Reject insufficient calibration samples,PASS,ValueError
+Invalid_Inputs,,Reject unsupported method: unknown,PASS,ValueError
+Invalid_Inputs,,Reject unsupported method: platt,PASS,ValueError
+Invalid_Inputs,,Reject unsupported method: None,PASS,ValueError
+Invalid_Inputs,,Reject unsupported method: 123,PASS,ValueError
+Invalid_Inputs,,Reject calibrator fit split: train,PASS,ValueError
+Invalid_Inputs,,Reject calibrator fit split: validation,PASS,ValueError
+Invalid_Inputs,,Reject calibrator fit split: test,PASS,ValueError
+Invalid_Inputs,,Reject calibrator fit split: gap,PASS,ValueError
+Invalid_Inputs,,Reject calibrator fit split: threshold_validation,PASS,ValueError
+Invalid_Inputs,,Reject calibrator fit split: cv_train,PASS,ValueError
+Invalid_Inputs,,Reject calibrator fit split: cv_validation,PASS,ValueError
+Invalid_Inputs,,Reject selection split: train,PASS,ValueError
+Invalid_Inputs,,Reject selection split: validation,PASS,ValueError
+Invalid_Inputs,,Reject selection split: calibration,PASS,ValueError
+Invalid_Inputs,,Reject selection split: gap,PASS,ValueError
+Invalid_Inputs,,Reject selection split: test,PASS,ValueError
+Invalid_Inputs,,Reject selection split: cv_validation,PASS,ValueError
+Invalid_Inputs,,Reject prediction split: train,PASS,ValueError
+Invalid_Inputs,,Reject prediction split: gap,PASS,ValueError
+Invalid_Inputs,,Reject prediction split: unknown,PASS,ValueError
+Invalid_Inputs,,Reject invalid bin count: 0,PASS,ValueError
+Invalid_Inputs,,Reject invalid bin count: 1,PASS,ValueError
+Invalid_Inputs,,Reject invalid bin count: -1,PASS,ValueError
+Invalid_Inputs,,Reject invalid bin count: 2.5,PASS,ValueError
+Invalid_Inputs,,Reject invalid bin count: True,PASS,ValueError
+Invalid_Inputs,,Reject unsupported bin strategy,PASS,ValueError
+Invalid_Inputs,,Reject prediction before fitting,PASS,NotFittedError
+Invalid_Inputs,,Reject invalid calibrator object,PASS,TypeError
+Metric_Validation,,perfect: Brier Score,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: Log Loss,PASS,Actual=9.992007221626415e-16; Expected=9.99600361081321e-16
+Metric_Validation,,perfect: calibration bias,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: 2 bins: sample_count,PASS,Actual=[2 2]; Expected=[2 2]
+Metric_Validation,,perfect: 2 bins: positive_count,PASS,Actual=[0 2]; Expected=[0 2]
+Metric_Validation,,perfect: 2 bins: mean_predicted_probability,PASS,Actual=[0. 1.]; Expected=[0. 1.]
+Metric_Validation,,perfect: 2 bins: observed_positive_rate,PASS,Actual=[0. 1.]; Expected=[0. 1.]
+Metric_Validation,,perfect: 2 bins: absolute_calibration_error,PASS,Actual=[0. 0.]; Expected=[0. 0.]
+Metric_Validation,,perfect: 2 bins: weighted_calibration_error,PASS,Actual=[0. 0.]; Expected=[0. 0.]
+Metric_Validation,,perfect: ECE 2 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: row conservation,PASS,
+Metric_Validation,,perfect: target conservation,PASS,
+Metric_Validation,,perfect: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,perfect: empty bin means,PASS,
+Metric_Validation,,perfect: empty bin weights,PASS,
+Metric_Validation,,perfect: 5 bins: sample_count,PASS,Actual=[2 0 0 0 2]; Expected=[2 0 0 0 2]
+Metric_Validation,,perfect: 5 bins: positive_count,PASS,Actual=[0 0 0 0 2]; Expected=[0 0 0 0 2]
+Metric_Validation,,perfect: 5 bins: mean_predicted_probability,PASS,Actual=[ 0. nan nan nan  1.]; Expected=[ 0. nan nan nan  1.]
+Metric_Validation,,perfect: 5 bins: observed_positive_rate,PASS,Actual=[ 0. nan nan nan  1.]; Expected=[ 0. nan nan nan  1.]
+Metric_Validation,,perfect: 5 bins: absolute_calibration_error,PASS,Actual=[ 0. nan nan nan  0.]; Expected=[ 0. nan nan nan  0.]
+Metric_Validation,,perfect: 5 bins: weighted_calibration_error,PASS,Actual=[0. 0. 0. 0. 0.]; Expected=[0. 0. 0. 0. 0.]
+Metric_Validation,,perfect: ECE 5 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: row conservation,PASS,
+Metric_Validation,,perfect: target conservation,PASS,
+Metric_Validation,,perfect: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,perfect: empty bin means,PASS,
+Metric_Validation,,perfect: empty bin weights,PASS,
+Metric_Validation,,perfect: 10 bins: sample_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 2]; Expected=[2 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,perfect: 10 bins: positive_count,PASS,Actual=[0 0 0 0 0 0 0 0 0 2]; Expected=[0 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,perfect: 10 bins: mean_predicted_probability,PASS,Actual=[ 0. nan nan nan nan nan nan nan nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan  1.]
+Metric_Validation,,perfect: 10 bins: observed_positive_rate,PASS,Actual=[ 0. nan nan nan nan nan nan nan nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan  1.]
+Metric_Validation,,perfect: 10 bins: absolute_calibration_error,PASS,Actual=[ 0. nan nan nan nan nan nan nan nan  0.]; Expected=[ 0. nan nan nan nan nan nan nan nan  0.]
+Metric_Validation,,perfect: 10 bins: weighted_calibration_error,PASS,Actual=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]; Expected=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Metric_Validation,,perfect: ECE 10 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: row conservation,PASS,
+Metric_Validation,,perfect: target conservation,PASS,
+Metric_Validation,,perfect: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,perfect: empty bin means,PASS,
+Metric_Validation,,perfect: empty bin weights,PASS,
+Metric_Validation,,perfect: 20 bins: sample_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]; Expected=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,perfect: 20 bins: positive_count,PASS,Actual=[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]; Expected=[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,perfect: 20 bins: mean_predicted_probability,PASS,"Actual=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]"
+Metric_Validation,,perfect: 20 bins: observed_positive_rate,PASS,"Actual=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]"
+Metric_Validation,,perfect: 20 bins: absolute_calibration_error,PASS,"Actual=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  0.]; Expected=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  0.]"
+Metric_Validation,,perfect: 20 bins: weighted_calibration_error,PASS,Actual=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]; Expected=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Metric_Validation,,perfect: ECE 20 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: row conservation,PASS,
+Metric_Validation,,perfect: target conservation,PASS,
+Metric_Validation,,perfect: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,perfect: empty bin means,PASS,
+Metric_Validation,,perfect: empty bin weights,PASS,
+Metric_Validation,,perfect: MCE,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: ECE metric,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,perfect: metric bounds,PASS,
+Metric_Validation,,completely_wrong: Brier Score,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: Log Loss,PASS,Actual=34.53917619362578; Expected=34.53917619362578
+Metric_Validation,,completely_wrong: calibration bias,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,completely_wrong: 2 bins: sample_count,PASS,Actual=[2 2]; Expected=[2 2]
+Metric_Validation,,completely_wrong: 2 bins: positive_count,PASS,Actual=[2 0]; Expected=[2 0]
+Metric_Validation,,completely_wrong: 2 bins: mean_predicted_probability,PASS,Actual=[0. 1.]; Expected=[0. 1.]
+Metric_Validation,,completely_wrong: 2 bins: observed_positive_rate,PASS,Actual=[1. 0.]; Expected=[1. 0.]
+Metric_Validation,,completely_wrong: 2 bins: absolute_calibration_error,PASS,Actual=[1. 1.]; Expected=[1. 1.]
+Metric_Validation,,completely_wrong: 2 bins: weighted_calibration_error,PASS,Actual=[0.5 0.5]; Expected=[0.5 0.5]
+Metric_Validation,,completely_wrong: ECE 2 bins,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: row conservation,PASS,
+Metric_Validation,,completely_wrong: target conservation,PASS,
+Metric_Validation,,completely_wrong: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: empty bin means,PASS,
+Metric_Validation,,completely_wrong: empty bin weights,PASS,
+Metric_Validation,,completely_wrong: 5 bins: sample_count,PASS,Actual=[2 0 0 0 2]; Expected=[2 0 0 0 2]
+Metric_Validation,,completely_wrong: 5 bins: positive_count,PASS,Actual=[2 0 0 0 0]; Expected=[2 0 0 0 0]
+Metric_Validation,,completely_wrong: 5 bins: mean_predicted_probability,PASS,Actual=[ 0. nan nan nan  1.]; Expected=[ 0. nan nan nan  1.]
+Metric_Validation,,completely_wrong: 5 bins: observed_positive_rate,PASS,Actual=[ 1. nan nan nan  0.]; Expected=[ 1. nan nan nan  0.]
+Metric_Validation,,completely_wrong: 5 bins: absolute_calibration_error,PASS,Actual=[ 1. nan nan nan  1.]; Expected=[ 1. nan nan nan  1.]
+Metric_Validation,,completely_wrong: 5 bins: weighted_calibration_error,PASS,Actual=[0.5 0.  0.  0.  0.5]; Expected=[0.5 0.  0.  0.  0.5]
+Metric_Validation,,completely_wrong: ECE 5 bins,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: row conservation,PASS,
+Metric_Validation,,completely_wrong: target conservation,PASS,
+Metric_Validation,,completely_wrong: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: empty bin means,PASS,
+Metric_Validation,,completely_wrong: empty bin weights,PASS,
+Metric_Validation,,completely_wrong: 10 bins: sample_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 2]; Expected=[2 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,completely_wrong: 10 bins: positive_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 0]; Expected=[2 0 0 0 0 0 0 0 0 0]
+Metric_Validation,,completely_wrong: 10 bins: mean_predicted_probability,PASS,Actual=[ 0. nan nan nan nan nan nan nan nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan  1.]
+Metric_Validation,,completely_wrong: 10 bins: observed_positive_rate,PASS,Actual=[ 1. nan nan nan nan nan nan nan nan  0.]; Expected=[ 1. nan nan nan nan nan nan nan nan  0.]
+Metric_Validation,,completely_wrong: 10 bins: absolute_calibration_error,PASS,Actual=[ 1. nan nan nan nan nan nan nan nan  1.]; Expected=[ 1. nan nan nan nan nan nan nan nan  1.]
+Metric_Validation,,completely_wrong: 10 bins: weighted_calibration_error,PASS,Actual=[0.5 0.  0.  0.  0.  0.  0.  0.  0.  0.5]; Expected=[0.5 0.  0.  0.  0.  0.  0.  0.  0.  0.5]
+Metric_Validation,,completely_wrong: ECE 10 bins,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: row conservation,PASS,
+Metric_Validation,,completely_wrong: target conservation,PASS,
+Metric_Validation,,completely_wrong: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: empty bin means,PASS,
+Metric_Validation,,completely_wrong: empty bin weights,PASS,
+Metric_Validation,,completely_wrong: 20 bins: sample_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]; Expected=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,completely_wrong: 20 bins: positive_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]; Expected=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+Metric_Validation,,completely_wrong: 20 bins: mean_predicted_probability,PASS,"Actual=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]"
+Metric_Validation,,completely_wrong: 20 bins: observed_positive_rate,PASS,"Actual=[ 1. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  0.]; Expected=[ 1. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  0.]"
+Metric_Validation,,completely_wrong: 20 bins: absolute_calibration_error,PASS,"Actual=[ 1. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]; Expected=[ 1. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]"
+Metric_Validation,,completely_wrong: 20 bins: weighted_calibration_error,PASS,"Actual=[0.5 0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+ 0.  0.5]; Expected=[0.5 0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+ 0.  0.5]"
+Metric_Validation,,completely_wrong: ECE 20 bins,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: row conservation,PASS,
+Metric_Validation,,completely_wrong: target conservation,PASS,
+Metric_Validation,,completely_wrong: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: empty bin means,PASS,
+Metric_Validation,,completely_wrong: empty bin weights,PASS,
+Metric_Validation,,completely_wrong: MCE,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: ECE metric,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,completely_wrong: metric bounds,PASS,
+Metric_Validation,,constant_half: Brier Score,PASS,Actual=0.25; Expected=0.25
+Metric_Validation,,constant_half: Log Loss,PASS,Actual=0.6931471805599453; Expected=0.6931471805599453
+Metric_Validation,,constant_half: calibration bias,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,constant_half: 2 bins: sample_count,PASS,Actual=[0 4]; Expected=[0 4]
+Metric_Validation,,constant_half: 2 bins: positive_count,PASS,Actual=[0 2]; Expected=[0 2]
+Metric_Validation,,constant_half: 2 bins: mean_predicted_probability,PASS,Actual=[nan 0.5]; Expected=[nan 0.5]
+Metric_Validation,,constant_half: 2 bins: observed_positive_rate,PASS,Actual=[nan 0.5]; Expected=[nan 0.5]
+Metric_Validation,,constant_half: 2 bins: absolute_calibration_error,PASS,Actual=[nan  0.]; Expected=[nan  0.]
+Metric_Validation,,constant_half: 2 bins: weighted_calibration_error,PASS,Actual=[0. 0.]; Expected=[0. 0.]
+Metric_Validation,,constant_half: ECE 2 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,constant_half: row conservation,PASS,
+Metric_Validation,,constant_half: target conservation,PASS,
+Metric_Validation,,constant_half: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_half: empty bin means,PASS,
+Metric_Validation,,constant_half: empty bin weights,PASS,
+Metric_Validation,,constant_half: 5 bins: sample_count,PASS,Actual=[0 0 4 0 0]; Expected=[0 0 4 0 0]
+Metric_Validation,,constant_half: 5 bins: positive_count,PASS,Actual=[0 0 2 0 0]; Expected=[0 0 2 0 0]
+Metric_Validation,,constant_half: 5 bins: mean_predicted_probability,PASS,Actual=[nan nan 0.5 nan nan]; Expected=[nan nan 0.5 nan nan]
+Metric_Validation,,constant_half: 5 bins: observed_positive_rate,PASS,Actual=[nan nan 0.5 nan nan]; Expected=[nan nan 0.5 nan nan]
+Metric_Validation,,constant_half: 5 bins: absolute_calibration_error,PASS,Actual=[nan nan  0. nan nan]; Expected=[nan nan  0. nan nan]
+Metric_Validation,,constant_half: 5 bins: weighted_calibration_error,PASS,Actual=[0. 0. 0. 0. 0.]; Expected=[0. 0. 0. 0. 0.]
+Metric_Validation,,constant_half: ECE 5 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,constant_half: row conservation,PASS,
+Metric_Validation,,constant_half: target conservation,PASS,
+Metric_Validation,,constant_half: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_half: empty bin means,PASS,
+Metric_Validation,,constant_half: empty bin weights,PASS,
+Metric_Validation,,constant_half: 10 bins: sample_count,PASS,Actual=[0 0 0 0 0 4 0 0 0 0]; Expected=[0 0 0 0 0 4 0 0 0 0]
+Metric_Validation,,constant_half: 10 bins: positive_count,PASS,Actual=[0 0 0 0 0 2 0 0 0 0]; Expected=[0 0 0 0 0 2 0 0 0 0]
+Metric_Validation,,constant_half: 10 bins: mean_predicted_probability,PASS,Actual=[nan nan nan nan nan 0.5 nan nan nan nan]; Expected=[nan nan nan nan nan 0.5 nan nan nan nan]
+Metric_Validation,,constant_half: 10 bins: observed_positive_rate,PASS,Actual=[nan nan nan nan nan 0.5 nan nan nan nan]; Expected=[nan nan nan nan nan 0.5 nan nan nan nan]
+Metric_Validation,,constant_half: 10 bins: absolute_calibration_error,PASS,Actual=[nan nan nan nan nan  0. nan nan nan nan]; Expected=[nan nan nan nan nan  0. nan nan nan nan]
+Metric_Validation,,constant_half: 10 bins: weighted_calibration_error,PASS,Actual=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]; Expected=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Metric_Validation,,constant_half: ECE 10 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,constant_half: row conservation,PASS,
+Metric_Validation,,constant_half: target conservation,PASS,
+Metric_Validation,,constant_half: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_half: empty bin means,PASS,
+Metric_Validation,,constant_half: empty bin weights,PASS,
+Metric_Validation,,constant_half: 20 bins: sample_count,PASS,Actual=[0 0 0 0 0 0 0 0 0 0 4 0 0 0 0 0 0 0 0 0]; Expected=[0 0 0 0 0 0 0 0 0 0 4 0 0 0 0 0 0 0 0 0]
+Metric_Validation,,constant_half: 20 bins: positive_count,PASS,Actual=[0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0]; Expected=[0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0]
+Metric_Validation,,constant_half: 20 bins: mean_predicted_probability,PASS,"Actual=[nan nan nan nan nan nan nan nan nan nan 0.5 nan nan nan nan nan nan nan
+ nan nan]; Expected=[nan nan nan nan nan nan nan nan nan nan 0.5 nan nan nan nan nan nan nan
+ nan nan]"
+Metric_Validation,,constant_half: 20 bins: observed_positive_rate,PASS,"Actual=[nan nan nan nan nan nan nan nan nan nan 0.5 nan nan nan nan nan nan nan
+ nan nan]; Expected=[nan nan nan nan nan nan nan nan nan nan 0.5 nan nan nan nan nan nan nan
+ nan nan]"
+Metric_Validation,,constant_half: 20 bins: absolute_calibration_error,PASS,"Actual=[nan nan nan nan nan nan nan nan nan nan  0. nan nan nan nan nan nan nan
+ nan nan]; Expected=[nan nan nan nan nan nan nan nan nan nan  0. nan nan nan nan nan nan nan
+ nan nan]"
+Metric_Validation,,constant_half: 20 bins: weighted_calibration_error,PASS,Actual=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]; Expected=[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+Metric_Validation,,constant_half: ECE 20 bins,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,constant_half: row conservation,PASS,
+Metric_Validation,,constant_half: target conservation,PASS,
+Metric_Validation,,constant_half: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_half: empty bin means,PASS,
+Metric_Validation,,constant_half: empty bin weights,PASS,
+Metric_Validation,,constant_half: MCE,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,constant_half: ECE metric,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,constant_half: metric bounds,PASS,
+Metric_Validation,,constant_low: Brier Score,PASS,Actual=0.21000000000000002; Expected=0.21000000000000002
+Metric_Validation,,constant_low: Log Loss,PASS,Actual=0.6546666599918811; Expected=0.6546666599918811
+Metric_Validation,,constant_low: calibration bias,PASS,Actual=-0.15; Expected=-0.15
+Metric_Validation,,constant_low: 2 bins: sample_count,PASS,Actual=[4 0]; Expected=[4 0]
+Metric_Validation,,constant_low: 2 bins: positive_count,PASS,Actual=[1 0]; Expected=[1 0]
+Metric_Validation,,constant_low: 2 bins: mean_predicted_probability,PASS,Actual=[0.1 nan]; Expected=[0.1 nan]
+Metric_Validation,,constant_low: 2 bins: observed_positive_rate,PASS,Actual=[0.25  nan]; Expected=[0.25  nan]
+Metric_Validation,,constant_low: 2 bins: absolute_calibration_error,PASS,Actual=[0.15  nan]; Expected=[0.15  nan]
+Metric_Validation,,constant_low: 2 bins: weighted_calibration_error,PASS,Actual=[0.15 0.  ]; Expected=[0.15 0.  ]
+Metric_Validation,,constant_low: ECE 2 bins,PASS,Actual=0.15; Expected=0.15
+Metric_Validation,,constant_low: row conservation,PASS,
+Metric_Validation,,constant_low: target conservation,PASS,
+Metric_Validation,,constant_low: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_low: empty bin means,PASS,
+Metric_Validation,,constant_low: empty bin weights,PASS,
+Metric_Validation,,constant_low: 5 bins: sample_count,PASS,Actual=[4 0 0 0 0]; Expected=[4 0 0 0 0]
+Metric_Validation,,constant_low: 5 bins: positive_count,PASS,Actual=[1 0 0 0 0]; Expected=[1 0 0 0 0]
+Metric_Validation,,constant_low: 5 bins: mean_predicted_probability,PASS,Actual=[0.1 nan nan nan nan]; Expected=[0.1 nan nan nan nan]
+Metric_Validation,,constant_low: 5 bins: observed_positive_rate,PASS,Actual=[0.25  nan  nan  nan  nan]; Expected=[0.25  nan  nan  nan  nan]
+Metric_Validation,,constant_low: 5 bins: absolute_calibration_error,PASS,Actual=[0.15  nan  nan  nan  nan]; Expected=[0.15  nan  nan  nan  nan]
+Metric_Validation,,constant_low: 5 bins: weighted_calibration_error,PASS,Actual=[0.15 0.   0.   0.   0.  ]; Expected=[0.15 0.   0.   0.   0.  ]
+Metric_Validation,,constant_low: ECE 5 bins,PASS,Actual=0.15; Expected=0.15
+Metric_Validation,,constant_low: row conservation,PASS,
+Metric_Validation,,constant_low: target conservation,PASS,
+Metric_Validation,,constant_low: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_low: empty bin means,PASS,
+Metric_Validation,,constant_low: empty bin weights,PASS,
+Metric_Validation,,constant_low: 10 bins: sample_count,PASS,Actual=[0 4 0 0 0 0 0 0 0 0]; Expected=[0 4 0 0 0 0 0 0 0 0]
+Metric_Validation,,constant_low: 10 bins: positive_count,PASS,Actual=[0 1 0 0 0 0 0 0 0 0]; Expected=[0 1 0 0 0 0 0 0 0 0]
+Metric_Validation,,constant_low: 10 bins: mean_predicted_probability,PASS,Actual=[nan 0.1 nan nan nan nan nan nan nan nan]; Expected=[nan 0.1 nan nan nan nan nan nan nan nan]
+Metric_Validation,,constant_low: 10 bins: observed_positive_rate,PASS,Actual=[ nan 0.25  nan  nan  nan  nan  nan  nan  nan  nan]; Expected=[ nan 0.25  nan  nan  nan  nan  nan  nan  nan  nan]
+Metric_Validation,,constant_low: 10 bins: absolute_calibration_error,PASS,Actual=[ nan 0.15  nan  nan  nan  nan  nan  nan  nan  nan]; Expected=[ nan 0.15  nan  nan  nan  nan  nan  nan  nan  nan]
+Metric_Validation,,constant_low: 10 bins: weighted_calibration_error,PASS,Actual=[0.   0.15 0.   0.   0.   0.   0.   0.   0.   0.  ]; Expected=[0.   0.15 0.   0.   0.   0.   0.   0.   0.   0.  ]
+Metric_Validation,,constant_low: ECE 10 bins,PASS,Actual=0.15; Expected=0.15
+Metric_Validation,,constant_low: row conservation,PASS,
+Metric_Validation,,constant_low: target conservation,PASS,
+Metric_Validation,,constant_low: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_low: empty bin means,PASS,
+Metric_Validation,,constant_low: empty bin weights,PASS,
+Metric_Validation,,constant_low: 20 bins: sample_count,PASS,Actual=[0 0 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]; Expected=[0 0 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+Metric_Validation,,constant_low: 20 bins: positive_count,PASS,Actual=[0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]; Expected=[0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+Metric_Validation,,constant_low: 20 bins: mean_predicted_probability,PASS,"Actual=[nan nan 0.1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan nan]; Expected=[nan nan 0.1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan nan]"
+Metric_Validation,,constant_low: 20 bins: observed_positive_rate,PASS,"Actual=[ nan  nan 0.25  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan
+  nan  nan  nan  nan  nan  nan]; Expected=[ nan  nan 0.25  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan
+  nan  nan  nan  nan  nan  nan]"
+Metric_Validation,,constant_low: 20 bins: absolute_calibration_error,PASS,"Actual=[ nan  nan 0.15  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan
+  nan  nan  nan  nan  nan  nan]; Expected=[ nan  nan 0.15  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan  nan
+  nan  nan  nan  nan  nan  nan]"
+Metric_Validation,,constant_low: 20 bins: weighted_calibration_error,PASS,"Actual=[0.   0.   0.15 0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.
+ 0.   0.   0.   0.   0.   0.  ]; Expected=[0.   0.   0.15 0.   0.   0.   0.   0.   0.   0.   0.   0.   0.   0.
+ 0.   0.   0.   0.   0.   0.  ]"
+Metric_Validation,,constant_low: ECE 20 bins,PASS,Actual=0.15; Expected=0.15
+Metric_Validation,,constant_low: row conservation,PASS,
+Metric_Validation,,constant_low: target conservation,PASS,
+Metric_Validation,,constant_low: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,constant_low: empty bin means,PASS,
+Metric_Validation,,constant_low: empty bin weights,PASS,
+Metric_Validation,,constant_low: MCE,PASS,Actual=0.15; Expected=0.15
+Metric_Validation,,constant_low: ECE metric,PASS,Actual=0.15; Expected=0.15
+Metric_Validation,,constant_low: metric bounds,PASS,
+Metric_Validation,,bin_boundaries: Brier Score,PASS,Actual=0.35000000000000003; Expected=0.35000000000000003
+Metric_Validation,,bin_boundaries: Log Loss,PASS,Actual=3.8600922135641653; Expected=3.8600922135641653
+Metric_Validation,,bin_boundaries: calibration bias,PASS,Actual=0.04545454545454558; Expected=0.04545454545454558
+Metric_Validation,,bin_boundaries: 2 bins: sample_count,PASS,Actual=[5 6]; Expected=[5 6]
+Metric_Validation,,bin_boundaries: 2 bins: positive_count,PASS,Actual=[2 3]; Expected=[2 3]
+Metric_Validation,,bin_boundaries: 2 bins: mean_predicted_probability,PASS,Actual=[0.2  0.75]; Expected=[0.2  0.75]
+Metric_Validation,,bin_boundaries: 2 bins: observed_positive_rate,PASS,Actual=[0.4 0.5]; Expected=[0.4 0.5]
+Metric_Validation,,bin_boundaries: 2 bins: absolute_calibration_error,PASS,Actual=[0.2  0.25]; Expected=[0.2  0.25]
+Metric_Validation,,bin_boundaries: 2 bins: weighted_calibration_error,PASS,Actual=[0.09090909 0.13636364]; Expected=[0.09090909 0.13636364]
+Metric_Validation,,bin_boundaries: ECE 2 bins,PASS,Actual=0.22727272727272727; Expected=0.22727272727272727
+Metric_Validation,,bin_boundaries: row conservation,PASS,
+Metric_Validation,,bin_boundaries: target conservation,PASS,
+Metric_Validation,,bin_boundaries: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,bin_boundaries: empty bin means,PASS,
+Metric_Validation,,bin_boundaries: empty bin weights,PASS,
+Metric_Validation,,bin_boundaries: 5 bins: sample_count,PASS,Actual=[2 2 2 2 3]; Expected=[2 2 2 2 3]
+Metric_Validation,,bin_boundaries: 5 bins: positive_count,PASS,Actual=[1 1 1 1 1]; Expected=[1 1 1 1 1]
+Metric_Validation,,bin_boundaries: 5 bins: mean_predicted_probability,PASS,Actual=[0.05 0.25 0.45 0.65 0.9 ]; Expected=[0.05 0.25 0.45 0.65 0.9 ]
+Metric_Validation,,bin_boundaries: 5 bins: observed_positive_rate,PASS,Actual=[0.5        0.5        0.5        0.5        0.33333333]; Expected=[0.5        0.5        0.5        0.5        0.33333333]
+Metric_Validation,,bin_boundaries: 5 bins: absolute_calibration_error,PASS,Actual=[0.45       0.25       0.05       0.15       0.56666667]; Expected=[0.45       0.25       0.05       0.15       0.56666667]
+Metric_Validation,,bin_boundaries: 5 bins: weighted_calibration_error,PASS,Actual=[0.08181818 0.04545455 0.00909091 0.02727273 0.15454545]; Expected=[0.08181818 0.04545455 0.00909091 0.02727273 0.15454545]
+Metric_Validation,,bin_boundaries: ECE 5 bins,PASS,Actual=0.31818181818181823; Expected=0.31818181818181823
+Metric_Validation,,bin_boundaries: row conservation,PASS,
+Metric_Validation,,bin_boundaries: target conservation,PASS,
+Metric_Validation,,bin_boundaries: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,bin_boundaries: empty bin means,PASS,
+Metric_Validation,,bin_boundaries: empty bin weights,PASS,
+Metric_Validation,,bin_boundaries: 10 bins: sample_count,PASS,Actual=[1 1 1 1 1 1 1 1 1 2]; Expected=[1 1 1 1 1 1 1 1 1 2]
+Metric_Validation,,bin_boundaries: 10 bins: positive_count,PASS,Actual=[0 1 0 1 0 1 0 1 0 1]; Expected=[0 1 0 1 0 1 0 1 0 1]
+Metric_Validation,,bin_boundaries: 10 bins: mean_predicted_probability,PASS,Actual=[0.   0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.95]; Expected=[0.   0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.95]
+Metric_Validation,,bin_boundaries: 10 bins: observed_positive_rate,PASS,Actual=[0.  1.  0.  1.  0.  1.  0.  1.  0.  0.5]; Expected=[0.  1.  0.  1.  0.  1.  0.  1.  0.  0.5]
+Metric_Validation,,bin_boundaries: 10 bins: absolute_calibration_error,PASS,Actual=[0.   0.9  0.2  0.7  0.4  0.5  0.6  0.3  0.8  0.45]; Expected=[0.   0.9  0.2  0.7  0.4  0.5  0.6  0.3  0.8  0.45]
+Metric_Validation,,bin_boundaries: 10 bins: weighted_calibration_error,PASS,"Actual=[0.         0.08181818 0.01818182 0.06363636 0.03636364 0.04545455
+ 0.05454545 0.02727273 0.07272727 0.08181818]; Expected=[0.         0.08181818 0.01818182 0.06363636 0.03636364 0.04545455
+ 0.05454545 0.02727273 0.07272727 0.08181818]"
+Metric_Validation,,bin_boundaries: ECE 10 bins,PASS,Actual=0.4818181818181818; Expected=0.4818181818181818
+Metric_Validation,,bin_boundaries: row conservation,PASS,
+Metric_Validation,,bin_boundaries: target conservation,PASS,
+Metric_Validation,,bin_boundaries: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,bin_boundaries: empty bin means,PASS,
+Metric_Validation,,bin_boundaries: empty bin weights,PASS,
+Metric_Validation,,bin_boundaries: 20 bins: sample_count,PASS,Actual=[1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 1]; Expected=[1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 1]
+Metric_Validation,,bin_boundaries: 20 bins: positive_count,PASS,Actual=[0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0]; Expected=[0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0]
+Metric_Validation,,bin_boundaries: 20 bins: mean_predicted_probability,PASS,"Actual=[0.  nan 0.1 nan 0.2 nan 0.3 nan 0.4 nan 0.5 nan 0.6 nan 0.7 nan 0.8 nan
+ 0.9 1. ]; Expected=[0.  nan 0.1 nan 0.2 nan 0.3 nan 0.4 nan 0.5 nan 0.6 nan 0.7 nan 0.8 nan
+ 0.9 1. ]"
+Metric_Validation,,bin_boundaries: 20 bins: observed_positive_rate,PASS,"Actual=[ 0. nan  1. nan  0. nan  1. nan  0. nan  1. nan  0. nan  1. nan  0. nan
+  1.  0.]; Expected=[ 0. nan  1. nan  0. nan  1. nan  0. nan  1. nan  0. nan  1. nan  0. nan
+  1.  0.]"
+Metric_Validation,,bin_boundaries: 20 bins: absolute_calibration_error,PASS,"Actual=[0.  nan 0.9 nan 0.2 nan 0.7 nan 0.4 nan 0.5 nan 0.6 nan 0.3 nan 0.8 nan
+ 0.1 1. ]; Expected=[0.  nan 0.9 nan 0.2 nan 0.7 nan 0.4 nan 0.5 nan 0.6 nan 0.3 nan 0.8 nan
+ 0.1 1. ]"
+Metric_Validation,,bin_boundaries: 20 bins: weighted_calibration_error,PASS,"Actual=[0.         0.         0.08181818 0.         0.01818182 0.
+ 0.06363636 0.         0.03636364 0.         0.04545455 0.
+ 0.05454545 0.         0.02727273 0.         0.07272727 0.
+ 0.00909091 0.09090909]; Expected=[0.         0.         0.08181818 0.         0.01818182 0.
+ 0.06363636 0.         0.03636364 0.         0.04545455 0.
+ 0.05454545 0.         0.02727273 0.         0.07272727 0.
+ 0.00909091 0.09090909]"
+Metric_Validation,,bin_boundaries: ECE 20 bins,PASS,Actual=0.5; Expected=0.5
+Metric_Validation,,bin_boundaries: row conservation,PASS,
+Metric_Validation,,bin_boundaries: target conservation,PASS,
+Metric_Validation,,bin_boundaries: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,bin_boundaries: empty bin means,PASS,
+Metric_Validation,,bin_boundaries: empty bin weights,PASS,
+Metric_Validation,,bin_boundaries: MCE,PASS,Actual=0.9; Expected=0.9
+Metric_Validation,,bin_boundaries: ECE metric,PASS,Actual=0.4818181818181818; Expected=0.4818181818181818
+Metric_Validation,,bin_boundaries: metric bounds,PASS,
+Metric_Validation,,empty_bins: Brier Score,PASS,Actual=0.00025000000000000033; Expected=0.0002500000000000002
+Metric_Validation,,empty_bins: Log Loss,PASS,Actual=0.015126521585510458; Expected=0.015126521585510451
+Metric_Validation,,empty_bins: calibration bias,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,empty_bins: 2 bins: sample_count,PASS,Actual=[2 2]; Expected=[2 2]
+Metric_Validation,,empty_bins: 2 bins: positive_count,PASS,Actual=[0 2]; Expected=[0 2]
+Metric_Validation,,empty_bins: 2 bins: mean_predicted_probability,PASS,Actual=[0.015 0.985]; Expected=[0.015 0.985]
+Metric_Validation,,empty_bins: 2 bins: observed_positive_rate,PASS,Actual=[0. 1.]; Expected=[0. 1.]
+Metric_Validation,,empty_bins: 2 bins: absolute_calibration_error,PASS,Actual=[0.015 0.015]; Expected=[0.015 0.015]
+Metric_Validation,,empty_bins: 2 bins: weighted_calibration_error,PASS,Actual=[0.0075 0.0075]; Expected=[0.0075 0.0075]
+Metric_Validation,,empty_bins: ECE 2 bins,PASS,Actual=0.015000000000000006; Expected=0.015000000000000006
+Metric_Validation,,empty_bins: row conservation,PASS,
+Metric_Validation,,empty_bins: target conservation,PASS,
+Metric_Validation,,empty_bins: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,empty_bins: empty bin means,PASS,
+Metric_Validation,,empty_bins: empty bin weights,PASS,
+Metric_Validation,,empty_bins: 5 bins: sample_count,PASS,Actual=[2 0 0 0 2]; Expected=[2 0 0 0 2]
+Metric_Validation,,empty_bins: 5 bins: positive_count,PASS,Actual=[0 0 0 0 2]; Expected=[0 0 0 0 2]
+Metric_Validation,,empty_bins: 5 bins: mean_predicted_probability,PASS,Actual=[0.015   nan   nan   nan 0.985]; Expected=[0.015   nan   nan   nan 0.985]
+Metric_Validation,,empty_bins: 5 bins: observed_positive_rate,PASS,Actual=[ 0. nan nan nan  1.]; Expected=[ 0. nan nan nan  1.]
+Metric_Validation,,empty_bins: 5 bins: absolute_calibration_error,PASS,Actual=[0.015   nan   nan   nan 0.015]; Expected=[0.015   nan   nan   nan 0.015]
+Metric_Validation,,empty_bins: 5 bins: weighted_calibration_error,PASS,Actual=[0.0075 0.     0.     0.     0.0075]; Expected=[0.0075 0.     0.     0.     0.0075]
+Metric_Validation,,empty_bins: ECE 5 bins,PASS,Actual=0.015000000000000006; Expected=0.015000000000000006
+Metric_Validation,,empty_bins: row conservation,PASS,
+Metric_Validation,,empty_bins: target conservation,PASS,
+Metric_Validation,,empty_bins: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,empty_bins: empty bin means,PASS,
+Metric_Validation,,empty_bins: empty bin weights,PASS,
+Metric_Validation,,empty_bins: 10 bins: sample_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 2]; Expected=[2 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,empty_bins: 10 bins: positive_count,PASS,Actual=[0 0 0 0 0 0 0 0 0 2]; Expected=[0 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,empty_bins: 10 bins: mean_predicted_probability,PASS,Actual=[0.015   nan   nan   nan   nan   nan   nan   nan   nan 0.985]; Expected=[0.015   nan   nan   nan   nan   nan   nan   nan   nan 0.985]
+Metric_Validation,,empty_bins: 10 bins: observed_positive_rate,PASS,Actual=[ 0. nan nan nan nan nan nan nan nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan  1.]
+Metric_Validation,,empty_bins: 10 bins: absolute_calibration_error,PASS,Actual=[0.015   nan   nan   nan   nan   nan   nan   nan   nan 0.015]; Expected=[0.015   nan   nan   nan   nan   nan   nan   nan   nan 0.015]
+Metric_Validation,,empty_bins: 10 bins: weighted_calibration_error,PASS,Actual=[0.0075 0.     0.     0.     0.     0.     0.     0.     0.     0.0075]; Expected=[0.0075 0.     0.     0.     0.     0.     0.     0.     0.     0.0075]
+Metric_Validation,,empty_bins: ECE 10 bins,PASS,Actual=0.015000000000000006; Expected=0.015000000000000006
+Metric_Validation,,empty_bins: row conservation,PASS,
+Metric_Validation,,empty_bins: target conservation,PASS,
+Metric_Validation,,empty_bins: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,empty_bins: empty bin means,PASS,
+Metric_Validation,,empty_bins: empty bin weights,PASS,
+Metric_Validation,,empty_bins: 20 bins: sample_count,PASS,Actual=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]; Expected=[2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,empty_bins: 20 bins: positive_count,PASS,Actual=[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]; Expected=[0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2]
+Metric_Validation,,empty_bins: 20 bins: mean_predicted_probability,PASS,"Actual=[0.015   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan
+   nan   nan   nan   nan   nan   nan   nan 0.985]; Expected=[0.015   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan
+   nan   nan   nan   nan   nan   nan   nan 0.985]"
+Metric_Validation,,empty_bins: 20 bins: observed_positive_rate,PASS,"Actual=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]; Expected=[ 0. nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan
+ nan  1.]"
+Metric_Validation,,empty_bins: 20 bins: absolute_calibration_error,PASS,"Actual=[0.015   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan
+   nan   nan   nan   nan   nan   nan   nan 0.015]; Expected=[0.015   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan   nan
+   nan   nan   nan   nan   nan   nan   nan 0.015]"
+Metric_Validation,,empty_bins: 20 bins: weighted_calibration_error,PASS,"Actual=[0.0075 0.     0.     0.     0.     0.     0.     0.     0.     0.
+ 0.     0.     0.     0.     0.     0.     0.     0.     0.     0.0075]; Expected=[0.0075 0.     0.     0.     0.     0.     0.     0.     0.     0.
+ 0.     0.     0.     0.     0.     0.     0.     0.     0.     0.0075]"
+Metric_Validation,,empty_bins: ECE 20 bins,PASS,Actual=0.015000000000000006; Expected=0.015000000000000006
+Metric_Validation,,empty_bins: row conservation,PASS,
+Metric_Validation,,empty_bins: target conservation,PASS,
+Metric_Validation,,empty_bins: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,empty_bins: empty bin means,PASS,
+Metric_Validation,,empty_bins: empty bin weights,PASS,
+Metric_Validation,,empty_bins: MCE,PASS,Actual=0.015000000000000013; Expected=0.015000000000000013
+Metric_Validation,,empty_bins: ECE metric,PASS,Actual=0.015000000000000006; Expected=0.015000000000000006
+Metric_Validation,,empty_bins: metric bounds,PASS,
+Metric_Validation,,random_prevalence_0.05: Brier Score,PASS,Actual=0.3278144141873669; Expected=0.3278144141873669
+Metric_Validation,,random_prevalence_0.05: Log Loss,PASS,Actual=0.9900322344258073; Expected=0.9900322344258073
+Metric_Validation,,random_prevalence_0.05: calibration bias,PASS,Actual=0.4407228305425506; Expected=0.4407228305425506
+Metric_Validation,,random_prevalence_0.05: 2 bins: sample_count,PASS,Actual=[1015  985]; Expected=[1015  985]
+Metric_Validation,,random_prevalence_0.05: 2 bins: positive_count,PASS,Actual=[49 56]; Expected=[49 56]
+Metric_Validation,,random_prevalence_0.05: 2 bins: mean_predicted_probability,PASS,Actual=[0.24639743 0.74756576]; Expected=[0.24639743 0.74756576]
+Metric_Validation,,random_prevalence_0.05: 2 bins: observed_positive_rate,PASS,Actual=[0.04827586 0.05685279]; Expected=[0.04827586 0.05685279]
+Metric_Validation,,random_prevalence_0.05: 2 bins: absolute_calibration_error,PASS,Actual=[0.19812157 0.69071297]; Expected=[0.19812157 0.69071297]
+Metric_Validation,,random_prevalence_0.05: 2 bins: weighted_calibration_error,PASS,Actual=[0.1005467  0.34017614]; Expected=[0.1005467  0.34017614]
+Metric_Validation,,random_prevalence_0.05: ECE 2 bins,PASS,Actual=0.4407228305425509; Expected=0.4407228305425507
+Metric_Validation,,random_prevalence_0.05: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.05: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.05: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.05: 5 bins: sample_count,PASS,Actual=[417 400 409 383 391]; Expected=[417 400 409 383 391]
+Metric_Validation,,random_prevalence_0.05: 5 bins: positive_count,PASS,Actual=[22 18 27 19 19]; Expected=[22 18 27 19 19]
+Metric_Validation,,random_prevalence_0.05: 5 bins: mean_predicted_probability,PASS,Actual=[0.09882703 0.29931752 0.50154808 0.69942551 0.90152084]; Expected=[0.09882703 0.29931752 0.50154808 0.69942551 0.90152084]
+Metric_Validation,,random_prevalence_0.05: 5 bins: observed_positive_rate,PASS,Actual=[0.05275779 0.045      0.06601467 0.04960836 0.04859335]; Expected=[0.05275779 0.045      0.06601467 0.04960836 0.04859335]
+Metric_Validation,,random_prevalence_0.05: 5 bins: absolute_calibration_error,PASS,Actual=[0.04606923 0.25431752 0.43553341 0.64981716 0.85292749]; Expected=[0.04606923 0.25431752 0.43553341 0.64981716 0.85292749]
+Metric_Validation,,random_prevalence_0.05: 5 bins: weighted_calibration_error,PASS,Actual=[0.00960544 0.0508635  0.08906658 0.12443999 0.16674732]; Expected=[0.00960544 0.0508635  0.08906658 0.12443999 0.16674732]
+Metric_Validation,,random_prevalence_0.05: ECE 5 bins,PASS,Actual=0.44072283054255074; Expected=0.4407228305425507
+Metric_Validation,,random_prevalence_0.05: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.05: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.05: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.05: 10 bins: sample_count,PASS,Actual=[220 197 204 196 198 211 196 187 191 200]; Expected=[220 197 204 196 198 211 196 187 191 200]
+Metric_Validation,,random_prevalence_0.05: 10 bins: positive_count,PASS,Actual=[11 11 11  7  9 18 10  9  5 14]; Expected=[11 11 11  7  9 18 10  9  5 14]
+Metric_Validation,,random_prevalence_0.05: 10 bins: mean_predicted_probability,PASS,"Actual=[0.05280695 0.15022001 0.25193487 0.34863415 0.45028037 0.54965712
+ 0.65122028 0.74995078 0.84920099 0.95148629]; Expected=[0.05280695 0.15022001 0.25193487 0.34863415 0.45028037 0.54965712
+ 0.65122028 0.74995078 0.84920099 0.95148629]"
+Metric_Validation,,random_prevalence_0.05: 10 bins: observed_positive_rate,PASS,"Actual=[0.05       0.05583756 0.05392157 0.03571429 0.04545455 0.08530806
+ 0.05102041 0.04812834 0.02617801 0.07      ]; Expected=[0.05       0.05583756 0.05392157 0.03571429 0.04545455 0.08530806
+ 0.05102041 0.04812834 0.02617801 0.07      ]"
+Metric_Validation,,random_prevalence_0.05: 10 bins: absolute_calibration_error,PASS,"Actual=[0.00280695 0.09438245 0.1980133  0.31291986 0.40482583 0.46434907
+ 0.60019987 0.70182243 0.82302298 0.88148629]; Expected=[0.00280695 0.09438245 0.1980133  0.31291986 0.40482583 0.46434907
+ 0.60019987 0.70182243 0.82302298 0.88148629]"
+Metric_Validation,,random_prevalence_0.05: 10 bins: weighted_calibration_error,PASS,"Actual=[0.00030876 0.00929667 0.02019736 0.03066615 0.04007776 0.04898883
+ 0.05881959 0.0656204  0.07859869 0.08814863]; Expected=[0.00030876 0.00929667 0.02019736 0.03066615 0.04007776 0.04898883
+ 0.05881959 0.0656204  0.07859869 0.08814863]"
+Metric_Validation,,random_prevalence_0.05: ECE 10 bins,PASS,Actual=0.4407228305425506; Expected=0.4407228305425507
+Metric_Validation,,random_prevalence_0.05: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.05: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.05: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.05: 20 bins: sample_count,PASS,"Actual=[104 116  97 100  97 107 107  89 102  96 106 105  95 101  88  99  93  98
+ 100 100]; Expected=[104 116  97 100  97 107 107  89 102  96 106 105  95 101  88  99  93  98
+ 100 100]"
+Metric_Validation,,random_prevalence_0.05: 20 bins: positive_count,PASS,Actual=[8 3 5 6 8 3 3 4 5 4 9 9 3 7 5 4 2 3 8 6]; Expected=[8 3 5 6 8 3 3 4 5 4 9 9 3 7 5 4 2 3 8 6]
+Metric_Validation,,random_prevalence_0.05: 20 bins: mean_predicted_probability,PASS,"Actual=[0.02637472 0.0765048  0.12508743 0.17459861 0.22625351 0.27521611
+ 0.32660436 0.37511939 0.42665695 0.47538026 0.52401031 0.57554819
+ 0.62481028 0.67606137 0.72343896 0.77351684 0.82328918 0.87379076
+ 0.92731329 0.9756593 ]; Expected=[0.02637472 0.0765048  0.12508743 0.17459861 0.22625351 0.27521611
+ 0.32660436 0.37511939 0.42665695 0.47538026 0.52401031 0.57554819
+ 0.62481028 0.67606137 0.72343896 0.77351684 0.82328918 0.87379076
+ 0.92731329 0.9756593 ]"
+Metric_Validation,,random_prevalence_0.05: 20 bins: observed_positive_rate,PASS,"Actual=[0.07692308 0.02586207 0.05154639 0.06       0.08247423 0.02803738
+ 0.02803738 0.04494382 0.04901961 0.04166667 0.08490566 0.08571429
+ 0.03157895 0.06930693 0.05681818 0.04040404 0.02150538 0.03061224
+ 0.08       0.06      ]; Expected=[0.07692308 0.02586207 0.05154639 0.06       0.08247423 0.02803738
+ 0.02803738 0.04494382 0.04901961 0.04166667 0.08490566 0.08571429
+ 0.03157895 0.06930693 0.05681818 0.04040404 0.02150538 0.03061224
+ 0.08       0.06      ]"
+Metric_Validation,,random_prevalence_0.05: 20 bins: absolute_calibration_error,PASS,"Actual=[0.05054835 0.05064273 0.07354104 0.11459861 0.14377928 0.24717873
+ 0.29856698 0.33017557 0.37763734 0.43371359 0.43910465 0.48983391
+ 0.59323133 0.60675444 0.66662077 0.7331128  0.8017838  0.84317852
+ 0.84731329 0.9156593 ]; Expected=[0.05054835 0.05064273 0.07354104 0.11459861 0.14377928 0.24717873
+ 0.29856698 0.33017557 0.37763734 0.43371359 0.43910465 0.48983391
+ 0.59323133 0.60675444 0.66662077 0.7331128  0.8017838  0.84317852
+ 0.84731329 0.9156593 ]"
+Metric_Validation,,random_prevalence_0.05: 20 bins: weighted_calibration_error,PASS,"Actual=[0.00262851 0.00293728 0.00356674 0.00572993 0.0069733  0.01322406
+ 0.01597333 0.01469281 0.0192595  0.02081825 0.02327255 0.02571628
+ 0.02817849 0.0306411  0.02933131 0.03628908 0.03728295 0.04131575
+ 0.04236566 0.04578296]; Expected=[0.00262851 0.00293728 0.00356674 0.00572993 0.0069733  0.01322406
+ 0.01597333 0.01469281 0.0192595  0.02081825 0.02327255 0.02571628
+ 0.02817849 0.0306411  0.02933131 0.03628908 0.03728295 0.04131575
+ 0.04236566 0.04578296]"
+Metric_Validation,,random_prevalence_0.05: ECE 20 bins,PASS,Actual=0.4459798591687197; Expected=0.4459798591687197
+Metric_Validation,,random_prevalence_0.05: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.05: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.05: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.05: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.05: MCE,PASS,Actual=0.8814862946056645; Expected=0.8814862946056647
+Metric_Validation,,random_prevalence_0.05: ECE metric,PASS,Actual=0.4407228305425506; Expected=0.4407228305425507
+Metric_Validation,,random_prevalence_0.05: metric bounds,PASS,
+Metric_Validation,,random_prevalence_0.1: Brier Score,PASS,Actual=0.32947706838270924; Expected=0.32947706838270924
+Metric_Validation,,random_prevalence_0.1: Log Loss,PASS,Actual=0.9932789688280294; Expected=0.9932789688280294
+Metric_Validation,,random_prevalence_0.1: calibration bias,PASS,Actual=0.41405366728583143; Expected=0.41405366728583143
+Metric_Validation,,random_prevalence_0.1: 2 bins: sample_count,PASS,Actual=[ 996 1004]; Expected=[ 996 1004]
+Metric_Validation,,random_prevalence_0.1: 2 bins: positive_count,PASS,Actual=[83 87]; Expected=[83 87]
+Metric_Validation,,random_prevalence_0.1: 2 bins: mean_predicted_probability,PASS,Actual=[0.24881785 0.74729558]; Expected=[0.24881785 0.74729558]
+Metric_Validation,,random_prevalence_0.1: 2 bins: observed_positive_rate,PASS,Actual=[0.08333333 0.08665339]; Expected=[0.08333333 0.08665339]
+Metric_Validation,,random_prevalence_0.1: 2 bins: absolute_calibration_error,PASS,Actual=[0.16548451 0.66064219]; Expected=[0.16548451 0.66064219]
+Metric_Validation,,random_prevalence_0.1: 2 bins: weighted_calibration_error,PASS,Actual=[0.08241129 0.33164238]; Expected=[0.08241129 0.33164238]
+Metric_Validation,,random_prevalence_0.1: ECE 2 bins,PASS,Actual=0.4140536672858317; Expected=0.4140536672858315
+Metric_Validation,,random_prevalence_0.1: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.1: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.1: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.1: 5 bins: sample_count,PASS,Actual=[401 406 400 397 396]; Expected=[401 406 400 397 396]
+Metric_Validation,,random_prevalence_0.1: 5 bins: positive_count,PASS,Actual=[30 40 30 27 43]; Expected=[30 40 30 27 43]
+Metric_Validation,,random_prevalence_0.1: 5 bins: mean_predicted_probability,PASS,Actual=[0.09961419 0.30306219 0.50192608 0.69811142 0.90201547]; Expected=[0.09961419 0.30306219 0.50192608 0.69811142 0.90201547]
+Metric_Validation,,random_prevalence_0.1: 5 bins: observed_positive_rate,PASS,Actual=[0.07481297 0.09852217 0.075      0.06801008 0.10858586]; Expected=[0.07481297 0.09852217 0.075      0.06801008 0.10858586]
+Metric_Validation,,random_prevalence_0.1: 5 bins: absolute_calibration_error,PASS,Actual=[0.02480123 0.20454002 0.42692608 0.63010134 0.79342961]; Expected=[0.02480123 0.20454002 0.42692608 0.63010134 0.79342961]
+Metric_Validation,,random_prevalence_0.1: 5 bins: weighted_calibration_error,PASS,Actual=[0.00497265 0.04152162 0.08538522 0.12507512 0.15709906]; Expected=[0.00497265 0.04152162 0.08538522 0.12507512 0.15709906]
+Metric_Validation,,random_prevalence_0.1: ECE 5 bins,PASS,Actual=0.4140536672858314; Expected=0.4140536672858315
+Metric_Validation,,random_prevalence_0.1: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.1: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.1: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.1: 10 bins: sample_count,PASS,Actual=[196 205 200 206 189 211 196 201 195 201]; Expected=[196 205 200 206 189 211 196 201 195 201]
+Metric_Validation,,random_prevalence_0.1: 10 bins: positive_count,PASS,Actual=[18 12 22 18 13 17 16 11 20 23]; Expected=[18 12 22 18 13 17 16 11 20 23]
+Metric_Validation,,random_prevalence_0.1: 10 bins: mean_predicted_probability,PASS,"Actual=[0.04687942 0.15003378 0.25032483 0.35426352 0.44885732 0.54946161
+ 0.64894831 0.74605156 0.85149809 0.95102488]; Expected=[0.04687942 0.15003378 0.25032483 0.35426352 0.44885732 0.54946161
+ 0.64894831 0.74605156 0.85149809 0.95102488]"
+Metric_Validation,,random_prevalence_0.1: 10 bins: observed_positive_rate,PASS,"Actual=[0.09183673 0.05853659 0.11       0.08737864 0.06878307 0.08056872
+ 0.08163265 0.05472637 0.1025641  0.11442786]; Expected=[0.09183673 0.05853659 0.11       0.08737864 0.06878307 0.08056872
+ 0.08163265 0.05472637 0.1025641  0.11442786]"
+Metric_Validation,,random_prevalence_0.1: 10 bins: absolute_calibration_error,PASS,"Actual=[0.04495732 0.0914972  0.14032483 0.26688488 0.38007425 0.46889289
+ 0.56731566 0.69132519 0.74893398 0.83659702]; Expected=[0.04495732 0.0914972  0.14032483 0.26688488 0.38007425 0.46889289
+ 0.56731566 0.69132519 0.74893398 0.83659702]"
+Metric_Validation,,random_prevalence_0.1: 10 bins: weighted_calibration_error,PASS,"Actual=[0.00440582 0.00937846 0.01403248 0.02748914 0.03591702 0.0494682
+ 0.05559693 0.06947818 0.07302106 0.084078  ]; Expected=[0.00440582 0.00937846 0.01403248 0.02748914 0.03591702 0.0494682
+ 0.05559693 0.06947818 0.07302106 0.084078  ]"
+Metric_Validation,,random_prevalence_0.1: ECE 10 bins,PASS,Actual=0.4228653013098059; Expected=0.42286530130980593
+Metric_Validation,,random_prevalence_0.1: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.1: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.1: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.1: 20 bins: sample_count,PASS,"Actual=[106  90 104 101  94 106  90 116  98  91 105 106  97  99 117  84  97  98
+  91 110]; Expected=[106  90 104 101  94 106  90 116  98  91 105 106  97  99 117  84  97  98
+  91 110]"
+Metric_Validation,,random_prevalence_0.1: 20 bins: positive_count,PASS,Actual=[ 8 10  5  7  9 13  8 10  8  5 11  6 10  6  6  5  8 12  9 14]; Expected=[ 8 10  5  7  9 13  8 10  8  5 11  6 10  6  6  5  8 12  9 14]
+Metric_Validation,,random_prevalence_0.1: 20 bins: mean_predicted_probability,PASS,"Actual=[0.02444287 0.07330469 0.12596338 0.17481915 0.2242782  0.27342278
+ 0.3274925  0.37503414 0.42607912 0.47338768 0.52338783 0.57528942
+ 0.62422918 0.67316807 0.72369799 0.77718689 0.82693287 0.87581263
+ 0.92311663 0.97411261]; Expected=[0.02444287 0.07330469 0.12596338 0.17481915 0.2242782  0.27342278
+ 0.3274925  0.37503414 0.42607912 0.47338768 0.52338783 0.57528942
+ 0.62422918 0.67316807 0.72369799 0.77718689 0.82693287 0.87581263
+ 0.92311663 0.97411261]"
+Metric_Validation,,random_prevalence_0.1: 20 bins: observed_positive_rate,PASS,"Actual=[0.0754717  0.11111111 0.04807692 0.06930693 0.09574468 0.12264151
+ 0.08888889 0.0862069  0.08163265 0.05494505 0.1047619  0.05660377
+ 0.10309278 0.06060606 0.05128205 0.05952381 0.08247423 0.12244898
+ 0.0989011  0.12727273]; Expected=[0.0754717  0.11111111 0.04807692 0.06930693 0.09574468 0.12264151
+ 0.08888889 0.0862069  0.08163265 0.05494505 0.1047619  0.05660377
+ 0.10309278 0.06060606 0.05128205 0.05952381 0.08247423 0.12244898
+ 0.0989011  0.12727273]"
+Metric_Validation,,random_prevalence_0.1: 20 bins: absolute_calibration_error,PASS,"Actual=[0.05102883 0.03780643 0.07788646 0.10551221 0.12853352 0.15078127
+ 0.23860361 0.28882724 0.34444647 0.41844263 0.41862593 0.51868564
+ 0.52113639 0.61256201 0.67241594 0.71766308 0.74445865 0.75336366
+ 0.82421553 0.84683988]; Expected=[0.05102883 0.03780643 0.07788646 0.10551221 0.12853352 0.15078127
+ 0.23860361 0.28882724 0.34444647 0.41844263 0.41862593 0.51868564
+ 0.52113639 0.61256201 0.67241594 0.71766308 0.74445865 0.75336366
+ 0.82421553 0.84683988]"
+Metric_Validation,,random_prevalence_0.1: 20 bins: weighted_calibration_error,PASS,"Actual=[0.00270453 0.00170129 0.0040501  0.00532837 0.00604108 0.00799141
+ 0.01073716 0.01675198 0.01687788 0.01903914 0.02197786 0.02749034
+ 0.02527512 0.03032182 0.03933633 0.03014185 0.03610624 0.03691482
+ 0.03750181 0.04657619]; Expected=[0.00270453 0.00170129 0.0040501  0.00532837 0.00604108 0.00799141
+ 0.01073716 0.01675198 0.01687788 0.01903914 0.02197786 0.02749034
+ 0.02527512 0.03032182 0.03933633 0.03014185 0.03610624 0.03691482
+ 0.03750181 0.04657619]"
+Metric_Validation,,random_prevalence_0.1: ECE 20 bins,PASS,Actual=0.42286530130980593; Expected=0.42286530130980593
+Metric_Validation,,random_prevalence_0.1: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.1: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.1: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.1: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.1: MCE,PASS,Actual=0.8365970174115616; Expected=0.8365970174115618
+Metric_Validation,,random_prevalence_0.1: ECE metric,PASS,Actual=0.4228653013098059; Expected=0.42286530130980593
+Metric_Validation,,random_prevalence_0.1: metric bounds,PASS,
+Metric_Validation,,random_prevalence_0.25: Brier Score,PASS,Actual=0.3354860180932334; Expected=0.3354860180932334
+Metric_Validation,,random_prevalence_0.25: Log Loss,PASS,Actual=1.002346805410442; Expected=1.002346805410442
+Metric_Validation,,random_prevalence_0.25: calibration bias,PASS,Actual=0.2599055318230765; Expected=0.2599055318230765
+Metric_Validation,,random_prevalence_0.25: 2 bins: sample_count,PASS,Actual=[ 995 1005]; Expected=[ 995 1005]
+Metric_Validation,,random_prevalence_0.25: 2 bins: positive_count,PASS,Actual=[250 232]; Expected=[250 232]
+Metric_Validation,,random_prevalence_0.25: 2 bins: mean_predicted_probability,PASS,Actual=[0.25018679 0.74912956]; Expected=[0.25018679 0.74912956]
+Metric_Validation,,random_prevalence_0.25: 2 bins: observed_positive_rate,PASS,Actual=[0.25125628 0.23084577]; Expected=[0.25125628 0.23084577]
+Metric_Validation,,random_prevalence_0.25: 2 bins: absolute_calibration_error,PASS,Actual=[0.00106949 0.51828378]; Expected=[0.00106949 0.51828378]
+Metric_Validation,,random_prevalence_0.25: 2 bins: weighted_calibration_error,PASS,Actual=[0.00053207 0.2604376 ]; Expected=[0.00053207 0.2604376 ]
+Metric_Validation,,random_prevalence_0.25: ECE 2 bins,PASS,Actual=0.26096967135639954; Expected=0.2609696713563986
+Metric_Validation,,random_prevalence_0.25: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.25: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.25: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.25: 5 bins: sample_count,PASS,Actual=[398 397 393 420 392]; Expected=[398 397 393 420 392]
+Metric_Validation,,random_prevalence_0.25: 5 bins: positive_count,PASS,Actual=[ 91 101 103  93  94]; Expected=[ 91 101 103  93  94]
+Metric_Validation,,random_prevalence_0.25: 5 bins: mean_predicted_probability,PASS,Actual=[0.10289939 0.29684544 0.49855905 0.70184801 0.89872346]; Expected=[0.10289939 0.29684544 0.49855905 0.70184801 0.89872346]
+Metric_Validation,,random_prevalence_0.25: 5 bins: observed_positive_rate,PASS,Actual=[0.22864322 0.25440806 0.26208651 0.22142857 0.23979592]; Expected=[0.22864322 0.25440806 0.26208651 0.22142857 0.23979592]
+Metric_Validation,,random_prevalence_0.25: 5 bins: absolute_calibration_error,PASS,Actual=[0.12574383 0.04243738 0.23647254 0.48041944 0.65892754]; Expected=[0.12574383 0.04243738 0.23647254 0.48041944 0.65892754]
+Metric_Validation,,random_prevalence_0.25: 5 bins: weighted_calibration_error,PASS,Actual=[0.02502302 0.00842382 0.04646685 0.10088808 0.1291498 ]; Expected=[0.02502302 0.00842382 0.04646685 0.10088808 0.1291498 ]
+Metric_Validation,,random_prevalence_0.25: ECE 5 bins,PASS,Actual=0.30995157458079126; Expected=0.309951574580791
+Metric_Validation,,random_prevalence_0.25: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.25: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.25: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.25: 10 bins: sample_count,PASS,Actual=[186 212 203 194 200 193 206 214 204 188]; Expected=[186 212 203 194 200 193 206 214 204 188]
+Metric_Validation,,random_prevalence_0.25: 10 bins: positive_count,PASS,Actual=[42 49 51 50 58 45 47 46 50 44]; Expected=[42 49 51 50 58 45 47 46 50 44]
+Metric_Validation,,random_prevalence_0.25: 10 bins: mean_predicted_probability,PASS,"Actual=[0.04791977 0.15113623 0.24917623 0.34672611 0.45067132 0.54818364
+ 0.65213225 0.74970524 0.84912003 0.95254845]; Expected=[0.04791977 0.15113623 0.24917623 0.34672611 0.45067132 0.54818364
+ 0.65213225 0.74970524 0.84912003 0.95254845]"
+Metric_Validation,,random_prevalence_0.25: 10 bins: observed_positive_rate,PASS,"Actual=[0.22580645 0.23113208 0.25123153 0.25773196 0.29       0.23316062
+ 0.22815534 0.21495327 0.24509804 0.23404255]; Expected=[0.22580645 0.23113208 0.25123153 0.25773196 0.29       0.23316062
+ 0.22815534 0.21495327 0.24509804 0.23404255]"
+Metric_Validation,,random_prevalence_0.25: 10 bins: absolute_calibration_error,PASS,"Actual=[0.17788668 0.07999585 0.0020553  0.08899415 0.16067132 0.31502302
+ 0.42397691 0.53475197 0.60402199 0.7185059 ]; Expected=[0.17788668 0.07999585 0.0020553  0.08899415 0.16067132 0.31502302
+ 0.42397691 0.53475197 0.60402199 0.7185059 ]"
+Metric_Validation,,random_prevalence_0.25: 10 bins: weighted_calibration_error,PASS,"Actual=[0.01654346 0.00847956 0.00020861 0.00863243 0.01606713 0.03039972
+ 0.04366962 0.05721846 0.06161024 0.06753955]; Expected=[0.01654346 0.00847956 0.00020861 0.00863243 0.01606713 0.03039972
+ 0.04366962 0.05721846 0.06161024 0.06753955]"
+Metric_Validation,,random_prevalence_0.25: ECE 10 bins,PASS,Actual=0.3103688008452452; Expected=0.31036880084524526
+Metric_Validation,,random_prevalence_0.25: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.25: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.25: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.25: 20 bins: sample_count,PASS,"Actual=[ 95  91 105 107 108  95 106  88  97 103  98  95  94 112 107 107 110  94
+  85 103]; Expected=[ 95  91 105 107 108  95 106  88  97 103  98  95  94 112 107 107 110  94
+  85 103]"
+Metric_Validation,,random_prevalence_0.25: 20 bins: positive_count,PASS,Actual=[20 22 28 21 25 26 26 24 29 29 26 19 25 22 26 20 29 21 22 22]; Expected=[20 22 28 21 25 26 26 24 29 29 26 19 25 22 26 20 29 21 22 22]
+Metric_Validation,,random_prevalence_0.25: 20 bins: mean_predicted_probability,PASS,"Actual=[0.02495723 0.07189165 0.12517687 0.17661036 0.22676602 0.27465309
+ 0.32399545 0.37410622 0.42405113 0.47574082 0.52227269 0.57491284
+ 0.6244227  0.67538848 0.72384664 0.77556384 0.82594354 0.87624145
+ 0.92599775 0.97445923]; Expected=[0.02495723 0.07189165 0.12517687 0.17661036 0.22676602 0.27465309
+ 0.32399545 0.37410622 0.42405113 0.47574082 0.52227269 0.57491284
+ 0.6244227  0.67538848 0.72384664 0.77556384 0.82594354 0.87624145
+ 0.92599775 0.97445923]"
+Metric_Validation,,random_prevalence_0.25: 20 bins: observed_positive_rate,PASS,"Actual=[0.21052632 0.24175824 0.26666667 0.19626168 0.23148148 0.27368421
+ 0.24528302 0.27272727 0.29896907 0.2815534  0.26530612 0.2
+ 0.26595745 0.19642857 0.24299065 0.18691589 0.26363636 0.22340426
+ 0.25882353 0.21359223]; Expected=[0.21052632 0.24175824 0.26666667 0.19626168 0.23148148 0.27368421
+ 0.24528302 0.27272727 0.29896907 0.2815534  0.26530612 0.2
+ 0.26595745 0.19642857 0.24299065 0.18691589 0.26363636 0.22340426
+ 0.25882353 0.21359223]"
+Metric_Validation,,random_prevalence_0.25: 20 bins: absolute_calibration_error,PASS,"Actual=[0.18556909 0.16986659 0.1414898  0.01965132 0.00471546 0.00096888
+ 0.07871243 0.10137895 0.12508206 0.19418742 0.25696656 0.37491284
+ 0.35846525 0.47895991 0.48085598 0.58864796 0.56230718 0.65283719
+ 0.66717422 0.76086699]; Expected=[0.18556909 0.16986659 0.1414898  0.01965132 0.00471546 0.00096888
+ 0.07871243 0.10137895 0.12508206 0.19418742 0.25696656 0.37491284
+ 0.35846525 0.47895991 0.48085598 0.58864796 0.56230718 0.65283719
+ 0.66717422 0.76086699]"
+Metric_Validation,,random_prevalence_0.25: 20 bins: weighted_calibration_error,PASS,"Actual=[8.81453168e-03 7.72892986e-03 7.42821434e-03 1.05134550e-03
+ 2.54634945e-04 4.60218126e-05 4.17175860e-03 4.46067386e-03
+ 6.06648000e-03 1.00006523e-02 1.25913616e-02 1.78083601e-02
+ 1.68478668e-02 2.68217549e-02 2.57257951e-02 3.14926656e-02
+ 3.09268950e-02 3.06833480e-02 2.83549044e-02 3.91846501e-02]; Expected=[8.81453168e-03 7.72892986e-03 7.42821434e-03 1.05134550e-03
+ 2.54634945e-04 4.60218126e-05 4.17175860e-03 4.46067386e-03
+ 6.06648000e-03 1.00006523e-02 1.25913616e-02 1.78083601e-02
+ 1.68478668e-02 2.68217549e-02 2.57257951e-02 3.14926656e-02
+ 3.09268950e-02 3.06833480e-02 2.83549044e-02 3.91846501e-02]"
+Metric_Validation,,random_prevalence_0.25: ECE 20 bins,PASS,Actual=0.31046084447052363; Expected=0.31046084447052374
+Metric_Validation,,random_prevalence_0.25: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.25: bin fractions,PASS,Actual=1.0000000000000002; Expected=1.0
+Metric_Validation,,random_prevalence_0.25: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.25: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.25: MCE,PASS,Actual=0.718505899224024; Expected=0.7185058992240242
+Metric_Validation,,random_prevalence_0.25: ECE metric,PASS,Actual=0.3103688008452452; Expected=0.31036880084524526
+Metric_Validation,,random_prevalence_0.25: metric bounds,PASS,
+Metric_Validation,,random_prevalence_0.5: Brier Score,PASS,Actual=0.3290432888401829; Expected=0.3290432888401829
+Metric_Validation,,random_prevalence_0.5: Log Loss,PASS,Actual=0.9839872229367264; Expected=0.9839872229367264
+Metric_Validation,,random_prevalence_0.5: calibration bias,PASS,Actual=0.01687034882196442; Expected=0.01687034882196442
+Metric_Validation,,random_prevalence_0.5: 2 bins: sample_count,PASS,Actual=[ 953 1047]; Expected=[ 953 1047]
+Metric_Validation,,random_prevalence_0.5: 2 bins: positive_count,PASS,Actual=[465 522]; Expected=[465 522]
+Metric_Validation,,random_prevalence_0.5: 2 bins: mean_predicted_probability,PASS,Actual=[0.24541435 0.75153852]; Expected=[0.24541435 0.75153852]
+Metric_Validation,,random_prevalence_0.5: 2 bins: observed_positive_rate,PASS,Actual=[0.48793284 0.49856734]; Expected=[0.48793284 0.49856734]
+Metric_Validation,,random_prevalence_0.5: 2 bins: absolute_calibration_error,PASS,Actual=[0.2425185  0.25297118]; Expected=[0.2425185  0.25297118]
+Metric_Validation,,random_prevalence_0.5: 2 bins: weighted_calibration_error,PASS,Actual=[0.11556006 0.13243041]; Expected=[0.11556006 0.13243041]
+Metric_Validation,,random_prevalence_0.5: ECE 2 bins,PASS,Actual=0.24799047713116398; Expected=0.24799047713116382
+Metric_Validation,,random_prevalence_0.5: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.5: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.5: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.5: 5 bins: sample_count,PASS,Actual=[383 383 376 441 417]; Expected=[383 383 376 441 417]
+Metric_Validation,,random_prevalence_0.5: 5 bins: positive_count,PASS,Actual=[190 178 187 225 207]; Expected=[190 178 187 225 207]
+Metric_Validation,,random_prevalence_0.5: 5 bins: mean_predicted_probability,PASS,Actual=[0.0957422  0.2965879  0.49999426 0.69909174 0.89731647]; Expected=[0.0957422  0.2965879  0.49999426 0.69909174 0.89731647]
+Metric_Validation,,random_prevalence_0.5: 5 bins: observed_positive_rate,PASS,Actual=[0.49608355 0.46475196 0.49734043 0.51020408 0.49640288]; Expected=[0.49608355 0.46475196 0.49734043 0.51020408 0.49640288]
+Metric_Validation,,random_prevalence_0.5: 5 bins: absolute_calibration_error,PASS,Actual=[0.40034135 0.16816406 0.00265384 0.18888766 0.40091359]; Expected=[0.40034135 0.16816406 0.00265384 0.18888766 0.40091359]
+Metric_Validation,,random_prevalence_0.5: 5 bins: weighted_calibration_error,PASS,Actual=[0.07666537 0.03220342 0.00049892 0.04164973 0.08359048]; Expected=[0.07666537 0.03220342 0.00049892 0.04164973 0.08359048]
+Metric_Validation,,random_prevalence_0.5: ECE 5 bins,PASS,Actual=0.23460791964439012; Expected=0.23460791964439032
+Metric_Validation,,random_prevalence_0.5: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.5: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.5: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.5: 10 bins: sample_count,PASS,Actual=[203 180 190 193 187 189 218 223 218 199]; Expected=[203 180 190 193 187 189 218 223 218 199]
+Metric_Validation,,random_prevalence_0.5: 10 bins: positive_count,PASS,Actual=[100  90  85  93  97  90 107 118 102 105]; Expected=[100  90  85  93  97  90 107 118 102 105]
+Metric_Validation,,random_prevalence_0.5: 10 bins: mean_predicted_probability,PASS,"Actual=[0.04967841 0.14769193 0.24811985 0.34430256 0.4471521  0.55227725
+ 0.64623375 0.75076458 0.85080263 0.94827133]; Expected=[0.04967841 0.14769193 0.24811985 0.34430256 0.4471521  0.55227725
+ 0.64623375 0.75076458 0.85080263 0.94827133]"
+Metric_Validation,,random_prevalence_0.5: 10 bins: observed_positive_rate,PASS,"Actual=[0.49261084 0.5        0.44736842 0.48186528 0.51871658 0.47619048
+ 0.49082569 0.52914798 0.46788991 0.52763819]; Expected=[0.49261084 0.5        0.44736842 0.48186528 0.51871658 0.47619048
+ 0.49082569 0.52914798 0.46788991 0.52763819]"
+Metric_Validation,,random_prevalence_0.5: 10 bins: absolute_calibration_error,PASS,"Actual=[0.44293243 0.35230807 0.19924857 0.13756273 0.07156448 0.07608677
+ 0.15540806 0.22161659 0.38291272 0.42063314]; Expected=[0.44293243 0.35230807 0.19924857 0.13756273 0.07156448 0.07608677
+ 0.15540806 0.22161659 0.38291272 0.42063314]"
+Metric_Validation,,random_prevalence_0.5: 10 bins: weighted_calibration_error,PASS,"Actual=[0.04495764 0.03170773 0.01892861 0.0132748  0.00669128 0.0071902
+ 0.01693948 0.02471025 0.04173749 0.041853  ]; Expected=[0.04495764 0.03170773 0.01892861 0.0132748  0.00669128 0.0071902
+ 0.01693948 0.02471025 0.04173749 0.041853  ]"
+Metric_Validation,,random_prevalence_0.5: ECE 10 bins,PASS,Actual=0.24799047713116393; Expected=0.2479904771311639
+Metric_Validation,,random_prevalence_0.5: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: bin fractions,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,random_prevalence_0.5: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.5: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.5: 20 bins: sample_count,PASS,"Actual=[104  99  91  89 102  88 116  77  99  88  83 106 123  95 111 112 110 108
+ 102  97]; Expected=[104  99  91  89 102  88 116  77  99  88  83 106 123  95 111 112 110 108
+ 102  97]"
+Metric_Validation,,random_prevalence_0.5: 20 bins: positive_count,PASS,Actual=[48 52 42 48 41 44 58 35 55 42 43 47 69 38 46 72 47 55 54 51]; Expected=[48 52 42 48 41 44 58 35 55 42 43 47 69 38 46 72 47 55 54 51]
+Metric_Validation,,random_prevalence_0.5: 20 bins: mean_predicted_probability,PASS,"Actual=[0.02446148 0.07616892 0.12117726 0.17480243 0.22418132 0.27586678
+ 0.32464975 0.37390938 0.42311258 0.47419655 0.52524924 0.57344069
+ 0.62429565 0.67463782 0.72547878 0.77582461 0.82454339 0.87754816
+ 0.92597187 0.97172024]; Expected=[0.02446148 0.07616892 0.12117726 0.17480243 0.22418132 0.27586678
+ 0.32464975 0.37390938 0.42311258 0.47419655 0.52524924 0.57344069
+ 0.62429565 0.67463782 0.72547878 0.77582461 0.82454339 0.87754816
+ 0.92597187 0.97172024]"
+Metric_Validation,,random_prevalence_0.5: 20 bins: observed_positive_rate,PASS,"Actual=[0.46153846 0.52525253 0.46153846 0.53932584 0.40196078 0.5
+ 0.5        0.45454545 0.55555556 0.47727273 0.51807229 0.44339623
+ 0.56097561 0.4        0.41441441 0.64285714 0.42727273 0.50925926
+ 0.52941176 0.5257732 ]; Expected=[0.46153846 0.52525253 0.46153846 0.53932584 0.40196078 0.5
+ 0.5        0.45454545 0.55555556 0.47727273 0.51807229 0.44339623
+ 0.56097561 0.4        0.41441441 0.64285714 0.42727273 0.50925926
+ 0.52941176 0.5257732 ]"
+Metric_Validation,,random_prevalence_0.5: 20 bins: absolute_calibration_error,PASS,"Actual=[0.43707698 0.4490836  0.34036121 0.36452341 0.17777946 0.22413322
+ 0.17535025 0.08063608 0.13244297 0.00307617 0.00717695 0.13004446
+ 0.06332004 0.27463782 0.31106436 0.13296747 0.39727066 0.3682889
+ 0.39656011 0.44594704]; Expected=[0.43707698 0.4490836  0.34036121 0.36452341 0.17777946 0.22413322
+ 0.17535025 0.08063608 0.13244297 0.00307617 0.00717695 0.13004446
+ 0.06332004 0.27463782 0.31106436 0.13296747 0.39727066 0.3682889
+ 0.39656011 0.44594704]"
+Metric_Validation,,random_prevalence_0.5: 20 bins: weighted_calibration_error,PASS,"Actual=[0.022728   0.02222964 0.01548643 0.01622129 0.00906675 0.00986186
+ 0.01017031 0.00310449 0.00655593 0.00013535 0.00029784 0.00689236
+ 0.00389418 0.0130453  0.01726407 0.00744618 0.02184989 0.0198876
+ 0.02022457 0.02162843]; Expected=[0.022728   0.02222964 0.01548643 0.01622129 0.00906675 0.00986186
+ 0.01017031 0.00310449 0.00655593 0.00013535 0.00029784 0.00689236
+ 0.00389418 0.0130453  0.01726407 0.00744618 0.02184989 0.0198876
+ 0.02022457 0.02162843]"
+Metric_Validation,,random_prevalence_0.5: ECE 20 bins,PASS,Actual=0.24799047713116384; Expected=0.24799047713116387
+Metric_Validation,,random_prevalence_0.5: row conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: target conservation,PASS,
+Metric_Validation,,random_prevalence_0.5: bin fractions,PASS,Actual=1.0000000000000002; Expected=1.0
+Metric_Validation,,random_prevalence_0.5: empty bin means,PASS,
+Metric_Validation,,random_prevalence_0.5: empty bin weights,PASS,
+Metric_Validation,,random_prevalence_0.5: MCE,PASS,Actual=0.4429324278283141; Expected=0.4429324278283141
+Metric_Validation,,random_prevalence_0.5: ECE metric,PASS,Actual=0.24799047713116393; Expected=0.2479904771311639
+Metric_Validation,,random_prevalence_0.5: metric bounds,PASS,
+Metric_Validation,,Perfect Brier Score equals zero,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,Perfect ECE equals zero,PASS,Actual=0.0; Expected=0.0
+Metric_Validation,,Completely wrong Brier equals one,PASS,Actual=1.0; Expected=1.0
+Metric_Validation,,Reliability supports single-class inputs,PASS,
+Metric_Validation,,Boundary logits remain finite,PASS,
+Metric_Validation,,Probability 0.5 has zero logit,PASS,Actual=0.0; Expected=0.0
+Calibrator_Functionality,,raw: output shape,PASS,
+Calibrator_Functionality,,raw: finite predictions,PASS,
+Calibrator_Functionality,,raw: probability range,PASS,
+Calibrator_Functionality,,raw: fitted sample count,PASS,
+Calibrator_Functionality,,raw: fitted positive count,PASS,
+Calibrator_Functionality,,raw: correct fit split,PASS,
+Calibrator_Functionality,,raw: serializable parameters,PASS,
+Calibrator_Functionality,,raw: sklearn clone,PASS,
+Calibrator_Functionality,,raw: boundary predictions,PASS,
+Calibrator_Functionality,,Raw probabilities unchanged exactly,PASS,
+Calibrator_Functionality,,Raw prediction does not share memory,PASS,
+Calibrator_Functionality,,raw: reject refitting,PASS,RuntimeError
+Reproducibility,,raw: repeated synthetic fit,PASS,
+Calibrator_Functionality,,sigmoid: output shape,PASS,
+Calibrator_Functionality,,sigmoid: finite predictions,PASS,
+Calibrator_Functionality,,sigmoid: probability range,PASS,
+Calibrator_Functionality,,sigmoid: fitted sample count,PASS,
+Calibrator_Functionality,,sigmoid: fitted positive count,PASS,
+Calibrator_Functionality,,sigmoid: correct fit split,PASS,
+Calibrator_Functionality,,sigmoid: serializable parameters,PASS,
+Calibrator_Functionality,,sigmoid: sklearn clone,PASS,
+Calibrator_Functionality,,sigmoid: boundary predictions,PASS,
+Calibrator_Functionality,,Sigmoid independent prediction,PASS,Actual=[0.57732038 0.69306821 0.34310802 ... 0.75158008 0.22322825 0.22447319]; Expected=[0.57732038 0.69306821 0.34310802 ... 0.75158008 0.22322825 0.22447319]
+Calibrator_Functionality,,Sigmoid class weighting disabled,PASS,
+Calibrator_Functionality,,Sigmoid convergence,PASS,
+Calibrator_Functionality,,sigmoid: synthetic Brier improvement,PASS,
+Calibrator_Functionality,,sigmoid: reject refitting,PASS,RuntimeError
+Reproducibility,,sigmoid: repeated synthetic fit,PASS,
+Calibrator_Functionality,,isotonic: output shape,PASS,
+Calibrator_Functionality,,isotonic: finite predictions,PASS,
+Calibrator_Functionality,,isotonic: probability range,PASS,
+Calibrator_Functionality,,isotonic: fitted sample count,PASS,
+Calibrator_Functionality,,isotonic: fitted positive count,PASS,
+Calibrator_Functionality,,isotonic: correct fit split,PASS,
+Calibrator_Functionality,,isotonic: serializable parameters,PASS,
+Calibrator_Functionality,,isotonic: sklearn clone,PASS,
+Calibrator_Functionality,,isotonic: boundary predictions,PASS,
+Calibrator_Functionality,,Isotonic monotonicity,PASS,
+Calibrator_Functionality,,Isotonic out-of-bounds clipping,PASS,
+Calibrator_Functionality,,Isotonic independent interpolation,PASS,Actual=[0.57368421 0.68553459 0.34736842 ... 0.77285714 0.224      0.224     ]; Expected=[0.57368421 0.68553459 0.34736842 ... 0.77285714 0.224      0.224     ]
+Calibrator_Functionality,,Isotonic lower boundary clipping,PASS,Actual=0.0; Expected=0.0
+Calibrator_Functionality,,Isotonic upper boundary clipping,PASS,Actual=0.9705882352941176; Expected=0.9705882352941176
+Calibrator_Functionality,,isotonic: synthetic Brier improvement,PASS,
+Calibrator_Functionality,,isotonic: reject refitting,PASS,RuntimeError
+Reproducibility,,isotonic: repeated synthetic fit,PASS,
+Calibrator_Functionality,,Original synthetic targets unchanged,PASS,
+Calibrator_Functionality,,Original synthetic probabilities unchanged,PASS,
+Method_Selection,,raw_wins,PASS,Expected=raw; Actual=raw
+Method_Selection,,raw_wins: row order independence,PASS,
+Method_Selection,,sigmoid_wins,PASS,Expected=sigmoid; Actual=sigmoid
+Method_Selection,,sigmoid_wins: row order independence,PASS,
+Method_Selection,,isotonic_wins,PASS,Expected=isotonic; Actual=isotonic
+Method_Selection,,isotonic_wins: row order independence,PASS,
+Method_Selection,,secondary_metric,PASS,Expected=sigmoid; Actual=sigmoid
+Method_Selection,,secondary_metric: row order independence,PASS,
+Method_Selection,,complete_tie,PASS,Expected=raw; Actual=raw
+Method_Selection,,complete_tie: row order independence,PASS,
+Method_Selection,,sigmoid_isotonic_tie,PASS,Expected=sigmoid; Actual=sigmoid
+Method_Selection,,sigmoid_isotonic_tie: row order independence,PASS,
+Method_Selection,,within_tolerance,PASS,Expected=raw; Actual=raw
+Method_Selection,,within_tolerance: row order independence,PASS,
+Method_Selection,,outside_tolerance,PASS,Expected=sigmoid; Actual=sigmoid
+Method_Selection,,outside_tolerance: row order independence,PASS,
+Method_Selection,,Reject missing_raw,PASS,ValueError
+Method_Selection,,Reject duplicate_method,PASS,ValueError
+Method_Selection,,Reject missing_metric,PASS,ValueError
+Method_Selection,,Reject empty_table,PASS,ValueError
+Method_Selection,,Reject nan_metric,PASS,ValueError
+Method_Selection,,Reject infinite_metric,PASS,ValueError
+Method_Selection,,Reject negative_loss,PASS,ValueError
+Method_Selection,,Reject invalid_brier,PASS,ValueError
+Method_Selection,,Reject wrong_split,PASS,ValueError
+Method_Selection,,Reject unknown_method,PASS,ValueError
+Method_Selection,,Calibration fit metrics ignored,PASS,
+Method_Selection,,Reject test-based method selection,PASS,ValueError
+Data_Partitioning,1.0,Original validation row count,PASS,
+Data_Partitioning,1.0,Original validation positive count,PASS,
+Cross_Horizon_Consistency,1.0,Identical validation keys and targets,PASS,
+Data_Partitioning,1.0,Three protocol partitions,PASS,
+Data_Partitioning,1.0,calibration: exact positional membership,PASS,
+Data_Partitioning,1.0,calibration: expected rows,PASS,
+Data_Partitioning,1.0,calibration: expected positive count,PASS,
+Data_Partitioning,1.0,calibration: expected negative count,PASS,
+Data_Partitioning,1.0,calibration: target preservation,PASS,
+Data_Partitioning,1.0,calibration: probability preservation,PASS,
+Data_Partitioning,1.0,calibration: start date,PASS,
+Data_Partitioning,1.0,calibration: end date,PASS,
+Data_Partitioning,1.0,calibration: unique target dates,PASS,
+Data_Partitioning,1.0,calibration: complete grid,PASS,
+Data_Partitioning,1.0,calibration: metadata alignment,PASS,
+Data_Partitioning,1.0,calibration: no duplicate keys,PASS,
+Data_Partitioning,1.0,gap: exact positional membership,PASS,
+Data_Partitioning,1.0,gap: expected rows,PASS,
+Data_Partitioning,1.0,gap: expected positive count,PASS,
+Data_Partitioning,1.0,gap: expected negative count,PASS,
+Data_Partitioning,1.0,gap: target preservation,PASS,
+Data_Partitioning,1.0,gap: probability preservation,PASS,
+Data_Partitioning,1.0,gap: start date,PASS,
+Data_Partitioning,1.0,gap: end date,PASS,
+Data_Partitioning,1.0,gap: unique target dates,PASS,
+Data_Partitioning,1.0,gap: complete grid,PASS,
+Data_Partitioning,1.0,gap: metadata alignment,PASS,
+Data_Partitioning,1.0,gap: no duplicate keys,PASS,
+Data_Partitioning,1.0,threshold_validation: exact positional membership,PASS,
+Data_Partitioning,1.0,threshold_validation: expected rows,PASS,
+Data_Partitioning,1.0,threshold_validation: expected positive count,PASS,
+Data_Partitioning,1.0,threshold_validation: expected negative count,PASS,
+Data_Partitioning,1.0,threshold_validation: target preservation,PASS,
+Data_Partitioning,1.0,threshold_validation: probability preservation,PASS,
+Data_Partitioning,1.0,threshold_validation: start date,PASS,
+Data_Partitioning,1.0,threshold_validation: end date,PASS,
+Data_Partitioning,1.0,threshold_validation: unique target dates,PASS,
+Data_Partitioning,1.0,threshold_validation: complete grid,PASS,
+Data_Partitioning,1.0,threshold_validation: metadata alignment,PASS,
+Data_Partitioning,1.0,threshold_validation: no duplicate keys,PASS,
+Data_Partitioning,1.0,All validation rows assigned exactly once,PASS,
+Data_Partitioning,1.0,Total positive count conserved,PASS,
+Temporal_Leakage,1.0,Training cutoff before calibration origin,PASS,
+Temporal_Leakage,1.0,Calibration cutoff before threshold origin,PASS,
+Temporal_Leakage,1.0,Threshold cutoff before first test origin,PASS,
+Temporal_Leakage,1.0,Thirty-day calibration gap,PASS,
+Temporal_Leakage,1.0,Calibration and threshold indices disjoint,PASS,
+Temporal_Leakage,1.0,Gap excluded from calibration,PASS,
+Temporal_Leakage,1.0,Gap excluded from threshold selection,PASS,
+Metadata_Validation,1.0,Reject missing_forecast_origin,PASS,ValueError
+Metadata_Validation,1.0,Reject wrong_forecast_origin,PASS,ValueError
+Metadata_Validation,1.0,Reject missing_cell_id,PASS,ValueError
+Metadata_Validation,1.0,Reject duplicate_cell_date,PASS,ValueError
+Metadata_Validation,1.0,Reject duplicate_index,PASS,ValueError
+Metadata_Validation,1.0,Reject non_daily_date,PASS,ValueError
+Metadata_Validation,1.0,Reject timezone_aware,PASS,ValueError
+Metadata_Validation,1.0,Reject incomplete validation data,PASS,ValueError
+Metadata_Validation,1.0,Reject misaligned target indices,PASS,ValueError
+Metadata_Validation,1.0,Reject misaligned probability indices,PASS,ValueError
+Metadata_Validation,1.0,Reject source split train,PASS,ValueError
+Metadata_Validation,1.0,Reject source split test,PASS,ValueError
+Metadata_Validation,1.0,Reject source split calibration,PASS,ValueError
+Metadata_Validation,1.0,Reject incorrect positive count,PASS,ValueError
+Metadata_Validation,1.0,Reject calibration data as threshold data,PASS,ValueError
+Metadata_Validation,1.0,Reject gap data as calibration data,PASS,ValueError
+End_to_End,1.0,Correct protocol,PASS,
+End_to_End,1.0,All calibration methods present,PASS,
+End_to_End,1.0,Six calibration metric rows,PASS,
+End_to_End,1.0,Sixty reliability rows,PASS,
+End_to_End,1.0,raw: correct fit sample count,PASS,
+End_to_End,1.0,raw: natural calibration prevalence,PASS,
+End_to_End,1.0,raw/calibration: independent Brier,PASS,Actual=0.10458304052050005; Expected=0.10458304052050005
+End_to_End,1.0,raw/calibration: independent Log Loss,PASS,Actual=0.3660135489119104; Expected=0.3660135489119104
+End_to_End,1.0,raw/calibration: independent ECE,PASS,Actual=0.07484582980354258; Expected=0.07484582980354267
+End_to_End,1.0,raw/calibration: correct sample count,PASS,
+End_to_End,1.0,raw/calibration: finite probabilities,PASS,
+End_to_End,1.0,raw/calibration: valid probability range,PASS,
+End_to_End,1.0,raw/calibration: correct in-sample flag,PASS,
+End_to_End,1.0,raw/threshold_validation: independent Brier,PASS,Actual=0.16226709343819484; Expected=0.16226709343819484
+End_to_End,1.0,raw/threshold_validation: independent Log Loss,PASS,Actual=0.5046143196223049; Expected=0.5046143196223049
+End_to_End,1.0,raw/threshold_validation: independent ECE,PASS,Actual=0.10372945986354423; Expected=0.10372945986354376
+End_to_End,1.0,raw/threshold_validation: correct sample count,PASS,
+End_to_End,1.0,raw/threshold_validation: finite probabilities,PASS,
+End_to_End,1.0,raw/threshold_validation: valid probability range,PASS,
+End_to_End,1.0,raw/threshold_validation: correct in-sample flag,PASS,
+End_to_End,1.0,sigmoid: correct fit sample count,PASS,
+End_to_End,1.0,sigmoid: natural calibration prevalence,PASS,
+End_to_End,1.0,sigmoid/calibration: independent Brier,PASS,Actual=0.09134205345851404; Expected=0.09134205345851404
+End_to_End,1.0,sigmoid/calibration: independent Log Loss,PASS,Actual=0.32818323600010285; Expected=0.32818323600010285
+End_to_End,1.0,sigmoid/calibration: independent ECE,PASS,Actual=0.0010605890190452966; Expected=0.0010605890190456936
+End_to_End,1.0,sigmoid/calibration: correct sample count,PASS,
+End_to_End,1.0,sigmoid/calibration: finite probabilities,PASS,
+End_to_End,1.0,sigmoid/calibration: valid probability range,PASS,
+End_to_End,1.0,sigmoid/calibration: correct in-sample flag,PASS,
+End_to_End,1.0,sigmoid/threshold_validation: independent Brier,PASS,Actual=0.14226866735650393; Expected=0.14226866735650393
+End_to_End,1.0,sigmoid/threshold_validation: independent Log Loss,PASS,Actual=0.46380003281618337; Expected=0.46380003281618337
+End_to_End,1.0,sigmoid/threshold_validation: independent ECE,PASS,Actual=0.054102590172083756; Expected=0.05410259017208359
+End_to_End,1.0,sigmoid/threshold_validation: correct sample count,PASS,
+End_to_End,1.0,sigmoid/threshold_validation: finite probabilities,PASS,
+End_to_End,1.0,sigmoid/threshold_validation: valid probability range,PASS,
+End_to_End,1.0,sigmoid/threshold_validation: correct in-sample flag,PASS,
+End_to_End,1.0,isotonic: correct fit sample count,PASS,
+End_to_End,1.0,isotonic: natural calibration prevalence,PASS,
+End_to_End,1.0,isotonic/calibration: independent Brier,PASS,Actual=0.09129236920917724; Expected=0.09129236920917724
+End_to_End,1.0,isotonic/calibration: independent Log Loss,PASS,Actual=0.3279015991023291; Expected=0.3279015991023291
+End_to_End,1.0,isotonic/calibration: independent ECE,PASS,Actual=3.035113284421194e-14; Expected=1.1525039014772116e-17
+End_to_End,1.0,isotonic/calibration: correct sample count,PASS,
+End_to_End,1.0,isotonic/calibration: finite probabilities,PASS,
+End_to_End,1.0,isotonic/calibration: valid probability range,PASS,
+End_to_End,1.0,isotonic/calibration: correct in-sample flag,PASS,
+End_to_End,1.0,isotonic/threshold_validation: independent Brier,PASS,Actual=0.1421365895724274; Expected=0.1421365895724274
+End_to_End,1.0,isotonic/threshold_validation: independent Log Loss,PASS,Actual=0.46328572534478873; Expected=0.46328572534478873
+End_to_End,1.0,isotonic/threshold_validation: independent ECE,PASS,Actual=0.052897325148388075; Expected=0.05289732514841133
+End_to_End,1.0,isotonic/threshold_validation: correct sample count,PASS,
+End_to_End,1.0,isotonic/threshold_validation: finite probabilities,PASS,
+End_to_End,1.0,isotonic/threshold_validation: valid probability range,PASS,
+End_to_End,1.0,isotonic/threshold_validation: correct in-sample flag,PASS,
+End_to_End,1.0,Independent best method selection,PASS,
+End_to_End,1.0,Selected probability consistency,PASS,
+Threshold_Validation,1.0,Independent optimal threshold,PASS,Actual=0.08436213991769548; Expected=0.08436213991769548
+Threshold_Validation,1.0,Independent maximum F2,PASS,Actual=0.5027689814050517; Expected=0.5027689814050517
+Threshold_Validation,1.0,Reported F2 matches independent F2,PASS,Actual=0.5027689814050517; Expected=0.5027689814050517
+Threshold_Validation,1.0,Optimized F2 not below default F2,PASS,
+Threshold_Validation,1.0,Threshold selection uses permitted split,PASS,
+End_to_End,1.0,No sampling in protocol,PASS,
+End_to_End,1.0,No class weighting in calibrator,PASS,
+End_to_End,1.0,Selection results not labelled final test,PASS,
+End_to_End,1.0,Reliability figure generated,PASS,
+Reproducibility,1.0,Repeated protocol selects same method,PASS,
+Reproducibility,1.0,Repeated protocol selects same threshold,PASS,Actual=0.08436213991769548; Expected=0.08436213991769548
+Reproducibility,1.0,raw: repeated protocol probabilities,PASS,
+Reproducibility,1.0,sigmoid: repeated protocol probabilities,PASS,
+Reproducibility,1.0,isotonic: repeated protocol probabilities,PASS,
+Temporal_Leakage,1.0,Gap perturbation leaves method unchanged,PASS,
+Temporal_Leakage,1.0,Gap perturbation leaves threshold unchanged,PASS,Actual=0.08436213991769548; Expected=0.08436213991769548
+Temporal_Leakage,1.0,raw: gap perturbation invariance,PASS,Actual=[0.29229863 0.11945942 0.3691369  ... 0.22416933 0.08366963 0.27589374]; Expected=[0.29229863 0.11945942 0.3691369  ... 0.22416933 0.08366963 0.27589374]
+Temporal_Leakage,1.0,sigmoid: gap perturbation invariance,PASS,Actual=[0.11917826 0.09940751 0.12602878 ... 0.1124884  0.09311076 0.11763823]; Expected=[0.11917826 0.09940751 0.12602878 ... 0.1124884  0.09311076 0.11763823]
+Temporal_Leakage,1.0,isotonic: gap perturbation invariance,PASS,Actual=[0.11743052 0.10188631 0.12625418 ... 0.11096257 0.08646433 0.11743052]; Expected=[0.11743052 0.10188631 0.12625418 ... 0.11096257 0.08646433 0.11743052]
+Temporal_Leakage,1.0,raw: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,1.0,sigmoid: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,1.0,isotonic: threshold perturbation does not change fitted parameters,PASS,
+Data_Integrity,1.0,Metadata unchanged,PASS,
+Data_Integrity,1.0,Target unchanged,PASS,
+Data_Integrity,1.0,Synthetic probabilities unchanged,PASS,
+Data_Integrity,1.0,Validation parquet SHA256 unchanged,PASS,
+Data_Partitioning,3.0,Original validation row count,PASS,
+Data_Partitioning,3.0,Original validation positive count,PASS,
+Cross_Horizon_Consistency,3.0,Identical validation keys and targets,PASS,
+Data_Partitioning,3.0,Three protocol partitions,PASS,
+Data_Partitioning,3.0,calibration: exact positional membership,PASS,
+Data_Partitioning,3.0,calibration: expected rows,PASS,
+Data_Partitioning,3.0,calibration: expected positive count,PASS,
+Data_Partitioning,3.0,calibration: expected negative count,PASS,
+Data_Partitioning,3.0,calibration: target preservation,PASS,
+Data_Partitioning,3.0,calibration: probability preservation,PASS,
+Data_Partitioning,3.0,calibration: start date,PASS,
+Data_Partitioning,3.0,calibration: end date,PASS,
+Data_Partitioning,3.0,calibration: unique target dates,PASS,
+Data_Partitioning,3.0,calibration: complete grid,PASS,
+Data_Partitioning,3.0,calibration: metadata alignment,PASS,
+Data_Partitioning,3.0,calibration: no duplicate keys,PASS,
+Data_Partitioning,3.0,gap: exact positional membership,PASS,
+Data_Partitioning,3.0,gap: expected rows,PASS,
+Data_Partitioning,3.0,gap: expected positive count,PASS,
+Data_Partitioning,3.0,gap: expected negative count,PASS,
+Data_Partitioning,3.0,gap: target preservation,PASS,
+Data_Partitioning,3.0,gap: probability preservation,PASS,
+Data_Partitioning,3.0,gap: start date,PASS,
+Data_Partitioning,3.0,gap: end date,PASS,
+Data_Partitioning,3.0,gap: unique target dates,PASS,
+Data_Partitioning,3.0,gap: complete grid,PASS,
+Data_Partitioning,3.0,gap: metadata alignment,PASS,
+Data_Partitioning,3.0,gap: no duplicate keys,PASS,
+Data_Partitioning,3.0,threshold_validation: exact positional membership,PASS,
+Data_Partitioning,3.0,threshold_validation: expected rows,PASS,
+Data_Partitioning,3.0,threshold_validation: expected positive count,PASS,
+Data_Partitioning,3.0,threshold_validation: expected negative count,PASS,
+Data_Partitioning,3.0,threshold_validation: target preservation,PASS,
+Data_Partitioning,3.0,threshold_validation: probability preservation,PASS,
+Data_Partitioning,3.0,threshold_validation: start date,PASS,
+Data_Partitioning,3.0,threshold_validation: end date,PASS,
+Data_Partitioning,3.0,threshold_validation: unique target dates,PASS,
+Data_Partitioning,3.0,threshold_validation: complete grid,PASS,
+Data_Partitioning,3.0,threshold_validation: metadata alignment,PASS,
+Data_Partitioning,3.0,threshold_validation: no duplicate keys,PASS,
+Data_Partitioning,3.0,All validation rows assigned exactly once,PASS,
+Data_Partitioning,3.0,Total positive count conserved,PASS,
+Temporal_Leakage,3.0,Training cutoff before calibration origin,PASS,
+Temporal_Leakage,3.0,Calibration cutoff before threshold origin,PASS,
+Temporal_Leakage,3.0,Threshold cutoff before first test origin,PASS,
+Temporal_Leakage,3.0,Thirty-day calibration gap,PASS,
+Temporal_Leakage,3.0,Calibration and threshold indices disjoint,PASS,
+Temporal_Leakage,3.0,Gap excluded from calibration,PASS,
+Temporal_Leakage,3.0,Gap excluded from threshold selection,PASS,
+Metadata_Validation,3.0,Reject missing_forecast_origin,PASS,ValueError
+Metadata_Validation,3.0,Reject wrong_forecast_origin,PASS,ValueError
+Metadata_Validation,3.0,Reject missing_cell_id,PASS,ValueError
+Metadata_Validation,3.0,Reject duplicate_cell_date,PASS,ValueError
+Metadata_Validation,3.0,Reject duplicate_index,PASS,ValueError
+Metadata_Validation,3.0,Reject non_daily_date,PASS,ValueError
+Metadata_Validation,3.0,Reject timezone_aware,PASS,ValueError
+Metadata_Validation,3.0,Reject incomplete validation data,PASS,ValueError
+Metadata_Validation,3.0,Reject misaligned target indices,PASS,ValueError
+Metadata_Validation,3.0,Reject misaligned probability indices,PASS,ValueError
+Metadata_Validation,3.0,Reject source split train,PASS,ValueError
+Metadata_Validation,3.0,Reject source split test,PASS,ValueError
+Metadata_Validation,3.0,Reject source split calibration,PASS,ValueError
+Metadata_Validation,3.0,Reject incorrect positive count,PASS,ValueError
+Metadata_Validation,3.0,Reject calibration data as threshold data,PASS,ValueError
+Metadata_Validation,3.0,Reject gap data as calibration data,PASS,ValueError
+End_to_End,3.0,Correct protocol,PASS,
+End_to_End,3.0,All calibration methods present,PASS,
+End_to_End,3.0,Six calibration metric rows,PASS,
+End_to_End,3.0,Sixty reliability rows,PASS,
+End_to_End,3.0,raw: correct fit sample count,PASS,
+End_to_End,3.0,raw: natural calibration prevalence,PASS,
+End_to_End,3.0,raw/calibration: independent Brier,PASS,Actual=0.10519638132870891; Expected=0.10519638132870891
+End_to_End,3.0,raw/calibration: independent Log Loss,PASS,Actual=0.367940198241353; Expected=0.367940198241353
+End_to_End,3.0,raw/calibration: independent ECE,PASS,Actual=0.07845267888233685; Expected=0.07845267888233672
+End_to_End,3.0,raw/calibration: correct sample count,PASS,
+End_to_End,3.0,raw/calibration: finite probabilities,PASS,
+End_to_End,3.0,raw/calibration: valid probability range,PASS,
+End_to_End,3.0,raw/calibration: correct in-sample flag,PASS,
+End_to_End,3.0,raw/threshold_validation: independent Brier,PASS,Actual=0.16352446101174273; Expected=0.16352446101174273
+End_to_End,3.0,raw/threshold_validation: independent Log Loss,PASS,Actual=0.5076186012714977; Expected=0.5076186012714977
+End_to_End,3.0,raw/threshold_validation: independent ECE,PASS,Actual=0.106753975091029; Expected=0.10675397509102884
+End_to_End,3.0,raw/threshold_validation: correct sample count,PASS,
+End_to_End,3.0,raw/threshold_validation: finite probabilities,PASS,
+End_to_End,3.0,raw/threshold_validation: valid probability range,PASS,
+End_to_End,3.0,raw/threshold_validation: correct in-sample flag,PASS,
+End_to_End,3.0,sigmoid: correct fit sample count,PASS,
+End_to_End,3.0,sigmoid: natural calibration prevalence,PASS,
+End_to_End,3.0,sigmoid/calibration: independent Brier,PASS,Actual=0.09138576424207365; Expected=0.09138576424207365
+End_to_End,3.0,sigmoid/calibration: independent Log Loss,PASS,Actual=0.32841180365532946; Expected=0.32841180365532946
+End_to_End,3.0,sigmoid/calibration: independent ECE,PASS,Actual=0.00022836422714996705; Expected=0.00022836422715003738
+End_to_End,3.0,sigmoid/calibration: correct sample count,PASS,
+End_to_End,3.0,sigmoid/calibration: finite probabilities,PASS,
+End_to_End,3.0,sigmoid/calibration: valid probability range,PASS,
+End_to_End,3.0,sigmoid/calibration: correct in-sample flag,PASS,
+End_to_End,3.0,sigmoid/threshold_validation: independent Brier,PASS,Actual=0.14247054075622104; Expected=0.14247054075622104
+End_to_End,3.0,sigmoid/threshold_validation: independent Log Loss,PASS,Actual=0.4647217020803082; Expected=0.4647217020803082
+End_to_End,3.0,sigmoid/threshold_validation: independent ECE,PASS,Actual=0.05541035809256813; Expected=0.05541035809256803
+End_to_End,3.0,sigmoid/threshold_validation: correct sample count,PASS,
+End_to_End,3.0,sigmoid/threshold_validation: finite probabilities,PASS,
+End_to_End,3.0,sigmoid/threshold_validation: valid probability range,PASS,
+End_to_End,3.0,sigmoid/threshold_validation: correct in-sample flag,PASS,
+End_to_End,3.0,isotonic: correct fit sample count,PASS,
+End_to_End,3.0,isotonic: natural calibration prevalence,PASS,
+End_to_End,3.0,isotonic/calibration: independent Brier,PASS,Actual=0.09134192508759367; Expected=0.09134192508759367
+End_to_End,3.0,isotonic/calibration: independent Log Loss,PASS,Actual=0.32816569087846; Expected=0.32816569087846
+End_to_End,3.0,isotonic/calibration: independent ECE,PASS,Actual=2.3056921604804687e-14; Expected=2.031745469171632e-17
+End_to_End,3.0,isotonic/calibration: correct sample count,PASS,
+End_to_End,3.0,isotonic/calibration: finite probabilities,PASS,
+End_to_End,3.0,isotonic/calibration: valid probability range,PASS,
+End_to_End,3.0,isotonic/calibration: correct in-sample flag,PASS,
+End_to_End,3.0,isotonic/threshold_validation: independent Brier,PASS,Actual=0.14237604967725545; Expected=0.14237604967725545
+End_to_End,3.0,isotonic/threshold_validation: independent Log Loss,PASS,Actual=0.4643156189038792; Expected=0.4643156189038792
+End_to_End,3.0,isotonic/threshold_validation: independent ECE,PASS,Actual=0.05463906613922332; Expected=0.054639066139249064
+End_to_End,3.0,isotonic/threshold_validation: correct sample count,PASS,
+End_to_End,3.0,isotonic/threshold_validation: finite probabilities,PASS,
+End_to_End,3.0,isotonic/threshold_validation: valid probability range,PASS,
+End_to_End,3.0,isotonic/threshold_validation: correct in-sample flag,PASS,
+End_to_End,3.0,Independent best method selection,PASS,
+End_to_End,3.0,Selected probability consistency,PASS,
+Threshold_Validation,3.0,Independent optimal threshold,PASS,Actual=0.07739101047651233; Expected=0.07739101047651233
+Threshold_Validation,3.0,Independent maximum F2,PASS,Actual=0.5024610643168116; Expected=0.5024610643168116
+Threshold_Validation,3.0,Reported F2 matches independent F2,PASS,Actual=0.5024610643168116; Expected=0.5024610643168116
+Threshold_Validation,3.0,Optimized F2 not below default F2,PASS,
+Threshold_Validation,3.0,Threshold selection uses permitted split,PASS,
+End_to_End,3.0,No sampling in protocol,PASS,
+End_to_End,3.0,No class weighting in calibrator,PASS,
+End_to_End,3.0,Selection results not labelled final test,PASS,
+End_to_End,3.0,Reliability figure generated,PASS,
+Reproducibility,3.0,Repeated protocol selects same method,PASS,
+Reproducibility,3.0,Repeated protocol selects same threshold,PASS,Actual=0.07739101047651233; Expected=0.07739101047651233
+Reproducibility,3.0,raw: repeated protocol probabilities,PASS,
+Reproducibility,3.0,sigmoid: repeated protocol probabilities,PASS,
+Reproducibility,3.0,isotonic: repeated protocol probabilities,PASS,
+Temporal_Leakage,3.0,Gap perturbation leaves method unchanged,PASS,
+Temporal_Leakage,3.0,Gap perturbation leaves threshold unchanged,PASS,Actual=0.07739101047651233; Expected=0.07739101047651233
+Temporal_Leakage,3.0,raw: gap perturbation invariance,PASS,Actual=[0.48502324 0.14503542 0.13981334 ... 0.24560281 0.25354075 0.1950969 ]; Expected=[0.48502324 0.14503542 0.13981334 ... 0.24560281 0.25354075 0.1950969 ]
+Temporal_Leakage,3.0,sigmoid: gap perturbation invariance,PASS,Actual=[0.13197201 0.10303883 0.10239447 ... 0.11331467 0.11401287 0.10855769]; Expected=[0.13197201 0.10303883 0.10239447 ... 0.11331467 0.11401287 0.10855769]
+Temporal_Leakage,3.0,isotonic: gap perturbation invariance,PASS,Actual=[0.13046135 0.10277377 0.10277377 ... 0.11796189 0.11796189 0.10515901]; Expected=[0.13046135 0.10277377 0.10277377 ... 0.11796189 0.11796189 0.10515901]
+Temporal_Leakage,3.0,raw: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,3.0,sigmoid: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,3.0,isotonic: threshold perturbation does not change fitted parameters,PASS,
+Data_Integrity,3.0,Metadata unchanged,PASS,
+Data_Integrity,3.0,Target unchanged,PASS,
+Data_Integrity,3.0,Synthetic probabilities unchanged,PASS,
+Data_Integrity,3.0,Validation parquet SHA256 unchanged,PASS,
+Data_Partitioning,7.0,Original validation row count,PASS,
+Data_Partitioning,7.0,Original validation positive count,PASS,
+Cross_Horizon_Consistency,7.0,Identical validation keys and targets,PASS,
+Data_Partitioning,7.0,Three protocol partitions,PASS,
+Data_Partitioning,7.0,calibration: exact positional membership,PASS,
+Data_Partitioning,7.0,calibration: expected rows,PASS,
+Data_Partitioning,7.0,calibration: expected positive count,PASS,
+Data_Partitioning,7.0,calibration: expected negative count,PASS,
+Data_Partitioning,7.0,calibration: target preservation,PASS,
+Data_Partitioning,7.0,calibration: probability preservation,PASS,
+Data_Partitioning,7.0,calibration: start date,PASS,
+Data_Partitioning,7.0,calibration: end date,PASS,
+Data_Partitioning,7.0,calibration: unique target dates,PASS,
+Data_Partitioning,7.0,calibration: complete grid,PASS,
+Data_Partitioning,7.0,calibration: metadata alignment,PASS,
+Data_Partitioning,7.0,calibration: no duplicate keys,PASS,
+Data_Partitioning,7.0,gap: exact positional membership,PASS,
+Data_Partitioning,7.0,gap: expected rows,PASS,
+Data_Partitioning,7.0,gap: expected positive count,PASS,
+Data_Partitioning,7.0,gap: expected negative count,PASS,
+Data_Partitioning,7.0,gap: target preservation,PASS,
+Data_Partitioning,7.0,gap: probability preservation,PASS,
+Data_Partitioning,7.0,gap: start date,PASS,
+Data_Partitioning,7.0,gap: end date,PASS,
+Data_Partitioning,7.0,gap: unique target dates,PASS,
+Data_Partitioning,7.0,gap: complete grid,PASS,
+Data_Partitioning,7.0,gap: metadata alignment,PASS,
+Data_Partitioning,7.0,gap: no duplicate keys,PASS,
+Data_Partitioning,7.0,threshold_validation: exact positional membership,PASS,
+Data_Partitioning,7.0,threshold_validation: expected rows,PASS,
+Data_Partitioning,7.0,threshold_validation: expected positive count,PASS,
+Data_Partitioning,7.0,threshold_validation: expected negative count,PASS,
+Data_Partitioning,7.0,threshold_validation: target preservation,PASS,
+Data_Partitioning,7.0,threshold_validation: probability preservation,PASS,
+Data_Partitioning,7.0,threshold_validation: start date,PASS,
+Data_Partitioning,7.0,threshold_validation: end date,PASS,
+Data_Partitioning,7.0,threshold_validation: unique target dates,PASS,
+Data_Partitioning,7.0,threshold_validation: complete grid,PASS,
+Data_Partitioning,7.0,threshold_validation: metadata alignment,PASS,
+Data_Partitioning,7.0,threshold_validation: no duplicate keys,PASS,
+Data_Partitioning,7.0,All validation rows assigned exactly once,PASS,
+Data_Partitioning,7.0,Total positive count conserved,PASS,
+Temporal_Leakage,7.0,Training cutoff before calibration origin,PASS,
+Temporal_Leakage,7.0,Calibration cutoff before threshold origin,PASS,
+Temporal_Leakage,7.0,Threshold cutoff before first test origin,PASS,
+Temporal_Leakage,7.0,Thirty-day calibration gap,PASS,
+Temporal_Leakage,7.0,Calibration and threshold indices disjoint,PASS,
+Temporal_Leakage,7.0,Gap excluded from calibration,PASS,
+Temporal_Leakage,7.0,Gap excluded from threshold selection,PASS,
+Metadata_Validation,7.0,Reject missing_forecast_origin,PASS,ValueError
+Metadata_Validation,7.0,Reject wrong_forecast_origin,PASS,ValueError
+Metadata_Validation,7.0,Reject missing_cell_id,PASS,ValueError
+Metadata_Validation,7.0,Reject duplicate_cell_date,PASS,ValueError
+Metadata_Validation,7.0,Reject duplicate_index,PASS,ValueError
+Metadata_Validation,7.0,Reject non_daily_date,PASS,ValueError
+Metadata_Validation,7.0,Reject timezone_aware,PASS,ValueError
+Metadata_Validation,7.0,Reject incomplete validation data,PASS,ValueError
+Metadata_Validation,7.0,Reject misaligned target indices,PASS,ValueError
+Metadata_Validation,7.0,Reject misaligned probability indices,PASS,ValueError
+Metadata_Validation,7.0,Reject source split train,PASS,ValueError
+Metadata_Validation,7.0,Reject source split test,PASS,ValueError
+Metadata_Validation,7.0,Reject source split calibration,PASS,ValueError
+Metadata_Validation,7.0,Reject incorrect positive count,PASS,ValueError
+Metadata_Validation,7.0,Reject calibration data as threshold data,PASS,ValueError
+Metadata_Validation,7.0,Reject gap data as calibration data,PASS,ValueError
+End_to_End,7.0,Correct protocol,PASS,
+End_to_End,7.0,All calibration methods present,PASS,
+End_to_End,7.0,Six calibration metric rows,PASS,
+End_to_End,7.0,Sixty reliability rows,PASS,
+End_to_End,7.0,raw: correct fit sample count,PASS,
+End_to_End,7.0,raw: natural calibration prevalence,PASS,
+End_to_End,7.0,raw/calibration: independent Brier,PASS,Actual=0.10473292530646887; Expected=0.10473292530646887
+End_to_End,7.0,raw/calibration: independent Log Loss,PASS,Actual=0.3669118626550313; Expected=0.3669118626550313
+End_to_End,7.0,raw/calibration: independent ECE,PASS,Actual=0.0784144993159274; Expected=0.07841449931592727
+End_to_End,7.0,raw/calibration: correct sample count,PASS,
+End_to_End,7.0,raw/calibration: finite probabilities,PASS,
+End_to_End,7.0,raw/calibration: valid probability range,PASS,
+End_to_End,7.0,raw/calibration: correct in-sample flag,PASS,
+End_to_End,7.0,raw/threshold_validation: independent Brier,PASS,Actual=0.16156982687130775; Expected=0.16156982687130775
+End_to_End,7.0,raw/threshold_validation: independent Log Loss,PASS,Actual=0.5026446316776721; Expected=0.5026446316776721
+End_to_End,7.0,raw/threshold_validation: independent ECE,PASS,Actual=0.10252644879988929; Expected=0.10252644879988954
+End_to_End,7.0,raw/threshold_validation: correct sample count,PASS,
+End_to_End,7.0,raw/threshold_validation: finite probabilities,PASS,
+End_to_End,7.0,raw/threshold_validation: valid probability range,PASS,
+End_to_End,7.0,raw/threshold_validation: correct in-sample flag,PASS,
+End_to_End,7.0,sigmoid: correct fit sample count,PASS,
+End_to_End,7.0,sigmoid: natural calibration prevalence,PASS,
+End_to_End,7.0,sigmoid/calibration: independent Brier,PASS,Actual=0.09138304414181543; Expected=0.09138304414181543
+End_to_End,7.0,sigmoid/calibration: independent Log Loss,PASS,Actual=0.3284059663992229; Expected=0.3284059663992229
+End_to_End,7.0,sigmoid/calibration: independent ECE,PASS,Actual=0.0008239019933186369; Expected=0.000823901993318821
+End_to_End,7.0,sigmoid/calibration: correct sample count,PASS,
+End_to_End,7.0,sigmoid/calibration: finite probabilities,PASS,
+End_to_End,7.0,sigmoid/calibration: valid probability range,PASS,
+End_to_End,7.0,sigmoid/calibration: correct in-sample flag,PASS,
+End_to_End,7.0,sigmoid/threshold_validation: independent Brier,PASS,Actual=0.14236737250012732; Expected=0.14236737250012732
+End_to_End,7.0,sigmoid/threshold_validation: independent Log Loss,PASS,Actual=0.46422131557529983; Expected=0.46422131557529983
+End_to_End,7.0,sigmoid/threshold_validation: independent ECE,PASS,Actual=0.055498573766702745; Expected=0.05549857376670263
+End_to_End,7.0,sigmoid/threshold_validation: correct sample count,PASS,
+End_to_End,7.0,sigmoid/threshold_validation: finite probabilities,PASS,
+End_to_End,7.0,sigmoid/threshold_validation: valid probability range,PASS,
+End_to_End,7.0,sigmoid/threshold_validation: correct in-sample flag,PASS,
+End_to_End,7.0,isotonic: correct fit sample count,PASS,
+End_to_End,7.0,isotonic: natural calibration prevalence,PASS,
+End_to_End,7.0,isotonic/calibration: independent Brier,PASS,Actual=0.09133311681002027; Expected=0.09133311681002027
+End_to_End,7.0,isotonic/calibration: independent Log Loss,PASS,Actual=0.3281261697546269; Expected=0.3281261697546269
+End_to_End,7.0,isotonic/calibration: independent ECE,PASS,Actual=2.1190439996330404e-14; Expected=0.0
+End_to_End,7.0,isotonic/calibration: correct sample count,PASS,
+End_to_End,7.0,isotonic/calibration: finite probabilities,PASS,
+End_to_End,7.0,isotonic/calibration: valid probability range,PASS,
+End_to_End,7.0,isotonic/calibration: correct in-sample flag,PASS,
+End_to_End,7.0,isotonic/threshold_validation: independent Brier,PASS,Actual=0.1421473333363664; Expected=0.1421473333363664
+End_to_End,7.0,isotonic/threshold_validation: independent Log Loss,PASS,Actual=0.4633894637694644; Expected=0.4633894637694644
+End_to_End,7.0,isotonic/threshold_validation: independent ECE,PASS,Actual=0.054008855998245016; Expected=0.054008855998236245
+End_to_End,7.0,isotonic/threshold_validation: correct sample count,PASS,
+End_to_End,7.0,isotonic/threshold_validation: finite probabilities,PASS,
+End_to_End,7.0,isotonic/threshold_validation: valid probability range,PASS,
+End_to_End,7.0,isotonic/threshold_validation: correct in-sample flag,PASS,
+End_to_End,7.0,Independent best method selection,PASS,
+End_to_End,7.0,Selected probability consistency,PASS,
+Threshold_Validation,7.0,Independent optimal threshold,PASS,Actual=0.09137508357477155; Expected=0.09137508357477155
+Threshold_Validation,7.0,Independent maximum F2,PASS,Actual=0.5034679970795815; Expected=0.5034679970795815
+Threshold_Validation,7.0,Reported F2 matches independent F2,PASS,Actual=0.5034679970795815; Expected=0.5034679970795815
+Threshold_Validation,7.0,Optimized F2 not below default F2,PASS,
+Threshold_Validation,7.0,Threshold selection uses permitted split,PASS,
+End_to_End,7.0,No sampling in protocol,PASS,
+End_to_End,7.0,No class weighting in calibrator,PASS,
+End_to_End,7.0,Selection results not labelled final test,PASS,
+End_to_End,7.0,Reliability figure generated,PASS,
+Reproducibility,7.0,Repeated protocol selects same method,PASS,
+Reproducibility,7.0,Repeated protocol selects same threshold,PASS,Actual=0.09137508357477155; Expected=0.09137508357477155
+Reproducibility,7.0,raw: repeated protocol probabilities,PASS,
+Reproducibility,7.0,sigmoid: repeated protocol probabilities,PASS,
+Reproducibility,7.0,isotonic: repeated protocol probabilities,PASS,
+Temporal_Leakage,7.0,Gap perturbation leaves method unchanged,PASS,
+Temporal_Leakage,7.0,Gap perturbation leaves threshold unchanged,PASS,Actual=0.09137508357477155; Expected=0.09137508357477155
+Temporal_Leakage,7.0,raw: gap perturbation invariance,PASS,Actual=[0.08723733 0.51587912 0.31890926 ... 0.16360322 0.08669289 0.20760909]; Expected=[0.08723733 0.51587912 0.31890926 ... 0.16360322 0.08669289 0.20760909]
+Temporal_Leakage,7.0,sigmoid: gap perturbation invariance,PASS,Actual=[0.09445875 0.13488469 0.11967544 ... 0.10517557 0.09436104 0.10984917]; Expected=[0.09445875 0.13488469 0.11967544 ... 0.10517557 0.09436104 0.10984917]
+Temporal_Leakage,7.0,isotonic: gap perturbation invariance,PASS,Actual=[0.09659437 0.14160948 0.12249898 ... 0.10406244 0.09659437 0.10644367]; Expected=[0.09659437 0.14160948 0.12249898 ... 0.10406244 0.09659437 0.10644367]
+Temporal_Leakage,7.0,raw: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,7.0,sigmoid: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,7.0,isotonic: threshold perturbation does not change fitted parameters,PASS,
+Data_Integrity,7.0,Metadata unchanged,PASS,
+Data_Integrity,7.0,Target unchanged,PASS,
+Data_Integrity,7.0,Synthetic probabilities unchanged,PASS,
+Data_Integrity,7.0,Validation parquet SHA256 unchanged,PASS,
+Data_Partitioning,14.0,Original validation row count,PASS,
+Data_Partitioning,14.0,Original validation positive count,PASS,
+Cross_Horizon_Consistency,14.0,Identical validation keys and targets,PASS,
+Data_Partitioning,14.0,Three protocol partitions,PASS,
+Data_Partitioning,14.0,calibration: exact positional membership,PASS,
+Data_Partitioning,14.0,calibration: expected rows,PASS,
+Data_Partitioning,14.0,calibration: expected positive count,PASS,
+Data_Partitioning,14.0,calibration: expected negative count,PASS,
+Data_Partitioning,14.0,calibration: target preservation,PASS,
+Data_Partitioning,14.0,calibration: probability preservation,PASS,
+Data_Partitioning,14.0,calibration: start date,PASS,
+Data_Partitioning,14.0,calibration: end date,PASS,
+Data_Partitioning,14.0,calibration: unique target dates,PASS,
+Data_Partitioning,14.0,calibration: complete grid,PASS,
+Data_Partitioning,14.0,calibration: metadata alignment,PASS,
+Data_Partitioning,14.0,calibration: no duplicate keys,PASS,
+Data_Partitioning,14.0,gap: exact positional membership,PASS,
+Data_Partitioning,14.0,gap: expected rows,PASS,
+Data_Partitioning,14.0,gap: expected positive count,PASS,
+Data_Partitioning,14.0,gap: expected negative count,PASS,
+Data_Partitioning,14.0,gap: target preservation,PASS,
+Data_Partitioning,14.0,gap: probability preservation,PASS,
+Data_Partitioning,14.0,gap: start date,PASS,
+Data_Partitioning,14.0,gap: end date,PASS,
+Data_Partitioning,14.0,gap: unique target dates,PASS,
+Data_Partitioning,14.0,gap: complete grid,PASS,
+Data_Partitioning,14.0,gap: metadata alignment,PASS,
+Data_Partitioning,14.0,gap: no duplicate keys,PASS,
+Data_Partitioning,14.0,threshold_validation: exact positional membership,PASS,
+Data_Partitioning,14.0,threshold_validation: expected rows,PASS,
+Data_Partitioning,14.0,threshold_validation: expected positive count,PASS,
+Data_Partitioning,14.0,threshold_validation: expected negative count,PASS,
+Data_Partitioning,14.0,threshold_validation: target preservation,PASS,
+Data_Partitioning,14.0,threshold_validation: probability preservation,PASS,
+Data_Partitioning,14.0,threshold_validation: start date,PASS,
+Data_Partitioning,14.0,threshold_validation: end date,PASS,
+Data_Partitioning,14.0,threshold_validation: unique target dates,PASS,
+Data_Partitioning,14.0,threshold_validation: complete grid,PASS,
+Data_Partitioning,14.0,threshold_validation: metadata alignment,PASS,
+Data_Partitioning,14.0,threshold_validation: no duplicate keys,PASS,
+Data_Partitioning,14.0,All validation rows assigned exactly once,PASS,
+Data_Partitioning,14.0,Total positive count conserved,PASS,
+Temporal_Leakage,14.0,Training cutoff before calibration origin,PASS,
+Temporal_Leakage,14.0,Calibration cutoff before threshold origin,PASS,
+Temporal_Leakage,14.0,Threshold cutoff before first test origin,PASS,
+Temporal_Leakage,14.0,Thirty-day calibration gap,PASS,
+Temporal_Leakage,14.0,Calibration and threshold indices disjoint,PASS,
+Temporal_Leakage,14.0,Gap excluded from calibration,PASS,
+Temporal_Leakage,14.0,Gap excluded from threshold selection,PASS,
+Metadata_Validation,14.0,Reject missing_forecast_origin,PASS,ValueError
+Metadata_Validation,14.0,Reject wrong_forecast_origin,PASS,ValueError
+Metadata_Validation,14.0,Reject missing_cell_id,PASS,ValueError
+Metadata_Validation,14.0,Reject duplicate_cell_date,PASS,ValueError
+Metadata_Validation,14.0,Reject duplicate_index,PASS,ValueError
+Metadata_Validation,14.0,Reject non_daily_date,PASS,ValueError
+Metadata_Validation,14.0,Reject timezone_aware,PASS,ValueError
+Metadata_Validation,14.0,Reject incomplete validation data,PASS,ValueError
+Metadata_Validation,14.0,Reject misaligned target indices,PASS,ValueError
+Metadata_Validation,14.0,Reject misaligned probability indices,PASS,ValueError
+Metadata_Validation,14.0,Reject source split train,PASS,ValueError
+Metadata_Validation,14.0,Reject source split test,PASS,ValueError
+Metadata_Validation,14.0,Reject source split calibration,PASS,ValueError
+Metadata_Validation,14.0,Reject incorrect positive count,PASS,ValueError
+Metadata_Validation,14.0,Reject calibration data as threshold data,PASS,ValueError
+Metadata_Validation,14.0,Reject gap data as calibration data,PASS,ValueError
+End_to_End,14.0,Correct protocol,PASS,
+End_to_End,14.0,All calibration methods present,PASS,
+End_to_End,14.0,Six calibration metric rows,PASS,
+End_to_End,14.0,Sixty reliability rows,PASS,
+End_to_End,14.0,raw: correct fit sample count,PASS,
+End_to_End,14.0,raw: natural calibration prevalence,PASS,
+End_to_End,14.0,raw/calibration: independent Brier,PASS,Actual=0.10442836349325287; Expected=0.10442836349325287
+End_to_End,14.0,raw/calibration: independent Log Loss,PASS,Actual=0.3654597625077025; Expected=0.3654597625077025
+End_to_End,14.0,raw/calibration: independent ECE,PASS,Actual=0.07605825054557168; Expected=0.07605825054557147
+End_to_End,14.0,raw/calibration: correct sample count,PASS,
+End_to_End,14.0,raw/calibration: finite probabilities,PASS,
+End_to_End,14.0,raw/calibration: valid probability range,PASS,
+End_to_End,14.0,raw/calibration: correct in-sample flag,PASS,
+End_to_End,14.0,raw/threshold_validation: independent Brier,PASS,Actual=0.1633280900216761; Expected=0.1633280900216761
+End_to_End,14.0,raw/threshold_validation: independent Log Loss,PASS,Actual=0.5076987850218119; Expected=0.5076987850218119
+End_to_End,14.0,raw/threshold_validation: independent ECE,PASS,Actual=0.1082002001181212; Expected=0.1082002001181211
+End_to_End,14.0,raw/threshold_validation: correct sample count,PASS,
+End_to_End,14.0,raw/threshold_validation: finite probabilities,PASS,
+End_to_End,14.0,raw/threshold_validation: valid probability range,PASS,
+End_to_End,14.0,raw/threshold_validation: correct in-sample flag,PASS,
+End_to_End,14.0,sigmoid: correct fit sample count,PASS,
+End_to_End,14.0,sigmoid: natural calibration prevalence,PASS,
+End_to_End,14.0,sigmoid/calibration: independent Brier,PASS,Actual=0.09132713068835835; Expected=0.09132713068835835
+End_to_End,14.0,sigmoid/calibration: independent Log Loss,PASS,Actual=0.32810500320714003; Expected=0.32810500320714
+End_to_End,14.0,sigmoid/calibration: independent ECE,PASS,Actual=0.001044460482240849; Expected=0.0010444604822408506
+End_to_End,14.0,sigmoid/calibration: correct sample count,PASS,
+End_to_End,14.0,sigmoid/calibration: finite probabilities,PASS,
+End_to_End,14.0,sigmoid/calibration: valid probability range,PASS,
+End_to_End,14.0,sigmoid/calibration: correct in-sample flag,PASS,
+End_to_End,14.0,sigmoid/threshold_validation: independent Brier,PASS,Actual=0.14226253590976154; Expected=0.14226253590976154
+End_to_End,14.0,sigmoid/threshold_validation: independent Log Loss,PASS,Actual=0.46385973472491276; Expected=0.46385973472491276
+End_to_End,14.0,sigmoid/threshold_validation: independent ECE,PASS,Actual=0.053733114932027655; Expected=0.053733114932028155
+End_to_End,14.0,sigmoid/threshold_validation: correct sample count,PASS,
+End_to_End,14.0,sigmoid/threshold_validation: finite probabilities,PASS,
+End_to_End,14.0,sigmoid/threshold_validation: valid probability range,PASS,
+End_to_End,14.0,sigmoid/threshold_validation: correct in-sample flag,PASS,
+End_to_End,14.0,isotonic: correct fit sample count,PASS,
+End_to_End,14.0,isotonic: natural calibration prevalence,PASS,
+End_to_End,14.0,isotonic/calibration: independent Brier,PASS,Actual=0.09128412251150805; Expected=0.09128412251150805
+End_to_End,14.0,isotonic/calibration: independent Log Loss,PASS,Actual=0.3278670475288548; Expected=0.3278670475288548
+End_to_End,14.0,isotonic/calibration: independent ECE,PASS,Actual=1.7394915081931144e-15; Expected=7.312118310777328e-18
+End_to_End,14.0,isotonic/calibration: correct sample count,PASS,
+End_to_End,14.0,isotonic/calibration: finite probabilities,PASS,
+End_to_End,14.0,isotonic/calibration: valid probability range,PASS,
+End_to_End,14.0,isotonic/calibration: correct in-sample flag,PASS,
+End_to_End,14.0,isotonic/threshold_validation: independent Brier,PASS,Actual=0.1421506380780461; Expected=0.1421506380780461
+End_to_End,14.0,isotonic/threshold_validation: independent Log Loss,PASS,Actual=0.46346249542797663; Expected=0.46346249542797663
+End_to_End,14.0,isotonic/threshold_validation: independent ECE,PASS,Actual=0.052568598773568134; Expected=0.05256859877357653
+End_to_End,14.0,isotonic/threshold_validation: correct sample count,PASS,
+End_to_End,14.0,isotonic/threshold_validation: finite probabilities,PASS,
+End_to_End,14.0,isotonic/threshold_validation: valid probability range,PASS,
+End_to_End,14.0,isotonic/threshold_validation: correct in-sample flag,PASS,
+End_to_End,14.0,Independent best method selection,PASS,
+End_to_End,14.0,Selected probability consistency,PASS,
+Threshold_Validation,14.0,Independent optimal threshold,PASS,Actual=0.08493353028064994; Expected=0.08493353028064994
+Threshold_Validation,14.0,Independent maximum F2,PASS,Actual=0.5025417464890712; Expected=0.5025417464890712
+Threshold_Validation,14.0,Reported F2 matches independent F2,PASS,Actual=0.5025417464890712; Expected=0.5025417464890712
+Threshold_Validation,14.0,Optimized F2 not below default F2,PASS,
+Threshold_Validation,14.0,Threshold selection uses permitted split,PASS,
+End_to_End,14.0,No sampling in protocol,PASS,
+End_to_End,14.0,No class weighting in calibrator,PASS,
+End_to_End,14.0,Selection results not labelled final test,PASS,
+End_to_End,14.0,Reliability figure generated,PASS,
+Reproducibility,14.0,Repeated protocol selects same method,PASS,
+Reproducibility,14.0,Repeated protocol selects same threshold,PASS,Actual=0.08493353028064994; Expected=0.08493353028064994
+Reproducibility,14.0,raw: repeated protocol probabilities,PASS,
+Reproducibility,14.0,sigmoid: repeated protocol probabilities,PASS,
+Reproducibility,14.0,isotonic: repeated protocol probabilities,PASS,
+Temporal_Leakage,14.0,Gap perturbation leaves method unchanged,PASS,
+Temporal_Leakage,14.0,Gap perturbation leaves threshold unchanged,PASS,Actual=0.08493353028064994; Expected=0.08493353028064994
+Temporal_Leakage,14.0,raw: gap perturbation invariance,PASS,Actual=[0.35841753 0.46401946 0.25559345 ... 0.12620032 0.13587105 0.02694832]; Expected=[0.35841753 0.46401946 0.25559345 ... 0.12620032 0.13587105 0.02694832]
+Temporal_Leakage,14.0,sigmoid: gap perturbation invariance,PASS,Actual=[0.12596709 0.13542235 0.11612936 ... 0.10027385 0.1017401  0.07529512]; Expected=[0.12596709 0.13542235 0.11612936 ... 0.10027385 0.1017401  0.07529512]
+Temporal_Leakage,14.0,isotonic: gap perturbation invariance,PASS,Actual=[0.13126709 0.14616613 0.11404151 ... 0.10023678 0.10023678 0.08362899]; Expected=[0.13126709 0.14616613 0.11404151 ... 0.10023678 0.10023678 0.08362899]
+Temporal_Leakage,14.0,raw: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,14.0,sigmoid: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,14.0,isotonic: threshold perturbation does not change fitted parameters,PASS,
+Data_Integrity,14.0,Metadata unchanged,PASS,
+Data_Integrity,14.0,Target unchanged,PASS,
+Data_Integrity,14.0,Synthetic probabilities unchanged,PASS,
+Data_Integrity,14.0,Validation parquet SHA256 unchanged,PASS,
+Data_Partitioning,30.0,Original validation row count,PASS,
+Data_Partitioning,30.0,Original validation positive count,PASS,
+Cross_Horizon_Consistency,30.0,Identical validation keys and targets,PASS,
+Data_Partitioning,30.0,Three protocol partitions,PASS,
+Data_Partitioning,30.0,calibration: exact positional membership,PASS,
+Data_Partitioning,30.0,calibration: expected rows,PASS,
+Data_Partitioning,30.0,calibration: expected positive count,PASS,
+Data_Partitioning,30.0,calibration: expected negative count,PASS,
+Data_Partitioning,30.0,calibration: target preservation,PASS,
+Data_Partitioning,30.0,calibration: probability preservation,PASS,
+Data_Partitioning,30.0,calibration: start date,PASS,
+Data_Partitioning,30.0,calibration: end date,PASS,
+Data_Partitioning,30.0,calibration: unique target dates,PASS,
+Data_Partitioning,30.0,calibration: complete grid,PASS,
+Data_Partitioning,30.0,calibration: metadata alignment,PASS,
+Data_Partitioning,30.0,calibration: no duplicate keys,PASS,
+Data_Partitioning,30.0,gap: exact positional membership,PASS,
+Data_Partitioning,30.0,gap: expected rows,PASS,
+Data_Partitioning,30.0,gap: expected positive count,PASS,
+Data_Partitioning,30.0,gap: expected negative count,PASS,
+Data_Partitioning,30.0,gap: target preservation,PASS,
+Data_Partitioning,30.0,gap: probability preservation,PASS,
+Data_Partitioning,30.0,gap: start date,PASS,
+Data_Partitioning,30.0,gap: end date,PASS,
+Data_Partitioning,30.0,gap: unique target dates,PASS,
+Data_Partitioning,30.0,gap: complete grid,PASS,
+Data_Partitioning,30.0,gap: metadata alignment,PASS,
+Data_Partitioning,30.0,gap: no duplicate keys,PASS,
+Data_Partitioning,30.0,threshold_validation: exact positional membership,PASS,
+Data_Partitioning,30.0,threshold_validation: expected rows,PASS,
+Data_Partitioning,30.0,threshold_validation: expected positive count,PASS,
+Data_Partitioning,30.0,threshold_validation: expected negative count,PASS,
+Data_Partitioning,30.0,threshold_validation: target preservation,PASS,
+Data_Partitioning,30.0,threshold_validation: probability preservation,PASS,
+Data_Partitioning,30.0,threshold_validation: start date,PASS,
+Data_Partitioning,30.0,threshold_validation: end date,PASS,
+Data_Partitioning,30.0,threshold_validation: unique target dates,PASS,
+Data_Partitioning,30.0,threshold_validation: complete grid,PASS,
+Data_Partitioning,30.0,threshold_validation: metadata alignment,PASS,
+Data_Partitioning,30.0,threshold_validation: no duplicate keys,PASS,
+Data_Partitioning,30.0,All validation rows assigned exactly once,PASS,
+Data_Partitioning,30.0,Total positive count conserved,PASS,
+Temporal_Leakage,30.0,Training cutoff before calibration origin,PASS,
+Temporal_Leakage,30.0,Calibration cutoff before threshold origin,PASS,
+Temporal_Leakage,30.0,Threshold cutoff before first test origin,PASS,
+Temporal_Leakage,30.0,Thirty-day calibration gap,PASS,
+Temporal_Leakage,30.0,Calibration and threshold indices disjoint,PASS,
+Temporal_Leakage,30.0,Gap excluded from calibration,PASS,
+Temporal_Leakage,30.0,Gap excluded from threshold selection,PASS,
+Metadata_Validation,30.0,Reject missing_forecast_origin,PASS,ValueError
+Metadata_Validation,30.0,Reject wrong_forecast_origin,PASS,ValueError
+Metadata_Validation,30.0,Reject missing_cell_id,PASS,ValueError
+Metadata_Validation,30.0,Reject duplicate_cell_date,PASS,ValueError
+Metadata_Validation,30.0,Reject duplicate_index,PASS,ValueError
+Metadata_Validation,30.0,Reject non_daily_date,PASS,ValueError
+Metadata_Validation,30.0,Reject timezone_aware,PASS,ValueError
+Metadata_Validation,30.0,Reject incomplete validation data,PASS,ValueError
+Metadata_Validation,30.0,Reject misaligned target indices,PASS,ValueError
+Metadata_Validation,30.0,Reject misaligned probability indices,PASS,ValueError
+Metadata_Validation,30.0,Reject source split train,PASS,ValueError
+Metadata_Validation,30.0,Reject source split test,PASS,ValueError
+Metadata_Validation,30.0,Reject source split calibration,PASS,ValueError
+Metadata_Validation,30.0,Reject incorrect positive count,PASS,ValueError
+Metadata_Validation,30.0,Reject calibration data as threshold data,PASS,ValueError
+Metadata_Validation,30.0,Reject gap data as calibration data,PASS,ValueError
+End_to_End,30.0,Correct protocol,PASS,
+End_to_End,30.0,All calibration methods present,PASS,
+End_to_End,30.0,Six calibration metric rows,PASS,
+End_to_End,30.0,Sixty reliability rows,PASS,
+End_to_End,30.0,raw: correct fit sample count,PASS,
+End_to_End,30.0,raw: natural calibration prevalence,PASS,
+End_to_End,30.0,raw/calibration: independent Brier,PASS,Actual=0.10420838727171744; Expected=0.10420838727171744
+End_to_End,30.0,raw/calibration: independent Log Loss,PASS,Actual=0.3645563331055375; Expected=0.3645563331055375
+End_to_End,30.0,raw/calibration: independent ECE,PASS,Actual=0.0756333088196405; Expected=0.07563330881964052
+End_to_End,30.0,raw/calibration: correct sample count,PASS,
+End_to_End,30.0,raw/calibration: finite probabilities,PASS,
+End_to_End,30.0,raw/calibration: valid probability range,PASS,
+End_to_End,30.0,raw/calibration: correct in-sample flag,PASS,
+End_to_End,30.0,raw/threshold_validation: independent Brier,PASS,Actual=0.16224427391659182; Expected=0.16224427391659182
+End_to_End,30.0,raw/threshold_validation: independent Log Loss,PASS,Actual=0.5040931710031151; Expected=0.5040931710031151
+End_to_End,30.0,raw/threshold_validation: independent ECE,PASS,Actual=0.10376927491260299; Expected=0.10376927491260324
+End_to_End,30.0,raw/threshold_validation: correct sample count,PASS,
+End_to_End,30.0,raw/threshold_validation: finite probabilities,PASS,
+End_to_End,30.0,raw/threshold_validation: valid probability range,PASS,
+End_to_End,30.0,raw/threshold_validation: correct in-sample flag,PASS,
+End_to_End,30.0,sigmoid: correct fit sample count,PASS,
+End_to_End,30.0,sigmoid: natural calibration prevalence,PASS,
+End_to_End,30.0,sigmoid/calibration: independent Brier,PASS,Actual=0.0912742044503104; Expected=0.0912742044503104
+End_to_End,30.0,sigmoid/calibration: independent Log Loss,PASS,Actual=0.32782483725982076; Expected=0.32782483725982076
+End_to_End,30.0,sigmoid/calibration: independent ECE,PASS,Actual=0.000326864367016373; Expected=0.0003268643670166744
+End_to_End,30.0,sigmoid/calibration: correct sample count,PASS,
+End_to_End,30.0,sigmoid/calibration: finite probabilities,PASS,
+End_to_End,30.0,sigmoid/calibration: valid probability range,PASS,
+End_to_End,30.0,sigmoid/calibration: correct in-sample flag,PASS,
+End_to_End,30.0,sigmoid/threshold_validation: independent Brier,PASS,Actual=0.14200712469836174; Expected=0.14200712469836174
+End_to_End,30.0,sigmoid/threshold_validation: independent Log Loss,PASS,Actual=0.462651075021114; Expected=0.462651075021114
+End_to_End,30.0,sigmoid/threshold_validation: independent ECE,PASS,Actual=0.05249115967358662; Expected=0.052491159673586626
+End_to_End,30.0,sigmoid/threshold_validation: correct sample count,PASS,
+End_to_End,30.0,sigmoid/threshold_validation: finite probabilities,PASS,
+End_to_End,30.0,sigmoid/threshold_validation: valid probability range,PASS,
+End_to_End,30.0,sigmoid/threshold_validation: correct in-sample flag,PASS,
+End_to_End,30.0,isotonic: correct fit sample count,PASS,
+End_to_End,30.0,isotonic: natural calibration prevalence,PASS,
+End_to_End,30.0,isotonic/calibration: independent Brier,PASS,Actual=0.0912133085330872; Expected=0.0912133085330872
+End_to_End,30.0,isotonic/calibration: independent Log Loss,PASS,Actual=0.3275397071424574; Expected=0.3275397071424574
+End_to_End,30.0,isotonic/calibration: independent ECE,PASS,Actual=1.6279802922578167e-14; Expected=6.533468829235894e-21
+End_to_End,30.0,isotonic/calibration: correct sample count,PASS,
+End_to_End,30.0,isotonic/calibration: finite probabilities,PASS,
+End_to_End,30.0,isotonic/calibration: valid probability range,PASS,
+End_to_End,30.0,isotonic/calibration: correct in-sample flag,PASS,
+End_to_End,30.0,isotonic/threshold_validation: independent Brier,PASS,Actual=0.14195162526568622; Expected=0.14195162526568622
+End_to_End,30.0,isotonic/threshold_validation: independent Log Loss,PASS,Actual=0.46400490771060565; Expected=0.46400490771060565
+End_to_End,30.0,isotonic/threshold_validation: independent ECE,PASS,Actual=0.05138013436997738; Expected=0.05138013436996111
+End_to_End,30.0,isotonic/threshold_validation: correct sample count,PASS,
+End_to_End,30.0,isotonic/threshold_validation: finite probabilities,PASS,
+End_to_End,30.0,isotonic/threshold_validation: valid probability range,PASS,
+End_to_End,30.0,isotonic/threshold_validation: correct in-sample flag,PASS,
+End_to_End,30.0,Independent best method selection,PASS,
+End_to_End,30.0,Selected probability consistency,PASS,
+Threshold_Validation,30.0,Independent optimal threshold,PASS,Actual=0.08233638282899368; Expected=0.08233638282899368
+Threshold_Validation,30.0,Independent maximum F2,PASS,Actual=0.5025083989936273; Expected=0.5025083989936273
+Threshold_Validation,30.0,Reported F2 matches independent F2,PASS,Actual=0.5025083989936273; Expected=0.5025083989936273
+Threshold_Validation,30.0,Optimized F2 not below default F2,PASS,
+Threshold_Validation,30.0,Threshold selection uses permitted split,PASS,
+End_to_End,30.0,No sampling in protocol,PASS,
+End_to_End,30.0,No class weighting in calibrator,PASS,
+End_to_End,30.0,Selection results not labelled final test,PASS,
+End_to_End,30.0,Reliability figure generated,PASS,
+Reproducibility,30.0,Repeated protocol selects same method,PASS,
+Reproducibility,30.0,Repeated protocol selects same threshold,PASS,Actual=0.08233638282899368; Expected=0.08233638282899368
+Reproducibility,30.0,raw: repeated protocol probabilities,PASS,
+Reproducibility,30.0,sigmoid: repeated protocol probabilities,PASS,
+Reproducibility,30.0,isotonic: repeated protocol probabilities,PASS,
+Temporal_Leakage,30.0,Gap perturbation leaves method unchanged,PASS,
+Temporal_Leakage,30.0,Gap perturbation leaves threshold unchanged,PASS,Actual=0.08233638282899368; Expected=0.08233638282899368
+Temporal_Leakage,30.0,raw: gap perturbation invariance,PASS,Actual=[0.5304012  0.45624433 0.14700397 ... 0.49289161 0.08670547 0.03568119]; Expected=[0.5304012  0.45624433 0.14700397 ... 0.49289161 0.08670547 0.03568119]
+Temporal_Leakage,30.0,sigmoid: gap perturbation invariance,PASS,Actual=[0.14587048 0.1382974  0.10336163 ... 0.14200165 0.09236671 0.07712489]; Expected=[0.14587048 0.1382974  0.10336163 ... 0.14200165 0.09236671 0.07712489]
+Temporal_Leakage,30.0,isotonic: gap perturbation invariance,PASS,Actual=[0.15159944 0.13373016 0.10007808 ... 0.13937282 0.09128361 0.07294287]; Expected=[0.15159944 0.13373016 0.10007808 ... 0.13937282 0.09128361 0.07294287]
+Temporal_Leakage,30.0,raw: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,30.0,sigmoid: threshold perturbation does not change fitted parameters,PASS,
+Temporal_Leakage,30.0,isotonic: threshold perturbation does not change fitted parameters,PASS,
+Data_Integrity,30.0,Metadata unchanged,PASS,
+Data_Integrity,30.0,Target unchanged,PASS,
+Data_Integrity,30.0,Synthetic probabilities unchanged,PASS,
+Data_Integrity,30.0,Validation parquet SHA256 unchanged,PASS,
+Data_Integrity,,File size and modification time: horizon_1d/train.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_1d/validation.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_1d/test.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_3d/train.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_3d/validation.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_3d/test.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_7d/train.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_7d/validation.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_7d/test.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_14d/train.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_14d/validation.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_14d/test.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_30d/train.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_30d/validation.parquet,PASS,
+Data_Integrity,,File size and modification time: horizon_30d/test.parquet,PASS,
+Execution,,All horizons completed,PASS,
+Execution,,Exactly five validation files loaded,PASS,
